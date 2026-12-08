@@ -24,26 +24,25 @@ describe('isValidationRuleEnforcementEnabled', () => {
     ).toBe(true);
   });
 
-  it.each([
-    [
-      'the workspace plan does not include them',
-      {
+  it('enforces rules without billing or organization key when unlocked in Vigilant', () => {
+    expect(
+      isValidationRuleEnforcementEnabled({
+        billingEntitlements: {},
+        hasValidEnterprisePlan: false,
+        isBillingEnabled: false,
+      }),
+    ).toBe(true);
+  });
+
+  it('stops enforcing rules when the workspace plan does not include them', () => {
+    expect(
+      isValidationRuleEnforcementEnabled({
         billingEntitlements: {
           [BillingEntitlementKey.VALIDATION_RULES]: false,
         },
         hasValidEnterprisePlan: true,
         isBillingEnabled: true,
-      },
-    ],
-    [
-      'the Organization key is not valid',
-      {
-        billingEntitlements: {},
-        hasValidEnterprisePlan: false,
-        isBillingEnabled: false,
-      },
-    ],
-  ])('stops enforcing rules when %s', (_label, input) => {
-    expect(isValidationRuleEnforcementEnabled(input)).toBe(false);
+      }),
+    ).toBe(false);
   });
 });

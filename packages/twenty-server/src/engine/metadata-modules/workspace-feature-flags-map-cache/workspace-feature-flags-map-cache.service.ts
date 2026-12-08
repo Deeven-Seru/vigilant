@@ -1,5 +1,7 @@
 import { Injectable } from '@nestjs/common';
 
+import { FeatureFlagKey } from 'twenty-shared/types';
+
 import { WorkspaceCacheProvider } from 'src/engine/workspace-cache/interfaces/workspace-cache-provider.service';
 import { type FeatureFlagMap } from 'src/engine/core-modules/feature-flag/interfaces/feature-flag-map.interface';
 
@@ -23,10 +25,16 @@ export class WorkspaceFeatureFlagsMapCacheService extends WorkspaceCacheProvider
   >): FeatureFlagMap {
     const { featureFlag: workspaceFeatureFlags } = rows;
 
+    const defaultFlags: FeatureFlagMap = {
+      [FeatureFlagKey.IS_FORMULA_FIELD_ENABLED]: true,
+      [FeatureFlagKey.IS_LOOKUP_COLUMNS_ENABLED]: true,
+      [FeatureFlagKey.IS_DASHBOARD_FILTERS_ENABLED]: true,
+    };
+
     return workspaceFeatureFlags.reduce((result, currentFeatureFlag) => {
       result[currentFeatureFlag.key] = currentFeatureFlag.value;
 
       return result;
-    }, {} as FeatureFlagMap);
+    }, defaultFlags);
   }
 }

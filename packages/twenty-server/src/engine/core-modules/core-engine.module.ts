@@ -92,6 +92,7 @@ import { ClientConfigModule } from './client-config/client-config.module';
 import { EventLogsViewerModule } from './event-logs/event-logs-viewer.module';
 import { FileApiModule } from './file/file-api.module';
 import { StoredFormulaFieldModule } from 'src/engine/core-modules/stored-formula-field/stored-formula-field.module';
+import { VigilantModule } from 'src/engine/core-modules/vigilant/vigilant.module';
 
 @Module({
   imports: [
@@ -194,6 +195,7 @@ import { StoredFormulaFieldModule } from 'src/engine/core-modules/stored-formula
     PreInstalledAppsModule,
     AppBillingModule,
     StoredFormulaFieldModule,
+    VigilantModule,
   ],
   providers: [
     {

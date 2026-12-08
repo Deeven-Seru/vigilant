@@ -518,3 +518,11 @@ export { isRecordTableWidgetViewType } from './views/isRecordTableWidgetViewType
 export { isViewCompactByDefault } from './views/isViewCompactByDefault';
 export { isWidgetViewType } from './views/isWidgetViewType';
 export { normalizeRecordTableWidgetViewFields } from './views/normalizeRecordTableWidgetViewFields';
+export type { QuoteTotalsComputation } from './vigilant/vigilantEnterpriseUtils';
+export {
+  computeQuoteTotals,
+  convertCurrencyAmount,
+  scoreLeadRecord,
+  evaluateRollupValues,
+  computeStageDurationHours,
+} from './vigilant/vigilantEnterpriseUtils';

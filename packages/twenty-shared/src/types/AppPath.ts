@@ -30,6 +30,15 @@ export enum AppPath {
   AgentIndexPage = '/agents',
   AgentShowPage = '/agent/:agentId',
 
+  LeadsPage = '/sales/leads',
+  ProductsPage = '/sales/products',
+  QuotesPage = '/sales/quotes',
+  ForecastingPage = '/sales/forecasting',
+  CasesPage = '/service/cases',
+  KnowledgeBasePage = '/service/knowledge-base',
+  ApprovalsPage = '/platform/approvals',
+  ReportsPage = '/analytics/reports',
+
   Settings = `settings`,
   SettingsCatchAll = `/${Settings}/*`,
   Developers = `developers`,

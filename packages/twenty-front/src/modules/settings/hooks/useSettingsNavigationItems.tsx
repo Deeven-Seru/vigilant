@@ -1,4 +1,5 @@
-import { type SettingsPath } from 'twenty-shared/types';
+import { type SettingsPath as SettingsPathType } from 'twenty-shared/types';
+import { SettingsPath } from 'twenty-shared/types';
 
 import { useAuth } from '@/auth/hooks/useAuth';
 import { currentUserState } from '@/auth/states/currentUserState';
@@ -27,9 +28,13 @@ import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomState
 import { isNonEmptyString } from '@sniptt/guards';
 import {
   type IconComponent,
+  IconChecks,
+  IconCurrencyDollar,
   IconDoorEnter,
   IconHelpCircle,
+  IconListDetails,
   IconMessage,
+  IconShield,
 } from 'twenty-ui/icon';
 import { PermissionFlagType } from '~/generated-metadata/graphql';
 import { openUrlInNewTab } from '~/utils/openUrlInNewTab';
@@ -42,7 +47,7 @@ export type SettingsNavigationSection = {
 
 export type SettingsNavigationItem = {
   label: string;
-  path?: SettingsPath;
+  path?: SettingsPathType;
   onClick?: () => void;
   Icon: IconComponent;
   indentationLevel?: NavigationDrawerItemIndentationLevel;
@@ -157,6 +162,35 @@ const useSettingsNavigationItems = (): SettingsNavigationSection[] => {
           path: SETTINGS_COMMUNICATION_PAGE.path,
           Icon: SETTINGS_COMMUNICATION_PAGE.Icon,
           isHidden: !permissionFlagMap[PermissionFlagType.WORKSPACE],
+        },
+      ],
+    },
+    {
+      label: t`Vigilant Enterprise`,
+      items: [
+        {
+          label: t`Currencies`,
+          path: SettingsPath.Currencies,
+          Icon: IconCurrencyDollar,
+          isHidden: !permissionFlagMap[PermissionFlagType.WORKSPACE],
+        },
+        {
+          label: t`Record Types`,
+          path: SettingsPath.RecordTypes,
+          Icon: IconListDetails,
+          isHidden: !permissionFlagMap[PermissionFlagType.DATA_MODEL],
+        },
+        {
+          label: t`Approval Processes`,
+          path: SettingsPath.Approvals,
+          Icon: IconChecks,
+          isHidden: !permissionFlagMap[PermissionFlagType.WORKFLOWS],
+        },
+        {
+          label: t`Shield & Security`,
+          path: SettingsPath.SecurityShield,
+          Icon: IconShield,
+          isHidden: !permissionFlagMap[PermissionFlagType.SECURITY],
         },
       ],
     },

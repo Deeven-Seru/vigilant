@@ -2,6 +2,7 @@ import { GettingStartedOpenedSection } from '@/getting-started/components/Gettin
 import { MainNavigationDrawerEmptyState } from '@/navigation/components/MainNavigationDrawerEmptyState';
 import { useMainNavigationDrawerEmptyState } from '@/navigation/hooks/useMainNavigationDrawerEmptyState';
 import { NavigationDrawerOpenedSection } from '@/navigation-menu-item/display/sections/components/NavigationDrawerOpenedSection';
+import { VigilantSidebarSection } from '@/vigilant/components/VigilantSidebarSection';
 import { NAVIGATION_DRAWER_SECTIONS_GAP } from '@/ui/navigation/navigation-drawer/constants/NavigationDrawerSectionsGap';
 import { NavigationDrawerWorkspaceSectionSkeletonLoader } from '@/object-metadata/components/NavigationDrawerWorkspaceSectionSkeletonLoader';
 import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
@@ -90,6 +91,7 @@ export const MainNavigationDrawerScrollableItems = () => {
           ) : (
             <WorkspaceSectionDispatcher />
           )}
+          <VigilantSidebarSection />
         </Suspense>
       )}
       {emptyState}

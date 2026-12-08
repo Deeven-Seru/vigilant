@@ -84,6 +84,54 @@ const NotFound = lazy(() =>
   })),
 );
 
+const VigilantLeadsPage = lazy(() =>
+  import('~/pages/vigilant/VigilantLeadsPage').then((module) => ({
+    default: module.VigilantLeadsPage,
+  })),
+);
+
+const VigilantProductsPage = lazy(() =>
+  import('~/pages/vigilant/VigilantProductsPage').then((module) => ({
+    default: module.VigilantProductsPage,
+  })),
+);
+
+const VigilantQuotesPage = lazy(() =>
+  import('~/pages/vigilant/VigilantQuotesPage').then((module) => ({
+    default: module.VigilantQuotesPage,
+  })),
+);
+
+const VigilantForecastingPage = lazy(() =>
+  import('~/pages/vigilant/VigilantForecastingPage').then((module) => ({
+    default: module.VigilantForecastingPage,
+  })),
+);
+
+const VigilantCasesPage = lazy(() =>
+  import('~/pages/vigilant/VigilantCasesPage').then((module) => ({
+    default: module.VigilantCasesPage,
+  })),
+);
+
+const VigilantKnowledgeBasePage = lazy(() =>
+  import('~/pages/vigilant/VigilantKnowledgeBasePage').then((module) => ({
+    default: module.VigilantKnowledgeBasePage,
+  })),
+);
+
+const VigilantApprovalsPage = lazy(() =>
+  import('~/pages/vigilant/VigilantApprovalsPage').then((module) => ({
+    default: module.VigilantApprovalsPage,
+  })),
+);
+
+const VigilantReportsPage = lazy(() =>
+  import('~/pages/vigilant/VigilantReportsPage').then((module) => ({
+    default: module.VigilantReportsPage,
+  })),
+);
+
 type CreateWorkspaceRouteObjectsArgs = {
   isAdminPageEnabled?: boolean;
 };
@@ -223,6 +271,70 @@ export const createWorkspaceRouteObjects = ({
     {
       path: AppPath.Dpa,
       element: null,
+    },
+    {
+      path: AppPath.LeadsPage,
+      element: (
+        <LazyRoute>
+          <VigilantLeadsPage />
+        </LazyRoute>
+      ),
+    },
+    {
+      path: AppPath.ProductsPage,
+      element: (
+        <LazyRoute>
+          <VigilantProductsPage />
+        </LazyRoute>
+      ),
+    },
+    {
+      path: AppPath.QuotesPage,
+      element: (
+        <LazyRoute>
+          <VigilantQuotesPage />
+        </LazyRoute>
+      ),
+    },
+    {
+      path: AppPath.ForecastingPage,
+      element: (
+        <LazyRoute>
+          <VigilantForecastingPage />
+        </LazyRoute>
+      ),
+    },
+    {
+      path: AppPath.CasesPage,
+      element: (
+        <LazyRoute>
+          <VigilantCasesPage />
+        </LazyRoute>
+      ),
+    },
+    {
+      path: AppPath.KnowledgeBasePage,
+      element: (
+        <LazyRoute>
+          <VigilantKnowledgeBasePage />
+        </LazyRoute>
+      ),
+    },
+    {
+      path: AppPath.ApprovalsPage,
+      element: (
+        <LazyRoute>
+          <VigilantApprovalsPage />
+        </LazyRoute>
+      ),
+    },
+    {
+      path: AppPath.ReportsPage,
+      element: (
+        <LazyRoute>
+          <VigilantReportsPage />
+        </LazyRoute>
+      ),
     },
     {
       path: AppPath.NotFoundWildcard,

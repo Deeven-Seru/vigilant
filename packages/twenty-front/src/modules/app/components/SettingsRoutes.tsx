@@ -43,6 +43,36 @@ const SettingsRestPlayground = lazy(() =>
   ),
 );
 
+const SettingsVigilantCurrencies = lazy(() =>
+  import('~/pages/settings/vigilant/SettingsVigilantCurrencies').then(
+    (module) => ({
+      default: module.SettingsVigilantCurrencies,
+    }),
+  ),
+);
+
+const SettingsVigilantRecordTypes = lazy(() =>
+  import('~/pages/settings/vigilant/SettingsVigilantRecordTypes').then(
+    (module) => ({
+      default: module.SettingsVigilantRecordTypes,
+    }),
+  ),
+);
+
+const SettingsVigilantSecurityShield = lazy(() =>
+  import('~/pages/settings/vigilant/SettingsVigilantSecurityShield').then(
+    (module) => ({
+      default: module.SettingsVigilantSecurityShield,
+    }),
+  ),
+);
+
+const VigilantApprovalsPage = lazy(() =>
+  import('~/pages/vigilant/VigilantApprovalsPage').then((module) => ({
+    default: module.VigilantApprovalsPage,
+  })),
+);
+
 // TODO: remove these legacy redirects after 2027-01-14.
 const LEGACY_DEVELOPERS_SETTINGS_PATH_PREFIX = 'mcp-apis';
 
@@ -1384,6 +1414,22 @@ const createSettingsRouteElements = ({
       }
     >
       <Route path={SettingsPath.Community} element={<SettingsCommunity />} />
+      <Route
+        path={SettingsPath.Currencies}
+        element={<SettingsVigilantCurrencies />}
+      />
+      <Route
+        path={SettingsPath.RecordTypes}
+        element={<SettingsVigilantRecordTypes />}
+      />
+      <Route
+        path={SettingsPath.Approvals}
+        element={<VigilantApprovalsPage />}
+      />
+      <Route
+        path={SettingsPath.SecurityShield}
+        element={<SettingsVigilantSecurityShield />}
+      />
     </Route>
   </>
 );
