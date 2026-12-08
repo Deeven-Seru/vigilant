@@ -18,46 +18,42 @@ export const Footer = ({ i18n }: FooterProps) => {
         <Column>
           <ShadowText>
             <Link
-              href="https://twenty.com/"
+              href="https://github.com/Deeven-Seru/vigilant"
               value={i18n._('Website')}
-              aria-label={i18n._("Visit Twenty's website")}
+              aria-label={i18n._("Visit Vigilant's website")}
             />
           </ShadowText>
         </Column>
         <Column>
           <ShadowText>
             <Link
-              href="https://github.com/twentyhq/twenty"
+              href="https://github.com/Deeven-Seru/vigilant"
               value={i18n._('Github')}
-              aria-label={i18n._("Visit Twenty's GitHub repository")}
+              aria-label={i18n._("Visit Vigilant's GitHub repository")}
             />
           </ShadowText>
         </Column>
         <Column>
           <ShadowText>
             <Link
-              href="https://docs.twenty.com/getting-started/introduction"
+              href="https://github.com/Deeven-Seru/vigilant#readme"
               value={i18n._('User guide')}
-              aria-label={i18n._("Read Twenty's user guide")}
+              aria-label={i18n._("Read Vigilant's user guide")}
             />
           </ShadowText>
         </Column>
         <Column>
           <ShadowText>
             <Link
-              href="https://docs.twenty.com/"
+              href="https://github.com/Deeven-Seru/vigilant"
               value={i18n._('Developers')}
-              aria-label={i18n._("Visit Twenty's developer documentation")}
+              aria-label={i18n._("Visit Vigilant's developer documentation")}
             />
           </ShadowText>
         </Column>
       </Row>
       <ShadowText>
-        <>
-          {i18n._('Twenty.com, Public Benefit Corporation')}
-          <br />
-          {i18n._('San Francisco / Paris')}
-        </>
+        <>{i18n._('Vigilant CRM — Built by Deeven Seru')}</>
       </ShadowText>
     </Container>
   );

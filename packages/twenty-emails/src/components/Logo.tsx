@@ -12,8 +12,8 @@ type LogoProps = {
 export const Logo = ({ i18n }: LogoProps) => {
   return (
     <Img
-      src="https://app.twenty.com/images/icons/windows11/Square150x150Logo.scale-100.png"
-      alt={i18n._('Twenty logo')}
+      src="https://raw.githubusercontent.com/Deeven-Seru/vigilant/main/packages/twenty-front/public/images/icons/android/android-launchericon-192-192.png"
+      alt={i18n._('Vigilant logo')}
       width="40"
       height="40"
       style={logoStyle}

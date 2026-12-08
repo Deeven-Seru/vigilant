@@ -1,10 +1,10 @@
 {
-  "short_name": "Twenty",
-  "name": "Twenty",
+  "short_name": "Vigilant",
+  "name": "Vigilant",
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff",
+  "theme_color": "#101114",
+  "background_color": "#101114",
   "icons": [
     {
       "src": "images/icons/pwa/16.png",

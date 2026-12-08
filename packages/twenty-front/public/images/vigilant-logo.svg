@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1F24" />
+      <stop offset="52%" stop-color="#101114" />
+      <stop offset="100%" stop-color="#060608" />
+    </linearGradient>
+
+    <linearGradient id="rim-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4D5059" stop-opacity="0.72" />
+      <stop offset="35%" stop-color="#282A30" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="ember-grad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFB25C" />
+      <stop offset="52%" stop-color="#FF7A26" />
+      <stop offset="100%" stop-color="#E64808" />
+    </linearGradient>
+
+    <radialGradient id="core-glow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#FF7A26" stop-opacity="0.34" />
+      <stop offset="60%" stop-color="#FF6B1A" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#FF6B1A" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#bg-grad)" />
+  <rect x="25.5" y="25.5" width="461" height="461" rx="106.5" fill="none" stroke="url(#rim-grad)" stroke-width="2.5" />
+
+  <circle cx="256" cy="256" r="180" fill="url(#core-glow)" />
+
+  <g filter="url(#glow)" fill="none" stroke="url(#ember-grad)" stroke-linecap="round">
+    <path d="M 148 220 A 120 120 0 0 1 256 136" stroke-width="18" />
+    <path d="M 364 292 A 120 120 0 0 1 256 376" stroke-width="18" />
+    <path d="M 192 318 L 320 194" stroke-width="14" opacity="0.85" />
+  </g>
+
+  <g filter="url(#glow)">
+    <circle cx="256" cy="256" r="46" fill="#121317" stroke="url(#ember-grad)" stroke-width="12" />
+    <circle cx="256" cy="256" r="14" fill="url(#ember-grad)" />
+  </g>
+
+  <g filter="url(#glow)" fill="url(#ember-grad)">
+    <circle cx="148" cy="220" r="13" />
+    <circle cx="364" cy="292" r="13" />
+  </g>
+</svg>

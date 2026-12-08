@@ -201,11 +201,8 @@ export const GettingStartedImportPreview = () => {
         </StyledWires>
         <StyledSide>
           <StyledSideHeader>
-            <StyledTwentyLogo
-              src="/images/integrations/twenty-logo.svg"
-              alt=""
-            />
-            {t`Twenty fields`}
+            <StyledTwentyLogo src="/images/vigilant-logo.svg" alt="" />
+            {t`Vigilant fields`}
           </StyledSideHeader>
           {TARGET_FIELDS.map((field) => (
             <StyledPill key={field.id} data-side="target">

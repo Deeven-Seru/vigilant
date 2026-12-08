@@ -68,7 +68,7 @@ export const FooterNote = () => {
     return (
       <StyledCopyContainer>
         <Trans>
-          By using Twenty, you agree to the{' '}
+          By using Vigilant, you agree to the{' '}
           <a
             href={getTwentyWebsiteUrl(i18n.locale, 'terms')}
             target="_blank"
@@ -84,7 +84,7 @@ export const FooterNote = () => {
           >
             Privacy Policy
           </a>
-          .
+          . Built by Deeven Seru.
         </Trans>
       </StyledCopyContainer>
     );
