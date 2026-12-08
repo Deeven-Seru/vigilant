@@ -1671,6 +1671,11 @@ msgstr "+{estimatedInstallCount} asennusta"
 msgid "+{formattedCreditsReward} each"
 msgstr "+{formattedCreditsReward} kutakin kohden"
 
+#. js-lingui-id: S1po2h
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "+1 Helpful"
+msgstr ""
+
 #. js-lingui-id: SMgdEJ
 #. placeholder {0}: formatNumber( section.estimatedTokenCount, { abbreviate: true, decimals: 1, }, )
 #. placeholder {0}: formatNumber(preview.estimatedTokenCount, { abbreviate: true, decimals: 1, })
@@ -2094,6 +2099,11 @@ msgstr "Yli sitoumuksen"
 msgid "Accent color"
 msgstr "Korostusväri"
 
+#. js-lingui-id: bzMKg7
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Accepted"
+msgstr ""
+
 #. js-lingui-id: nJJAYH
 #: src/pages/settings/legal/SettingsLegalDpa.tsx
 msgid "Accepted and signed DPAs for this workspace, with their template version and date."
@@ -2237,6 +2247,8 @@ msgstr "Hyväksyttävä toiminto"
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowAiAgentPermissionsTab.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowAiAgentPermissionsTab.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Actions"
 msgstr "Toiminnot"
 
@@ -2300,6 +2312,7 @@ msgstr "Aktivoidaan..."
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/profile/SettingsProfile.tsx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
 msgid "Active"
 msgstr "Aktiivinen"
 
@@ -2307,6 +2320,11 @@ msgstr "Aktiivinen"
 #: src/pages/settings/developers/SettingsDevelopers.tsx
 msgid "Active API keys created by you or your team."
 msgstr "Sinun tai tiimisi luomat aktiiviset API-avaimet."
+
+#. js-lingui-id: pOhHL+
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Active Policies"
+msgstr ""
 
 #. js-lingui-id: QHjErc
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminHealthAccountSyncCountersTable.tsx
@@ -2685,6 +2703,11 @@ msgstr "Lisää suodatinsääntö"
 msgid "Add first filter"
 msgstr "Lisää ensimmäinen suodatin"
 
+#. js-lingui-id: 0MPqCc
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Add Gold SLA"
+msgstr ""
+
 #. js-lingui-id: 7K4Hxr
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
 msgid "Add In-Reply-To"
@@ -2731,6 +2754,16 @@ msgstr "Lisää kohde ennen"
 #: src/modules/navigation/components/MainNavigationDrawerContextMenuContent.tsx
 msgid "Add item to {targetSectionName}"
 msgstr "Lisää kohde kohteeseen {targetSectionName}"
+
+#. js-lingui-id: LTE9JA
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Add Lead"
+msgstr ""
+
+#. js-lingui-id: pwb7Yo
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Add Line Item"
+msgstr ""
 
 #. js-lingui-id: VzGJRl
 #: src/modules/advanced-text-editor/components/EditLinkDropdown.tsx
@@ -2793,6 +2826,11 @@ msgstr "Lisää vaihtoehto"
 msgid "Add or remove users"
 msgstr "Lisää tai poista käyttäjiä"
 
+#. js-lingui-id: e90O64
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Add or Update Exchange Rate"
+msgstr ""
+
 #. js-lingui-id: 7YdkgZ
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/AgentOutputSchemaBuilder.tsx
 msgid "Add Output Field"
@@ -2837,10 +2875,25 @@ msgstr ""
 msgid "Add Phone"
 msgstr "Lisää puhelinnumero"
 
+#. js-lingui-id: PzvOd8
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Add Price Book"
+msgstr ""
+
+#. js-lingui-id: 24l4x6
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Add Product"
+msgstr ""
+
 #. js-lingui-id: Cw27zP
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
 msgid "Add question"
 msgstr "Lisää kysymys"
+
+#. js-lingui-id: 3DGZ2T
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Add Queue"
+msgstr ""
 
 #. js-lingui-id: 9OEgyT
 #: src/modules/ai-chat/messages/components/AiChatMessageReactionPicker.tsx
@@ -3263,6 +3316,11 @@ msgstr "Edistykselliset objektit"
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
 msgid "Advanced options"
 msgstr "Lisäasetukset"
+
+#. js-lingui-id: 3DJ9CO
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "AES-256-GCM Field Encryption"
+msgstr ""
 
 #. js-lingui-id: 1Cox/a
 #: src/modules/localization/hooks/useLocaleOptions.ts
@@ -4021,6 +4079,16 @@ msgstr "Sallitut toiminnot"
 msgid "Allowed redirect URIs for OAuth flows"
 msgstr "Sallitut uudelleenohjaus-URI:t OAuth-virtoihin"
 
+#. js-lingui-id: hxMI5D
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Allowed Stages"
+msgstr ""
+
+#. js-lingui-id: ZEDZhp
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Allowed stages (comma-separated)"
+msgstr ""
+
 #. js-lingui-id: L36XXB
 #: src/modules/settings/roles/role-permissions/object-overrides/components/SettingsRolePermissionsObjectOverridePanel.tsx
 #: src/modules/settings/roles/role-permissions/object-overrides/components/SettingsRolePermissionsObjectOverridePanel.tsx
@@ -4099,6 +4167,7 @@ msgstr "Meripihka"
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceCreditGrantsTable.tsx
 #: src/modules/settings/billing/utils/getUsageLimitAmountInput.ts
 #: src/modules/settings/data-model/constants/CompositeFieldSubFieldLabelMessages.ts
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Amount"
 msgstr "Määrä"
 
@@ -4583,6 +4652,11 @@ msgstr "Koskee kaikkia objekteja ennen ohituksia"
 msgid "Apply"
 msgstr "Käytä"
 
+#. js-lingui-id: +KKCmm
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Apply Commit Override"
+msgstr ""
+
 #. js-lingui-id: 2+R4Vf
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Apply private records on objects that aren't private by default. Always on for workspaces that have set record sharing. Turning this off makes records set as private on those objects visible again."
@@ -4593,13 +4667,25 @@ msgstr "Ota käyttöön yksityiset tietueet objekteissa, jotka eivät ole oletus
 msgid "Apply{progressText}"
 msgstr "Käytä{progressText}"
 
+#. js-lingui-id: qLQAqC
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Approval Processes"
+msgstr ""
+
 #. js-lingui-id: YLFgbC
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalReviewDeck.tsx
 msgid "Approval review"
 msgstr "Hyväksynnän tarkistus"
 
+#. js-lingui-id: yRsSBw
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Approvals"
+msgstr ""
+
 #. js-lingui-id: Z7ZXbT
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalArgumentsCard.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Approve"
 msgstr "Hyväksy"
 
@@ -4615,6 +4701,7 @@ msgstr "Hyväksytäänkö mediasisällön käyttöoikeus sovellukselle {applicat
 
 #. js-lingui-id: 7kb4LU
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalDecidedDetails.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Approved"
 msgstr "Hyväksytty"
 
@@ -4844,6 +4931,16 @@ msgstr "Oikea nuoli"
 #: src/modules/ui/navigation/hooks/useShortcutAccessibleKeyLabels.ts
 msgid "Arrow up"
 msgstr "Ylänuoli"
+
+#. js-lingui-id: SW/8hi
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Article content"
+msgstr ""
+
+#. js-lingui-id: BmtT5C
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Article title"
+msgstr ""
 
 #. js-lingui-id: cybVUo
 #: src/modules/settings/members/components/MemberInfosTab.tsx
@@ -5182,6 +5279,11 @@ msgstr "liite"
 msgid "Attachments"
 msgstr "Liitteet"
 
+#. js-lingui-id: C9TYX2
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Attainment"
+msgstr ""
+
 #. js-lingui-id: 9SZT4E
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionCreateCalendarEvent.tsx
 msgid "Attendees"
@@ -5409,11 +5511,21 @@ msgstr "Avatar"
 msgid "Average"
 msgstr "Keskiarvo"
 
+#. js-lingui-id: OYGaS7
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "AVG"
+msgstr ""
+
 #. js-lingui-id: RSsxRl
 #: src/modules/object-core/agents/components/CoreAgentOverviewTab.tsx
 #: src/modules/object-core/workflows/components/CoreWorkflowOverviewTab.tsx
 msgid "Avg duration"
 msgstr "Keskim. kesto"
+
+#. js-lingui-id: 0+xgTg
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Avg Hours"
+msgstr ""
 
 #. js-lingui-id: CLc4cP
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
@@ -5529,6 +5641,11 @@ msgstr "Tasapainoinen"
 msgid "Base credits"
 msgstr "Peruskrediitit"
 
+#. js-lingui-id: s4X1cI
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Base Currency"
+msgstr ""
+
 #. js-lingui-id: 9JIIfQ
 #: src/pages/settings/admin-panel/SettingsAdminAiProviderDetail.tsx
 #: src/pages/settings/admin-panel/SettingsAdminNewAiProvider.tsx
@@ -5579,6 +5696,11 @@ msgstr "Kuuluu kohteeseen"
 #: src/modules/settings/data-model/constants/RelationTypes.ts
 msgid "Belongs to one"
 msgstr "Kuuluu yhteen"
+
+#. js-lingui-id: 327jXi
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Best Case"
+msgstr ""
 
 #. js-lingui-id: YBt9YP
 #: src/pages/settings/applications/SettingsApplications.tsx
@@ -5772,6 +5894,11 @@ msgstr "Varaa puheluaika"
 #: src/pages/onboarding/UpgradeFreeTrial.tsx
 msgid "Book a Call"
 msgstr "Varaa puheluaika"
+
+#. js-lingui-id: Nbhphc
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Book Price"
+msgstr ""
 
 #. js-lingui-id: bOwPjT
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/constants/OutputFieldTypeOptions.ts
@@ -5983,10 +6110,10 @@ msgstr "tekijä: {author}"
 msgid "by {trimmedAuthor}"
 msgstr "tekijä: {trimmedAuthor}"
 
-#. js-lingui-id: gynnGv
+#. js-lingui-id: dFYHxu
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
-msgstr "Käyttämällä Twentyä hyväksyt <0>käyttöehdot</0> ja <1>tietosuojakäytännön</1>."
+msgid "By using Vigilant, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>. Built by Deeven Seru."
+msgstr ""
 
 #. js-lingui-id: 7l+dLC
 #: src/modules/marketplace/constants/PermissionFlagSummaryConfigs.ts
@@ -6510,6 +6637,22 @@ msgstr "Korttimaksu ei ole tällä hetkellä käytettävissä. Tarkista Stripe-m
 msgid "Cards grouped by a Select field"
 msgstr "Valintakentän mukaan ryhmitellyt kortit"
 
+#. js-lingui-id: R285uE
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Case #"
+msgstr ""
+
+#. js-lingui-id: QkgZNT
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Case subject"
+msgstr ""
+
+#. js-lingui-id: 446OEB
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Cases"
+msgstr ""
+
 #. js-lingui-id: M1RLfx
 #: src/modules/localization/hooks/useLocaleOptions.ts
 msgid "Catalan"
@@ -6519,6 +6662,12 @@ msgstr "Katalaani"
 #: src/pages/settings/applications/components/SettingsClaimApplicationSection.tsx
 msgid "Catalog sync started. Try your lookup again in a moment."
 msgstr "Luettelon synkronointi aloitettu. Yritä hakua uudelleen hetken kuluttua."
+
+#. js-lingui-id: K7tIrx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Category"
+msgstr ""
 
 #. js-lingui-id: RpYfjZ
 #: src/modules/activities/emails/recipients/components/EmailRecipientsFieldRows.tsx
@@ -7065,6 +7214,11 @@ msgstr "Valitse, mitkä kansiot tämä sovellus tuo"
 msgid "Choose your preferences for the apps installed on your workspace by the admin"
 msgstr "Valitse ylläpitäjän työtilaasi asentamien sovellusten asetukset"
 
+#. js-lingui-id: jpfSd+
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Ciphertext"
+msgstr ""
+
 #. js-lingui-id: 7xMmki
 #: src/modules/ai-chat/constants/AiChatAssistantAvatarShapeLabels.ts
 msgid "Circle"
@@ -7363,6 +7517,16 @@ msgstr "Sulje sivupaneeli"
 msgid "Close video"
 msgstr "Sulje video"
 
+#. js-lingui-id: D87pha
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Closed"
+msgstr ""
+
+#. js-lingui-id: e9vpmp
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Closed Won"
+msgstr ""
+
 #. js-lingui-id: fYGMGN
 #: src/modules/getting-started/components/step-preview/GettingStartedFollowUpPreview.tsx
 msgid "Closes in 6 days"
@@ -7645,6 +7809,16 @@ msgstr "Kommentti"
 msgid "Commercial exceptions to the plan, with why and until when."
 msgstr "Kaupalliset poikkeukset suunnitelmaan sekä niiden syyt ja voimassaoloajat."
 
+#. js-lingui-id: rl/8FN
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Commit"
+msgstr ""
+
+#. js-lingui-id: w1DOR0
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Commit Override"
+msgstr ""
+
 #. js-lingui-id: 1JmJ2B
 #: src/modules/settings/admin-panel/constants/BillingArrangementTypeLabels.ts
 msgid "Committed seats"
@@ -7686,6 +7860,8 @@ msgstr "Yritykset"
 
 #. js-lingui-id: 7i8j3G
 #: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Company"
 msgstr "Yritys"
 
@@ -7710,6 +7886,11 @@ msgstr "Korvaus lokakuun käyttökatkosta"
 #: src/modules/settings/unsubscribers/utils/getMessageSuppressionReasonBadge.ts
 msgid "Complaint"
 msgstr "Valitus"
+
+#. js-lingui-id: bD8I7O
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Complete"
+msgstr ""
 
 #. js-lingui-id: 3WrMP5
 #: src/modules/settings/accounts/components/SettingsAccountsRowDropdownMenu.tsx
@@ -8261,6 +8442,11 @@ msgstr "Yhteystietojen automaattinen luonti"
 msgid "Contact your admin to continue using Workflow or AI features."
 msgstr "Ota yhteyttä ylläpitäjääsi jatkaaksesi työnkulku- tai AI-ominaisuuksien käyttöä."
 
+#. js-lingui-id: xDRw4L
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Contacted"
+msgstr ""
+
 #. js-lingui-id: vrs6yX
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
 msgid "container"
@@ -8441,6 +8627,28 @@ msgstr "Tähän tietueeseen linkitetyt keskustelut näkyvät täällä."
 #: src/modules/inbox/components/InboxPageListPane.tsx
 msgid "Conversations you can open will appear here."
 msgstr "Keskustelut, jotka voit avata, näkyvät täällä."
+
+#. js-lingui-id: GEMAvO
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Conversion"
+msgstr ""
+
+#. js-lingui-id: mTQLsL
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Conversion failed"
+msgstr ""
+
+#. js-lingui-id: hvZwVx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Convert"
+msgstr ""
+
+#. js-lingui-id: sUu7Wg
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Converted"
+msgstr ""
 
 #. js-lingui-id: HRGl1X
 #: src/modules/settings/members/components/MemberNameFields.tsx
@@ -8889,6 +9097,11 @@ msgstr "Liitteen lataaminen epäonnistui."
 msgid "Count"
 msgstr "Määrä"
 
+#. js-lingui-id: BkEIfl
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "COUNT"
+msgstr ""
+
 #. js-lingui-id: EkZfen
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
 #: src/modules/sign-in-background-mock/components/BackgroundMockTable.tsx
@@ -8900,10 +9113,10 @@ msgstr "Laske kaikki"
 msgid "Count by"
 msgstr "Laske kentän mukaan"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: U+UggV
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "Laske napsautukset ohjaamalla kampanjalinkit Twentyn kautta ennen alkuperäistä sivua."
+msgid "Count clicks by routing campaign links through Vigilant before the original page."
+msgstr ""
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -9154,6 +9367,16 @@ msgstr "Luo muistiinpano"
 msgid "Create or Update Record"
 msgstr "Luo tai päivitä tietue"
 
+#. js-lingui-id: BujAVb
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Create Process"
+msgstr ""
+
+#. js-lingui-id: a0EjD+
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Create Product"
+msgstr ""
+
 #. js-lingui-id: gSyzEV
 #: src/modules/onboarding/components/free-credits/OnboardingFreeCreditsPopoverContent.tsx
 #: src/pages/onboarding/CreateProfile.tsx
@@ -9164,6 +9387,11 @@ msgstr "Luo profiili"
 #: src/utils/title-utils.ts
 msgid "Create Profile"
 msgstr "Luo profiili"
+
+#. js-lingui-id: YFGreB
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Create Quote"
+msgstr ""
 
 #. js-lingui-id: Qjz7vW
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
@@ -9176,11 +9404,21 @@ msgstr "Luo tietue"
 msgid "Create Record"
 msgstr "Luo tietue"
 
+#. js-lingui-id: GXpFJW
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Create Record Type"
+msgstr ""
+
 #. js-lingui-id: fRYkDa
 #: src/modules/page-layout/widgets/timeline/components/WidgetActionTimelineCreateRelated.tsx
 #: src/modules/side-panel/hooks/useOpenCreateRelatedRecordInSidePanel.ts
 msgid "Create related"
 msgstr "Luo liittyvä"
+
+#. js-lingui-id: bsfMt3
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Create Report"
+msgstr ""
 
 #. js-lingui-id: RoyYUE
 #: src/modules/settings/roles/components/SettingsRolesList.tsx
@@ -9494,6 +9732,11 @@ msgstr "Tässä kuussa käytetyt krediitit"
 msgid "Crimson"
 msgstr "Karmiininpunainen"
 
+#. js-lingui-id: J5nbej
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Critical"
+msgstr ""
+
 #. js-lingui-id: 6Oaeoc
 #: src/modules/settings/logic-functions/components/tabs/SettingsLogicFunctionTestTab.tsx
 #: src/modules/settings/logic-functions/components/triggers/SettingsLogicFunctionCronTriggerSection.tsx
@@ -9547,11 +9790,18 @@ msgstr "Kumulatiivinen"
 msgid "currencies"
 msgstr "valuutat"
 
+#. js-lingui-id: W9narx
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+msgid "Currencies"
+msgstr ""
+
 #. js-lingui-id: Q2lUR2
 #: src/modules/object-record/record-field/ui/meta-types/input/components/CurrencyFieldInput.tsx
 #: src/modules/settings/data-model/constants/CompositeFieldSubFieldLabelMessages.ts
 #: src/modules/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton.tsx
 #: src/modules/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton.tsx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Currency"
 msgstr "Valuutta"
 
@@ -9565,6 +9815,16 @@ msgstr "Valuutta"
 #: src/modules/object-record/record-field/ui/form-types/components/FormCurrencyFieldInput.tsx
 msgid "Currency Code"
 msgstr "Valuuttakoodi"
+
+#. js-lingui-id: BGkqTw
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Currency code (e.g. EUR)"
+msgstr ""
+
+#. js-lingui-id: /6HSIS
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Currency Converter"
+msgstr ""
 
 #. js-lingui-id: oXgwB7
 #: src/modules/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton.tsx
@@ -9770,6 +10030,11 @@ msgstr "Mukautetut palveluntarjoajat ovat maksuttomia organisaatioille, joissa o
 #: src/modules/settings/admin-panel/ai/hooks/useCustomAiProviderAccess.ts
 msgid "Custom providers are complimentary up to {0} seats. This instance has {1}. Upgrade to add more."
 msgstr "Mukautetut palveluntarjoajat ovat maksuttomia enintään {0} käyttäjäpaikkaan asti. Tässä instanssissa on {1}. Päivitä lisätäksesi niitä."
+
+#. js-lingui-id: fVFRPv
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Custom Report Builder"
+msgstr ""
 
 #. js-lingui-id: jspdE3
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
@@ -10302,10 +10567,20 @@ msgstr "Virheenkorjaus"
 msgid "Decide which Sub-address fields you want to display"
 msgstr "Päätä, mitkä alikentät haluat näyttää"
 
+#. js-lingui-id: kqbORG
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Decisions"
+msgstr ""
+
 #. js-lingui-id: NdfaZV
 #: src/modules/settings/components/SettingsCounter.tsx
 msgid "Decrease value"
 msgstr "Pienennä arvoa"
+
+#. js-lingui-id: jz8hGr
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Decrypted"
+msgstr ""
 
 #. js-lingui-id: ovBPCi
 #: src/modules/advanced-text-editor/components/RichTextColorDropdown.tsx
@@ -10317,6 +10592,8 @@ msgstr "Pienennä arvoa"
 #: src/modules/settings/data-model/fields/forms/date/utils/getDisplayFormatLabel.ts
 #: src/pages/settings/ai/constants/SettingsAiAssistantFaceLabels.ts
 #: src/pages/settings/layout/SettingsLayoutPageLayoutDetail.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
 msgid "Default"
 msgstr "Oletus"
 
@@ -11231,6 +11508,11 @@ msgstr "Poista sääntö käytöstä lopettaaksesi tietueiden tarkistamisen sit�
 msgid "Disabled"
 msgstr "Pois käytöstä"
 
+#. js-lingui-id: CkO5Rq
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Disc %"
+msgstr ""
+
 #. js-lingui-id: bzSI52
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalEmailCard.tsx
 #: src/modules/side-panel/pages/compose-calendar-event/components/SidePanelComposeCalendarEventPage.tsx
@@ -11267,6 +11549,11 @@ msgstr "Discord"
 #: src/modules/settings/admin-panel/constants/BillingArrangementTypeLabels.ts
 msgid "Discount"
 msgstr "Alennus"
+
+#. js-lingui-id: ypJ62C
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Discount %"
+msgstr ""
 
 #. js-lingui-id: xt4a74
 #: src/modules/settings/security/components/SettingsSecurityAuthProvidersOptionsList.tsx
@@ -11570,6 +11857,11 @@ msgstr "Lataa tiedostoja"
 msgid "Download Files"
 msgstr "Lataa tiedostoja"
 
+#. js-lingui-id: KMdYRY
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Download PDF"
+msgstr ""
+
 #. js-lingui-id: BU+6gf
 #: src/modules/spreadsheet-import/steps/components/UploadStep/components/DropZone.tsx
 msgid "Download sample"
@@ -11582,6 +11874,7 @@ msgstr "Lataa esimerkkitiedosto"
 #: src/modules/object-core/workflows/versions/constants/CoreWorkflowVersionStatusLabels.ts
 #: src/modules/settings/applications/constants/ApplicationContentTypeConfigs.ts
 #: src/modules/workflow/workflow-diagram/utils/getWorkflowVersionStatusTagProps.ts
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Draft"
 msgstr "Luonnos"
 
@@ -12093,6 +12386,11 @@ msgstr ""
 msgid "Editor"
 msgstr "Editori"
 
+#. js-lingui-id: jSLCIQ
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Effective Commit"
+msgstr ""
+
 #. js-lingui-id: QyUT/d
 #: src/modules/ai-chat/components/AiModelTierInformationButton.tsx
 msgid "Effort"
@@ -12134,6 +12432,8 @@ msgstr "muuten jos"
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersInviteTab.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersTeamTab.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Email"
 msgstr "Sähköposti"
 
@@ -13182,10 +13482,25 @@ msgstr "Virhe tilauksen vaihdossa."
 msgid "Errors"
 msgstr "Virheet"
 
+#. js-lingui-id: 4MHNxd
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Escalated"
+msgstr ""
+
 #. js-lingui-id: 69KLIV
 #: src/modules/ui/navigation/hooks/useShortcutAccessibleKeyLabels.ts
 msgid "Escape"
 msgstr "Esc"
+
+#. js-lingui-id: 6LBoIO
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Est. value"
+msgstr ""
+
+#. js-lingui-id: RnNOP8
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Est. Value"
+msgstr ""
 
 #. js-lingui-id: JLxMta
 #: src/pages/settings/developers/SettingsDevelopers.tsx
@@ -13196,6 +13511,11 @@ msgstr "Määritä Webhooks-päätepisteet asynkronisten tapahtumien ilmoituksil
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
 msgid "Estimate a probability"
 msgstr "Arvioi todennäköisyys"
+
+#. js-lingui-id: 4VGkfh
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Estimated Total"
+msgstr ""
 
 #. js-lingui-id: MzEfu4
 #: src/modules/settings/privacy/components/SettingsPrivacyAiDataProcessing.tsx
@@ -13239,8 +13559,14 @@ msgstr "tapahtuma"
 #: src/modules/workflow/workflow-trigger/components/WorkflowEditTriggerAppEventForm.tsx
 #: src/modules/workflow/workflow-variables/constants/WorkflowPersistedOutputSchemaLabels.ts
 #: src/pages/settings/applications/tabs/SettingsApplicationTimelineActivityTypeSettingsTab.tsx
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
 msgid "Event"
 msgstr "Tapahtuma"
+
+#. js-lingui-id: wPPQFX
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Event Monitoring Log"
+msgstr ""
 
 #. js-lingui-id: cW8SdW
 #: src/modules/settings/event-logs/components/EventLogFilters.tsx
@@ -13914,10 +14240,20 @@ msgstr "Agentin luominen epäonnistui"
 msgid "Failed to create calendar event"
 msgstr "Kalenteritapahtuman luominen epäonnistui"
 
+#. js-lingui-id: aOug+/
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Failed to create lead"
+msgstr ""
+
 #. js-lingui-id: 8qnNWI
 #: src/modules/settings/mcp-servers/hooks/useCreateMcpServer.ts
 msgid "Failed to create MCP server"
 msgstr "MCP-palvelimen luominen epäonnistui"
+
+#. js-lingui-id: 2m7rOO
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Failed to create quote"
+msgstr ""
 
 #. js-lingui-id: +xlTfK
 #: src/modules/object-record/hooks/useCreateOneRecord.ts
@@ -14083,6 +14419,11 @@ msgstr "Liittyvien tietueiden linkittäminen tähän tapahtumaan epäonnistui"
 msgid "Failed to load agent details."
 msgstr "Agentin tietojen lataaminen epäonnistui."
 
+#. js-lingui-id: xdmqHK
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Failed to load approvals"
+msgstr ""
+
 #. js-lingui-id: dQLWeE
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceBillingArrangementsSection.tsx
 msgid "Failed to load billing arrangements."
@@ -14093,6 +14434,21 @@ msgstr "Laskutusjärjestelyjen lataaminen epäonnistui."
 #: src/modules/settings/billing/components/SettingsBillingPageLayout.tsx
 msgid "Failed to load billing plans"
 msgstr "Laskutussuunnitelmien lataaminen epäonnistui"
+
+#. js-lingui-id: dtxnXq
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Failed to load cases"
+msgstr ""
+
+#. js-lingui-id: fQcPwE
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Failed to load currencies"
+msgstr ""
+
+#. js-lingui-id: tiwNFs
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Failed to load forecast"
+msgstr ""
 
 #. js-lingui-id: mvgFp1
 #. placeholder {0}: error.message
@@ -14105,6 +14461,16 @@ msgstr "Front-komponentin lataaminen epäonnistui: {0}"
 msgid "Failed to load front component: {errorMessage}"
 msgstr "Front-komponentin lataaminen epäonnistui: {errorMessage}"
 
+#. js-lingui-id: MHxT3F
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Failed to load knowledge base"
+msgstr ""
+
+#. js-lingui-id: GOsuUx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Failed to load leads"
+msgstr ""
+
 #. js-lingui-id: wEebE8
 #: src/modules/settings/mcp-servers/components/SettingsMcpServerDetail.tsx
 msgid "Failed to load MCP server"
@@ -14114,6 +14480,31 @@ msgstr "MCP-palvelimen lataaminen epäonnistui"
 #: src/modules/settings/mcp-servers/components/SettingsMcpServersTable.tsx
 msgid "Failed to load MCP servers"
 msgstr "MCP-palvelimien lataaminen epäonnistui"
+
+#. js-lingui-id: Bgpn/g
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Failed to load products"
+msgstr ""
+
+#. js-lingui-id: lFGDBO
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Failed to load quotes"
+msgstr ""
+
+#. js-lingui-id: 4eorf9
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Failed to load record types"
+msgstr ""
+
+#. js-lingui-id: miO4ii
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Failed to load reports"
+msgstr ""
+
+#. js-lingui-id: 1kUO7G
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Failed to load security shield"
+msgstr ""
 
 #. js-lingui-id: VxZSi+
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdmins.tsx
@@ -14998,6 +15389,7 @@ msgstr "Ensimmäinen tapahtuma"
 #: src/modules/object-record/record-form/components/RecordFormFullNameFieldInput.tsx
 #: src/modules/object-record/record-form/components/RecordFormFullNameFieldInput.tsx
 #: src/modules/object-record/record-title-cell/components/RecordTitleFullNameFieldInput.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "First name"
 msgstr "Etunimi"
 
@@ -15109,6 +15501,11 @@ msgstr "Esimerkiksi: Suosittelisiko tämä asiakas palvelua palautteensa peruste
 #: src/modules/settings/roles/components/SettingsRolesDefaultRole.tsx
 msgid "For members who join without a role or lose theirs"
 msgstr "Jäsenille, jotka liittyvät ilman roolia tai menettävät roolinsa"
+
+#. js-lingui-id: K9x7GM
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Forecasts"
+msgstr ""
 
 #. js-lingui-id: glx6on
 #: src/modules/auth/sign-in-up/components/SignInUpGlobalScopeForm.tsx
@@ -15749,6 +16146,11 @@ msgstr "Goose"
 msgid "Grade on a scale"
 msgstr "Arvioi asteikolla"
 
+#. js-lingui-id: 48dyCy
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Grand Total"
+msgstr ""
+
 #. js-lingui-id: nE5VAt
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceCreditGrantModal.tsx
 msgid "Grant"
@@ -15869,6 +16271,11 @@ msgstr "Ryhmä"
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
 msgid "Group by"
 msgstr "Ryhmittäin"
+
+#. js-lingui-id: TogWK7
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Group by field"
+msgstr ""
 
 #. js-lingui-id: tyyaxS
 #: src/modules/side-panel/pages/page-layout/components/SidePanelPageLayoutRecordPageWidgetTypeSelect.tsx
@@ -16134,6 +16541,11 @@ msgstr "Ohjekeskus"
 msgid "Help improve Twenty"
 msgstr "Auta parantamaan Twentyä"
 
+#. js-lingui-id: CgrULx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Helpful"
+msgstr ""
+
 #. js-lingui-id: tIb8bD
 #: src/modules/ai-chat/constants/AiChatAssistantAvatarShapeLabels.ts
 msgid "Hexagon"
@@ -16257,6 +16669,7 @@ msgstr "Piilota järjestelmäindeksit"
 
 #. js-lingui-id: yx/fMc
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "High"
 msgstr "Korkea"
 
@@ -16768,10 +17181,10 @@ msgstr "Tuo vain valitut kansiot/tunnisteet"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "Tuo tai lisää MCP-määritys JetBrainsin asetuksista."
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: NER1IW
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "Tuo liitetyt tiedostot Twentyyn. Selvitä, mitä tietueita ne sisältävät, ja muokkaa työtila niiden ympärille: käytä sopivat objektit ja kentät uudelleen, lisää puuttuvat ja luo sitten tietueet sekä linkitä ne toisiinsa."
+msgid "Import the attached files into Vigilant. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr ""
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -17733,6 +18146,11 @@ msgstr "Työn nimi"
 msgid "Job rate limit"
 msgstr "Työn nopeusraja"
 
+#. js-lingui-id: qMgKul
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Job title"
+msgstr ""
+
 #. js-lingui-id: 27z+FV
 #: src/pages/onboarding/CreateProfile.tsx
 msgid "Job Title"
@@ -17836,11 +18254,11 @@ msgstr "Jatka avausteni seurantaa"
 msgid "Keep tracking my opens and clicks"
 msgstr "Jatka avausteni ja napsautusteni seurantaa"
 
-#. js-lingui-id: TOIQKe
+#. js-lingui-id: xuUbwK
 #: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
 #: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Twenty"
-msgstr "Pidä Twenty"
+msgid "Keep Vigilant"
+msgstr ""
 
 #. js-lingui-id: 7sMeHQ
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/KeyValuePairInput.tsx
@@ -17891,6 +18309,12 @@ msgstr "Avaimet"
 #: src/modules/validation-rules/components/SettingsValidationRuleHelperDetails.tsx
 msgid "Keyword"
 msgstr "Avainsana"
+
+#. js-lingui-id: yWH3P0
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Knowledge Base"
+msgstr ""
 
 #. js-lingui-id: h6S9Yz
 #: src/modules/localization/hooks/useLocaleOptions.ts
@@ -18150,6 +18574,7 @@ msgstr "Viimeisin viesti"
 #: src/modules/object-record/record-title-cell/components/RecordTitleFullNameFieldInput.tsx
 #: src/modules/settings/members/components/MemberNameFields.tsx
 #: src/pages/onboarding/CreateProfile.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Last name"
 msgstr ""
 
@@ -18330,6 +18755,13 @@ msgstr "Ulkoasut"
 #: src/modules/settings/applications/constants/ApplicationContentTypeConfigs.ts
 msgid "Layouts for record pages, dashboards and other pages"
 msgstr "Tietuesivujen, kojelautojen ja muiden sivujen asettelut"
+
+#. js-lingui-id: LhgWCf
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Leads"
+msgstr ""
 
 #. js-lingui-id: zwWKhA
 #: src/modules/information-banner/components/maintenance/InformationBannerMaintenance.tsx
@@ -18646,6 +19078,11 @@ msgstr "Viivakaavio"
 msgid "Line height"
 msgstr "Riviväli"
 
+#. js-lingui-id: XOxXXw
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Line item"
+msgstr ""
+
 #. js-lingui-id: vQ2Ad9
 #: src/modules/settings/mcp-servers/components/SettingsMcpServerFormFields.tsx
 msgid "linear"
@@ -18768,6 +19205,11 @@ msgstr "Luettelo monistettu, sisältää {memberCount, plural, one {# jäsenen} 
 #: src/modules/advanced-text-editor/constants/RichTextBlockSlashCommands.ts
 msgid "List item that hides its content"
 msgstr "Luettelokohta, joka piilottaa sisältönsä"
+
+#. js-lingui-id: iY1X5D
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "List Price"
+msgstr ""
 
 #. js-lingui-id: 3xTn5L
 #: src/modules/views/types/ViewType.ts
@@ -19203,6 +19645,7 @@ msgstr "Rakastunut"
 
 #. js-lingui-id: nTWWCZ
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Low"
 msgstr "Matala"
 
@@ -19495,6 +19938,11 @@ msgstr "Kauppapaikka"
 msgid "Marketplace catalog synchronization started."
 msgstr "Markkinapaikan luettelon synkronointi aloitettu."
 
+#. js-lingui-id: ruTkfo
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Masked"
+msgstr ""
+
 #. js-lingui-id: 8r6vNs
 #. placeholder {0}: fieldLabel ?? ''
 #: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/UnmatchColumn.tsx
@@ -19684,6 +20132,7 @@ msgstr "Median käyttöä koskevat pyynnöt"
 
 #. js-lingui-id: agPptk
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Medium"
 msgstr "Keskitaso"
 
@@ -19980,6 +20429,11 @@ msgstr "Pienin"
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
 msgid "Min range"
 msgstr "Minimirajoitus"
+
+#. js-lingui-id: XASdzQ
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Min threshold"
+msgstr ""
 
 #. js-lingui-id: 8GG+Pa
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
@@ -20415,6 +20869,11 @@ msgstr "Siirtää käynnissä olevan kokeilujakson päättymisen tähän päivä
 msgid "ms"
 msgstr "millisekuntia"
 
+#. js-lingui-id: Q64S7X
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Multi-Currency & Exchange Rates"
+msgstr ""
+
 #. js-lingui-id: SAcUP6
 #: src/modules/settings/data-model/constants/SettingsNonCompositeFieldTypeConfigs.ts
 msgctxt "Field type"
@@ -20553,6 +21012,10 @@ msgstr "N/A"
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeyDetail.tsx
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeysNew.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersTeamTab.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 #: src/testing/mock-data/tableData.ts
 msgid "Name"
 msgstr "Nimi"
@@ -20677,6 +21140,11 @@ msgstr "Tarvitsee valintakentän"
 msgid "Needs input"
 msgstr "Tarvitsee syötettä"
 
+#. js-lingui-id: K7lqZC
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Needs Review"
+msgstr ""
+
 #. js-lingui-id: wW3b68
 #: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/log-console/constants/LogConsoleWebhookStatusColumn.tsx
@@ -20726,6 +21194,8 @@ msgstr "Ei koskaan, Twenty eikä palveluntarjoajat"
 #: src/modules/ui/navigation/navigation-drawer/components/NavigationDrawerItem.tsx
 #: src/pages/settings/accounts/SettingsNewAccount.tsx
 #: src/pages/settings/data-model/SettingsNewObject.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "New"
 msgstr "Uusi"
 
@@ -20767,6 +21237,11 @@ msgstr "Uusi AI-keskustelu"
 #: src/pages/settings/admin-panel/SettingsAdminNewAiProvider.tsx
 msgid "New AI Provider"
 msgstr "Uusi AI-tarjoaja"
+
+#. js-lingui-id: FyGKoq
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "New Approval Process"
+msgstr ""
 
 #. js-lingui-id: 2qr/61
 #: src/pages/settings/security/SettingsSecurityApprovedAccessDomain.tsx
@@ -20895,6 +21370,11 @@ msgstr "Uusi avain"
 msgid "New Key"
 msgstr "Uusi avain"
 
+#. js-lingui-id: erNgjI
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "New Lead"
+msgstr ""
+
 #. js-lingui-id: +7nlzA
 #: src/pages/settings/billing/SettingsBillingLimits.tsx
 #: src/pages/settings/billing/SettingsBillingNewLimit.tsx
@@ -20932,6 +21412,11 @@ msgstr "Uusi objekti"
 #: src/pages/auth/PasswordReset.tsx
 msgid "New Password"
 msgstr "Uusi salasana"
+
+#. js-lingui-id: pThh6y
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "New Record Type"
+msgstr ""
 
 #. js-lingui-id: b7dIer
 #: src/modules/settings/roles/role-permissions/object-overrides/components/SettingsRolePermissionsObjectOverrideNewRuleButton.tsx
@@ -20975,6 +21460,11 @@ msgstr "Uusi SSO-konfiguraatio"
 #: src/pages/settings/security/SettingsSecuritySsoIdentifyProvider.tsx
 msgid "New SSO provider"
 msgstr "Uusi SSO-tarjoaja"
+
+#. js-lingui-id: eTfA4M
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "New Support Case"
+msgstr ""
 
 #. js-lingui-id: 3YvS+c
 #: src/modules/navigation/components/MainNavigationDrawerAddTabButton.tsx
@@ -21816,6 +22306,11 @@ msgstr "Maksutapaa ei löytynyt. Päivitä laskutustietosi."
 msgid "No provenance attestation was found for this package. Publish it from GitHub Actions with npm trusted publishing, then try claiming again."
 msgstr "Tälle paketille ei löytynyt provenance-todennetta. Julkaise se GitHub Actionsista käyttäen npm trusted publishing -toimintoa ja yritä sitten ottaa se uudelleen omistukseesi."
 
+#. js-lingui-id: xMVHjo
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "No queue"
+msgstr ""
+
 #. js-lingui-id: fHi2Mr
 #: src/modules/settings/application-monitoring/components/ApplicationMonitoring.tsx
 msgid "No rate limit hit in this period"
@@ -22004,6 +22499,11 @@ msgstr "SingleSignOnService-palvelua, jolla on HTTP-Redirect- tai HTTP-POST-sido
 #: src/modules/ai-chat/composer/components/AiChatAddMenuSkillsPage.tsx
 msgid "No skills found"
 msgstr "Taitoja ei löytynyt"
+
+#. js-lingui-id: iwU1WV
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "No SLA entitlement"
+msgstr ""
 
 #. js-lingui-id: JXsce6
 #: src/modules/page-layout/widgets/call-recording/utils/getCallRecordingStatusDisplayConfiguration.ts
@@ -22651,6 +23151,8 @@ msgstr "objekti"
 #: src/pages/settings/layout/SettingsLayoutPageLayoutDetail.tsx
 #: src/pages/settings/layout/SettingsLayoutPageLayoutDetail.tsx
 #: src/pages/settings/layout/SettingsLayoutViewDetail.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Object"
 msgstr "Objekti"
 
@@ -22673,6 +23175,11 @@ msgstr "Objektitapahtumat"
 #: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 msgid "Object ID"
 msgstr "Objektin ID"
+
+#. js-lingui-id: afsWF6
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Object name"
+msgstr ""
 
 #. js-lingui-id: PezPrT
 #: src/modules/object-record/record-index/components/RecordIndexEmptyStateNotShared.tsx
@@ -23113,6 +23620,11 @@ msgstr "Avaa sovelluksen asetukset"
 msgid "Open as link"
 msgstr "Avaa linkkinä"
 
+#. js-lingui-id: oykxYV
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Open Case"
+msgstr ""
+
 #. js-lingui-id: 6I7cJR
 #: src/modules/command-menu-item/engine-command/constants/EngineComponentKeyHeadlessComponentMap.tsx
 msgid "Open chat"
@@ -23317,6 +23829,7 @@ msgstr "Toimenpiteet"
 
 #. js-lingui-id: 4MyDFl
 #: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Opportunities"
 msgstr "Mahdollisuudet"
 
@@ -23708,7 +24221,18 @@ msgstr "Oma tietokantaskeema"
 #: src/pages/settings/admin-panel/SettingsAdminApplicationRegistrationClaims.tsx
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationGeneralInfo.tsx
 #: src/pages/settings/applications/SettingsApplicationRegistrationDetails.tsx
+#: src/pages/vigilant/VigilantForecastingPage.tsx
 msgid "Owner"
+msgstr ""
+
+#. js-lingui-id: cyCCiv
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Owner ID"
+msgstr ""
+
+#. js-lingui-id: Z6+uGK
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Owner Name"
 msgstr ""
 
 #. js-lingui-id: oDAEQq
@@ -23829,10 +24353,10 @@ msgstr "Sivun asettelut"
 msgid "Page name"
 msgstr "Sivun nimi"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: tL5IUO
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "Sivua ei löydy | Twenty"
+msgid "Page Not Found | Vigilant"
+msgstr ""
 
 #. js-lingui-id: QbrUIo
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -23869,6 +24393,11 @@ msgstr ""
 #: src/pages/settings/ai/SettingsToolDetail.tsx
 msgid "Parameters"
 msgstr "Parametrit"
+
+#. js-lingui-id: YUpxD+
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Parent Role ID (optional)"
+msgstr ""
 
 #. js-lingui-id: MZHPuB
 #: src/modules/ai-chat/usage/components/AiChatContextChatDetailsFields.tsx
@@ -24035,6 +24564,7 @@ msgstr "Maksu onnistui."
 
 #. js-lingui-id: CcK+Ft
 #: src/pages/settings/admin-panel/SettingsAdminNewAiModel.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "PDF"
 msgstr "PDF"
 
@@ -24133,6 +24663,11 @@ msgstr ""
 #: src/modules/settings/event-logs/components/EventLogFilters.tsx
 msgid "Period"
 msgstr "Jakso"
+
+#. js-lingui-id: zI2Hzr
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Period (e.g. 2026-Q4)"
+msgstr ""
 
 #. js-lingui-id: wSpwGR
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
@@ -24370,6 +24905,16 @@ msgstr "Kiinnitetty kenttä"
 #: src/modules/page-layout/components/PageLayoutRecordIdentifierBar.tsx
 msgid "Pinned tab, always shown on the left"
 msgstr "Kiinnitetty välilehti, joka näkyy aina vasemmalla"
+
+#. js-lingui-id: 67RoFa
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Pipeline"
+msgstr ""
+
+#. js-lingui-id: WCJKfX
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Pipeline Forecasting"
+msgstr ""
 
 #. js-lingui-id: hx1ePY
 #: src/modules/workflow/workflow-steps/workflow-actions/form-action/components/WorkflowFormFieldSettingsNumber.tsx
@@ -24615,6 +25160,11 @@ msgstr "Valmistellaan transkriptiota"
 msgid "Preparing…"
 msgstr "Valmistellaan…"
 
+#. js-lingui-id: VnVq47
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Presented"
+msgstr ""
+
 #. js-lingui-id: NwnQoz
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Preset link"
@@ -24729,6 +25279,16 @@ msgstr "Edellinen vaihe"
 msgid "Previous value:"
 msgstr "Edellinen arvo:"
 
+#. js-lingui-id: JjLNRG
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Price book name"
+msgstr ""
+
+#. js-lingui-id: hk6Qbz
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Price Books"
+msgstr ""
+
 #. js-lingui-id: aHCEmh
 #: src/pages/settings/admin-panel/SettingsAdminNewAiModel.tsx
 msgid "Pricing"
@@ -24787,6 +25347,7 @@ msgstr "Priorisoitu"
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 #: src/modules/settings/components/SettingsDnsRecordsTable.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Priority"
 msgstr "Prioriteetti"
 
@@ -24839,6 +25400,16 @@ msgstr "Todennäköisyydet"
 msgid "Probability of true"
 msgstr "Tosi-arvon todennäköisyys"
 
+#. js-lingui-id: 1B9XX0
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Process"
+msgstr ""
+
+#. js-lingui-id: BS1QJr
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Process name"
+msgstr ""
+
 #. js-lingui-id: vrnnn9
 #: src/modules/activities/calendar/components/CalendarEventCallRecorderAvatar.tsx
 msgid "Processing"
@@ -24860,11 +25431,31 @@ msgstr "Käsittelyalue"
 msgid "Processing..."
 msgstr "Käsitellään..."
 
+#. js-lingui-id: K47k8R
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Product"
+msgstr ""
+
+#. js-lingui-id: mZW+k8
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Product name"
+msgstr ""
+
 #. js-lingui-id: L/DLV1
 #: src/pages/settings/communications/SettingsWorkspaceNewUnsubscribeTopic.tsx
 #: src/pages/settings/communications/SettingsWorkspaceUnsubscribeTopicDetail.tsx
 msgid "Product news and tips, once a month"
 msgstr "Tuoteuutisia ja vinkkejä kerran kuukaudessa"
+
+#. js-lingui-id: N0qXpE
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Products"
+msgstr ""
+
+#. js-lingui-id: 7kjtSU
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Products & Price Books"
+msgstr ""
 
 #. js-lingui-id: N0/YTc
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
@@ -24991,8 +25582,14 @@ msgstr "Julkiset aiheet näkyvät vastaanottajan asetussivulla."
 
 #. js-lingui-id: EEYbdt
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalFrontComponentCard.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
 msgid "Publish"
 msgstr "Julkaise"
+
+#. js-lingui-id: J9YETK
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Publish Article"
+msgstr ""
 
 #. js-lingui-id: zSYgxW
 #: src/pages/settings/applications/tabs/SettingsApplicationRegistrationDistributionTab.tsx
@@ -25015,6 +25612,16 @@ msgstr "Purppura"
 #: src/modules/ai-chat/message-content/components/CodeExecutionDisplay.tsx
 msgid "Python Code Execution"
 msgstr "Python-koodin suoritus"
+
+#. js-lingui-id: oWXNE5
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Qty"
+msgstr ""
+
+#. js-lingui-id: hi3Du/
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Qualified"
+msgstr ""
 
 #. js-lingui-id: VbWX2u
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -25108,6 +25715,11 @@ msgstr "Kysymykset ohitettu"
 msgid "Queue information is not available because the worker is down"
 msgstr "Jonotiedot eivät ole saatavilla, koska työntekijä on poissa käytöstä"
 
+#. js-lingui-id: Io9Y1D
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Queue name"
+msgstr ""
+
 #. js-lingui-id: e9OqcR
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkerQueueMetricsSection.tsx
 msgid "Queue performance"
@@ -25128,10 +25740,26 @@ msgstr "Jonossa"
 msgid "Queued messages"
 msgstr "Jonossa olevat viestit"
 
+#. js-lingui-id: fjYES5
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Queues & SLA Entitlements"
+msgstr ""
+
 #. js-lingui-id: WmhhWd
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Quick install"
 msgstr "Pika-asennus"
+
+#. js-lingui-id: vEkTR9
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Quota"
+msgstr ""
+
+#. js-lingui-id: X8ZsIT
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Quota & Commit Override"
+msgstr ""
 
 #. js-lingui-id: h3jEHK
 #: src/modules/advanced-text-editor/extensions/slash-command/DefaultSlashCommands.ts
@@ -25146,6 +25774,27 @@ msgstr "lainaus"
 #: src/modules/advanced-text-editor/hooks/useTurnIntoBlockOptions.ts
 msgid "Quote"
 msgstr "Lainaus"
+
+#. js-lingui-id: fHNhS3
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Quote #"
+msgstr ""
+
+#. js-lingui-id: p/VJoI
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Quote title"
+msgstr ""
+
+#. js-lingui-id: eWLklq
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Quotes"
+msgstr ""
+
+#. js-lingui-id: qtKwuF
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Quotes & PDFs"
+msgstr ""
 
 #. js-lingui-id: 4JbV5W
 #: src/modules/ai/utils/tool-display/getToolDisplayMessage.ts
@@ -25172,6 +25821,16 @@ msgstr "Nopeusrajoitettu"
 #: src/modules/settings/application-monitoring/components/ApplicationMonitoring.tsx
 msgid "Rate limits"
 msgstr "Nopeusrajat"
+
+#. js-lingui-id: BcFH1G
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Rate to base"
+msgstr ""
+
+#. js-lingui-id: 77dYP0
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Rate to Base"
+msgstr ""
 
 #. js-lingui-id: z1U/Fh
 #: src/modules/ui/field/input/components/RatingInput.tsx
@@ -25507,6 +26166,7 @@ msgstr "tietue"
 #: src/modules/workflow/workflow-steps/workflow-actions/form-action/constants/FormSelectFieldTypeOptions.ts
 #: src/modules/workflow/workflow-variables/utils/generate/computeStepOutputSchema.ts
 #: src/modules/workflow/workflow-variables/utils/generate/generateFindRecordsOutputSchema.ts
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Record"
 msgstr "Tietue"
 
@@ -25606,6 +26266,11 @@ msgstr "Tietue päivitetään"
 msgid "Record label"
 msgstr "Tietueen otsikko"
 
+#. js-lingui-id: QeB7cw
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Record label (e.g. Q-1001)"
+msgstr ""
+
 #. js-lingui-id: XueM/X
 #: src/modules/inbox/constants/InboxLayoutOptions.ts
 #: src/modules/settings/data-model/object-details/components/tabs/ObjectLayout.tsx
@@ -25643,6 +26308,17 @@ msgstr "Tietueen teksti"
 #: src/modules/workflow/workflow-trigger/components/WorkflowEditTriggerDatabaseEventForm.tsx
 msgid "Record Type"
 msgstr "Tietuetyyppi"
+
+#. js-lingui-id: n03LYn
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Record type name (e.g. Enterprise Deal)"
+msgstr ""
+
+#. js-lingui-id: ueOiP4
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Record Types"
+msgstr ""
 
 #. js-lingui-id: Sn+a2t
 #: src/modules/object-core/agents/components/CoreAgentDataAccessSection.tsx
@@ -25852,12 +26528,14 @@ msgstr "Rekisteröity Twentyyn virallisena sovelluksena {appName}"
 
 #. js-lingui-id: 1t/NnN
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalArgumentsCard.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Reject"
 msgstr "Hylkää"
 
 #. js-lingui-id: ekCRTP
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalDecidedDetails.tsx
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalStatusRenderer.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Rejected"
 msgstr "Hylätty"
 
@@ -26389,15 +27067,36 @@ msgstr "Vastaa kaikille"
 msgid "Replying to"
 msgstr "Vastataan henkilölle"
 
+#. js-lingui-id: gjpdaf
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Report"
+msgstr ""
+
 #. js-lingui-id: Q3LOVJ
 #: src/modules/settings/applications/components/SettingsApplicationAboutSidebar.tsx
 msgid "Report an issue"
 msgstr "Ilmoita ongelmasta"
 
+#. js-lingui-id: uNQ40X
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Report name"
+msgstr ""
+
+#. js-lingui-id: M7/mjk
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Report Output"
+msgstr ""
+
 #. js-lingui-id: t9yxlZ
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
 msgid "Reports"
 msgstr "Raportit"
+
+#. js-lingui-id: WjcCCM
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Reports & Stage Analytics"
+msgstr ""
 
 #. js-lingui-id: OlFf9i
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/WorkflowRunStepLogsHttpRequestDetail.tsx
@@ -26585,6 +27284,11 @@ msgstr "Muuta tulosteen kokoa"
 #: src/modules/side-panel/components/SidePanelForDesktop.tsx
 msgid "Resize side panel"
 msgstr "Muuta sivupaneelin kokoa"
+
+#. js-lingui-id: nvAt0H
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Resource"
+msgstr ""
 
 #. js-lingui-id: N0vrR6
 #: src/modules/settings/billing/components/internal/ResourceCreditPriceSelector.tsx
@@ -26849,12 +27553,28 @@ msgstr "rooli"
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeyDetail.tsx
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeysNew.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersInviteTab.tsx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
 msgid "Role"
 msgstr "Rooli"
 
 #. js-lingui-id: l2yKTq
 #: src/modules/object-core/agents/components/CoreAgentNewRoleDraftEffect.tsx
 msgid "Role for {agentLabel} agent"
+msgstr ""
+
+#. js-lingui-id: 9DJqY3
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Role Hierarchy"
+msgstr ""
+
+#. js-lingui-id: PQ4GEs
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Role ID"
+msgstr ""
+
+#. js-lingui-id: F73IHH
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Role Label"
 msgstr ""
 
 #. js-lingui-id: iSfzXo
@@ -26967,6 +27687,7 @@ msgstr "Rivitason suojaus"
 
 #. js-lingui-id: OXexf7
 #: src/modules/advanced-text-editor/constants/RichTextBlockSlashCommands.ts
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "rows"
 msgstr "rivit"
 
@@ -27015,6 +27736,11 @@ msgstr "Säännön valinnat"
 msgid "Rule updated."
 msgstr "Sääntö päivitetty."
 
+#. js-lingui-id: 3JjdaA
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Run"
+msgstr ""
+
 #. js-lingui-id: 1GQ5z+
 #: src/modules/workflow/workflow-steps/workflow-actions/mcp-tool-action/components/McpToolTestResult.tsx
 msgid "Run a test to see what the tool returns and use its fields in the next steps."
@@ -27040,6 +27766,11 @@ msgstr "Suorita koodia"
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useActionRolePermissionFlagConfig.ts
 msgid "Run code to analyze files and data"
 msgstr "Suorittaa koodia tiedostojen ja datan analysointiin"
+
+#. js-lingui-id: I2UZ8G
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Run Escalation Rules"
+msgstr ""
 
 #. js-lingui-id: UPaWvi
 #: src/modules/settings/logic-functions/components/tabs/SettingsLogicFunctionTestTab.tsx
@@ -27251,6 +27982,21 @@ msgstr "Tallenna kohde"
 msgid "Save or cancel dashboard changes before editing the layout."
 msgstr "Tallenna tai peruuta kojelaudan muutokset ennen asettelun muokkaamista."
 
+#. js-lingui-id: wtlvfp
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Save Quote"
+msgstr ""
+
+#. js-lingui-id: LuBPbq
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Save Rate"
+msgstr ""
+
+#. js-lingui-id: ijiSZU
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Save Role Node"
+msgstr ""
+
 #. js-lingui-id: haaI+P
 #: src/pages/settings/accounts/SettingsApplicationPreferencesDetail.tsx
 #: src/pages/settings/applications/SettingsApplicationDetails.tsx
@@ -27334,6 +28080,11 @@ msgstr "Ajastettu muutos"
 msgid "Scheduled maintenance: {startFormatted} — {endFormatted}"
 msgstr "Suunniteltu huolto: {startFormatted} — {endFormatted}"
 
+#. js-lingui-id: oZppdg
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Scheduled Subscriptions"
+msgstr ""
+
 #. js-lingui-id: SxCO0O
 #: src/modules/ai-chat/tool-calls/components/AiChatSchedulingPreferences.tsx
 msgid "Scheduling preferences"
@@ -27364,6 +28115,7 @@ msgstr "Käyttöoikeuslaajuudet"
 
 #. js-lingui-id: Eq6YVV
 #: src/modules/workflow/workflow-variables/utils/generate/generateClassifyOutputSchema.ts
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Score"
 msgstr "Pisteet"
 
@@ -27541,6 +28293,11 @@ msgstr "Etsi mitä tahansa kenttää"
 #: src/modules/settings/roles/role-assignment/components/SettingsRoleAssignmentEntityPickerDropdown.tsx
 msgid "Search API keys"
 msgstr "Etsi API-avaimia"
+
+#. js-lingui-id: a8do19
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Search articles..."
+msgstr ""
 
 #. js-lingui-id: fLbp9m
 #: src/modules/ai-chat/tool-calls/components/AiChatSchedulingPreferences.tsx
@@ -28419,6 +29176,21 @@ msgstr "Valitse operandi"
 msgid "Select options"
 msgstr "Valitse vaihtoehdot"
 
+#. js-lingui-id: HD6/pm
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Select price book"
+msgstr ""
+
+#. js-lingui-id: FiH6Vd
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Select process"
+msgstr ""
+
+#. js-lingui-id: F6h84B
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Select product"
+msgstr ""
+
 #. js-lingui-id: TC9hnQ
 #: src/modules/ai-chat/composer/components/AiChatNewThreadRecipientPicker.tsx
 msgid "Select recipients"
@@ -28768,6 +29540,11 @@ msgstr "Palvelinmuuttujat"
 msgid "Server variables are applied to all workspace installations."
 msgstr "Palvelinmuuttujat koskevat kaikkia työtilan asennuksia."
 
+#. js-lingui-id: PIeBfu
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Service Cases & SLAs"
+msgstr ""
+
 #. js-lingui-id: LUc0oL
 #: src/modules/settings/security/components/sso/SettingsSsoSamlForm.tsx
 msgid "Service Provider Details"
@@ -28798,6 +29575,11 @@ msgstr "Istunnot"
 msgid "Set {placeholderForEmptyCell}"
 msgstr "Aseta {placeholderForEmptyCell}"
 
+#. js-lingui-id: DKldTu
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Set as Base"
+msgstr ""
+
 #. js-lingui-id: PPcets
 #: src/modules/settings/data-model/fields/forms/select/components/SettingsDataModelFieldSelectFormOptionRow.tsx
 msgid "Set as default"
@@ -28812,6 +29594,11 @@ msgstr "Aseta ensisijaiseksi"
 #: src/modules/object-record/record-field/ui/meta-types/input/components/MultiItemFieldMenuItem.tsx
 msgid "Set as Primary"
 msgstr "Aseta ensisijaiseksi"
+
+#. js-lingui-id: yElUn2
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Set Entry Price"
+msgstr ""
 
 #. js-lingui-id: qFjlHh
 #: src/modules/side-panel/pages/page-layout/components/NewFieldDefaultVisibilitySwitch.tsx
@@ -28833,6 +29620,11 @@ msgstr "Aseta raja tälle työtilalle"
 #: src/pages/auth/PasswordReset.tsx
 msgid "Set Password"
 msgstr "Aseta salasana"
+
+#. js-lingui-id: m8gI1F
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Set Quota"
+msgstr ""
 
 #. js-lingui-id: qNbuWB
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
@@ -28992,6 +29784,11 @@ msgstr "Aseta 2FA:si"
 msgid "Seventh"
 msgstr "Seitsemäs"
 
+#. js-lingui-id: BDHA/i
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Severity"
+msgstr ""
+
 #. js-lingui-id: WkbAmY
 #: src/modules/object-core/agents/components/CoreAgentAvatarPicker.tsx
 #: src/pages/settings/ai/components/SettingsAiAssistantCustomizeMenu.tsx
@@ -29072,6 +29869,11 @@ msgstr "Jaettu tietue"
 msgid "Sharing record"
 msgstr "Jaetaan tietuetta"
 
+#. js-lingui-id: Dtut+W
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Sharing Rules"
+msgstr ""
+
 #. js-lingui-id: Z+MFnO
 #: src/modules/side-panel/pages/share-record/components/SidePanelShareRecordContent.tsx
 msgid "Sharing settings could not be loaded."
@@ -29081,6 +29883,16 @@ msgstr "Jakamisasetuksia ei voitu ladata."
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
 msgid "Sharing with Twenty"
 msgstr "Jakaminen Twentyn kanssa"
+
+#. js-lingui-id: c14FqT
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Shield & Role Hierarchy"
+msgstr ""
+
+#. js-lingui-id: +3Ydax
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+msgid "Shield & Security"
+msgstr ""
 
 #. js-lingui-id: PGetcZ
 #: src/modules/ui/navigation/hooks/useShortcutAccessibleKeyLabels.ts
@@ -29522,11 +30334,28 @@ msgstr "Ohita liitosobjekti (kuten monesta moneen -suhteissa)"
 msgid "Skipped"
 msgstr "Ohitetut"
 
+#. js-lingui-id: y90mqQ
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "SKU"
+msgstr ""
+
 #. js-lingui-id: BIZl8w
 #: src/modules/ui/input/hooks/useColorLabels.ts
 #: src/pages/settings/ai/constants/SettingsAiAssistantColorLabels.ts
 msgid "Sky"
 msgstr "Taivaansininen"
+
+#. js-lingui-id: R7s5tf
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "SLA entitlement name"
+msgstr ""
+
+#. js-lingui-id: VbkQOt
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "SLA Milestones"
+msgstr ""
 
 #. js-lingui-id: u9Z+qJ
 #: src/pages/settings/ai/constants/SettingsAiAssistantFaceLabels.ts
@@ -29927,6 +30756,11 @@ msgstr ""
 msgid "Stacks on top of your plan and never expires"
 msgstr "Lisätään tilauksesi päälle eikä vanhene koskaan"
 
+#. js-lingui-id: 3PRxO3
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Stage"
+msgstr ""
+
 #. js-lingui-id: ErU1td
 #: src/modules/views/view-picker/components/ViewPickerContentCreateMode.tsx
 msgid "Stages"
@@ -30128,8 +30962,18 @@ msgstr "Tilastot"
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Status"
 msgstr "Tila"
+
+#. js-lingui-id: m6egHK
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Status update failed"
+msgstr ""
 
 #. js-lingui-id: Db4W3/
 #: src/modules/object-core/workflows/constants/CoreWorkflowFilterFields.ts
@@ -30141,6 +30985,11 @@ msgstr "Tilat"
 #: src/pages/settings/community/SettingsCommunity.tsx
 msgid "Stay up to date with product news and community updates."
 msgstr "Pysy ajan tasalla tuoteuutisista ja yhteisöpäivityksistä."
+
+#. js-lingui-id: cj1/wV
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Step"
+msgstr ""
 
 #. js-lingui-id: lATgy+
 #: src/modules/workflow/workflow-steps/filters/components/WorkflowStepFilterGroupOptionsDropdown.tsx
@@ -30349,6 +31198,7 @@ msgstr ""
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalEmailReview.tsx
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalEmailReview.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Subject"
 msgstr "Aihe"
 
@@ -30372,13 +31222,24 @@ msgstr "Aihetta ei jaettu"
 msgid "Subject, body and attachments will be shared with your team."
 msgstr "Aihe, runko ja liitteet jaetaan tiimisi kanssa."
 
+#. js-lingui-id: SuJTFv
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Submission failed"
+msgstr ""
+
 #. js-lingui-id: hQRttt
 #: src/modules/ai-chat/tool-calls/components/AiChatFormCardContent.tsx
 #: src/modules/auth/sign-in-up/components/internal/SignInUpTwoFactorAuthenticationVerification.tsx
 #: src/modules/spreadsheet-import/steps/components/ValidationStep/ValidationStep.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/form-action/components/WorkflowFormStepSubmitButton.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Submit"
 msgstr "Lähetä"
+
+#. js-lingui-id: XAZUbJ
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Submit Record for Approval"
+msgstr ""
 
 #. js-lingui-id: amVqRj
 #: src/modules/settings/privacy/components/SettingsPrivacyCompliance.tsx
@@ -30387,8 +31248,14 @@ msgstr "Alikäsittelijät"
 
 #. js-lingui-id: EDl9kS
 #: src/modules/information-banner/components/billing/InformationBannerNoBillingSubscription.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Subscribe"
 msgstr "Tilaa"
+
+#. js-lingui-id: zRqfV4
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Subscribe email"
+msgstr ""
 
 #. js-lingui-id: ShbDuS
 #: src/modules/ai-chat/usage/components/AiChatWorkspaceCreditsExhaustedBanner.tsx
@@ -30504,6 +31371,11 @@ msgstr "Ehdotukset"
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationShortLabel.ts
 msgid "Sum"
 msgstr "Summa"
+
+#. js-lingui-id: hCREvG
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "SUM"
+msgstr ""
 
 #. js-lingui-id: UjjqZc
 #: src/modules/ai-chat/suggested-prompts/contextual-suggested-prompts.ts
@@ -30903,6 +31775,11 @@ msgstr "Keskustele tiimimme kanssa"
 msgid "Tarball"
 msgstr "Tar-paketti"
 
+#. js-lingui-id: IArASR
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Target object (e.g. quote)"
+msgstr ""
+
 #. js-lingui-id: sceIIK
 #: src/modules/settings/data-model/fields/forms/morph-relation/components/SettingsDataModelFieldRelationJunctionForm.tsx
 msgid "Target relation on Junction Object"
@@ -30928,6 +31805,11 @@ msgstr "Tehtävän otsikko"
 #: src/modules/activities/notes/components/NoteTile.tsx
 msgid "Task Title"
 msgstr "Tehtävän otsikko"
+
+#. js-lingui-id: NWF5NR
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Tax %"
+msgstr ""
 
 #. js-lingui-id: KM6m8p
 #: src/modules/settings/members/constants/SettingsMembersPage.ts
@@ -31010,6 +31892,11 @@ msgstr "Testaa agenttia"
 #: src/modules/activities/emails/hooks/useSendMessageCampaignTest.ts
 msgid "Test email sent to {0}"
 msgstr "Testisähköposti lähetetty osoitteeseen {0}"
+
+#. js-lingui-id: vORABy
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Test Encrypt / Decrypt"
+msgstr ""
 
 #. js-lingui-id: XZcrB5
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/HttpRequestTestVariableInput.tsx
@@ -32378,6 +33265,11 @@ msgstr "Aikaformaatti"
 msgid "Time zone"
 msgstr "Aikavyöhyke"
 
+#. js-lingui-id: jqKlUv
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Time-in-Stage Velocity"
+msgstr ""
+
 #. js-lingui-id: cklVjM
 #: src/modules/object-record/object-options-dropdown/components/ObjectOptionsDropdownCalendarViewContent.tsx
 msgid "Timeline"
@@ -32423,6 +33315,7 @@ msgstr "Aikakatkaisun minuutit (valinnainen)"
 #. js-lingui-id: 8TMaZI
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminQueueJobsTable.tsx
 #: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
 msgid "Timestamp"
 msgstr "Aikaleima"
 
@@ -32451,6 +33344,7 @@ msgstr "otsikko"
 #: src/modules/activities/calendar/components/CalendarEventComposerFields.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionCreateCalendarEvent.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
 msgid "Title"
 msgstr "Otsikko"
 
@@ -32666,6 +33560,11 @@ msgstr "Käyttäjämäärän mukaan 10 parasta työtilaa"
 msgid "Top errors and warnings"
 msgstr "Yleisimmät virheet ja varoitukset"
 
+#. js-lingui-id: H5qP6l
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Top Level"
+msgstr ""
+
 #. js-lingui-id: A4dnvW
 #: src/modules/settings/admin-panel/constants/SettingsAdminPage.ts
 msgid "Top Workspaces"
@@ -32780,6 +33679,11 @@ msgstr "Siirrä omistajuus"
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 msgid "Transferring..."
 msgstr "Siirretään..."
+
+#. js-lingui-id: 6OTcf0
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Transitions"
+msgstr ""
 
 #. js-lingui-id: 0DTqrp
 #: src/modules/settings/data-model/object-details/components/SettingsUpdateDataModelObjectAboutForm.tsx
@@ -33072,36 +33976,15 @@ msgstr "Muuttaa arvon true arvoksi false ja arvon false arvoksi true."
 msgid "Turquoise"
 msgstr "Turkoosi"
 
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty lisää ihmiset, joille lähetät sähköpostia ja joita tapaat, ja pitää heidän tietonsa ajan tasalla ilman manuaalista tietojen syöttämistä."
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "Twenty Cloud"
 
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Twenty-kentät"
-
 #. js-lingui-id: pNo8xt
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
 msgid "Twenty fills each level with the best model that meets your requirements"
 msgstr "Twenty täyttää jokaisen tason parhaalla vaatimuksiasi vastaavalla mallilla"
-
-#. js-lingui-id: WGKXUo
-#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
-msgid "Twenty team"
-msgstr "Twenty-tiimi"
-
-#. js-lingui-id: qUadjH
-#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-msgid "Twenty works better with your team"
-msgstr "Twenty toimii paremmin tiimisi kanssa"
 
 #. js-lingui-id: 0F2sI+
 #: src/modules/settings/community/constants/SettingsCommunityPage.ts
@@ -33400,6 +34283,12 @@ msgstr "yksikkö"
 msgid "Unit"
 msgstr "Yksikkö"
 
+#. js-lingui-id: phPGy4
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Unit price"
+msgstr ""
+
 #. js-lingui-id: Eh7Dql
 #: src/modules/ai/constants/DataResidencyConfig.ts
 msgid "United Kingdom"
@@ -33622,6 +34511,11 @@ msgstr "Poista kiinnitys"
 #: src/modules/side-panel/pages/page-layout/utils/getTabSettingsPlacementItems.ts
 msgid "Unpin tab"
 msgstr "Poista välilehden kiinnitys"
+
+#. js-lingui-id: CvVvPj
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Unqualified"
+msgstr ""
 
 #. js-lingui-id: 1rXqkB
 #: src/modules/command-menu-item/engine-command/record/single-record/message-campaign/components/CancelMessageCampaignSingleRecordCommand.tsx
@@ -34929,6 +35823,37 @@ msgstr "Katselija"
 msgid "Views"
 msgstr "Näkymät"
 
+#. js-lingui-id: WARIFI
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Vigilant adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr ""
+
+#. js-lingui-id: exqPpG
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+msgid "Vigilant Enterprise"
+msgstr ""
+
+#. js-lingui-id: saTt60
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Vigilant fields"
+msgstr ""
+
+#. js-lingui-id: AhPIE5
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Vigilant Suite"
+msgstr ""
+
+#. js-lingui-id: 93i8FV
+#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
+msgid "Vigilant team"
+msgstr ""
+
+#. js-lingui-id: ooLRc7
+#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
+msgid "Vigilant works better with your team"
+msgstr ""
+
 #. js-lingui-id: eedtPL
 #: src/modules/ui/input/hooks/useColorLabels.ts
 msgid "Violet"
@@ -35024,6 +35949,7 @@ msgstr "Odota, että liitteiden lataaminen valmistuu."
 #. js-lingui-id: uUehLT
 #: src/modules/object-core/agents/utils/getCoreAgentRunStatusLabelAndColor.ts
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminQueueJobsTable.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Waiting"
 msgstr "Odottaa"
 
@@ -35394,10 +36320,10 @@ msgstr "Henkilökohtaisen tekoälyn viikoittainen käyttöraja on saavutettu. K�
 msgid "weeks"
 msgstr ""
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: cs+/ll
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "Tervetuloa Twentyyn"
+msgid "Welcome to Vigilant"
+msgstr ""
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/ai-chat/workspace-setup/components/WorkspaceSetupChatPreamble.tsx
@@ -35799,6 +36725,11 @@ msgstr "Työnkulut"
 #: src/modules/settings/applications/constants/ApplicationContentSections.ts
 msgid "Workflows, functions, agents and tools that act for your team."
 msgstr "Työnkulut, funktiot, agentit ja työkalut, jotka toimivat tiimisi puolesta."
+
+#. js-lingui-id: b4itZn
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Working"
+msgstr ""
 
 #. js-lingui-id: OskBrZ
 #: src/modules/ai-chat/tool-calls/components/AiChatSchedulingPreferences.tsx

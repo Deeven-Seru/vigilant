@@ -8457,10 +8457,10 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "جدول ربط لربط ارتباطات رسائل قنوات الرسائل بمجلدات الرسائل"
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: FnuyqR
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
-msgid "Join your team on Twenty"
-msgstr "انضم إلى فريقك على Twenty"
+msgid "Join your team on Vigilant"
+msgstr ""
 
 #. js-lingui-id: +KEn4d
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-recording-standard-flat-field-metadata.util.ts
@@ -18409,10 +18409,10 @@ msgstr "الويب هوك غير موجود."
 msgid "Wednesday"
 msgstr "الأربعاء"
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: mthjHc
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
-msgid "Welcome to Twenty: Please Confirm Your Email"
-msgstr "مرحبًا بك في Twenty: يرجى تأكيد بريدك الإلكتروني"
+msgid "Welcome to Vigilant: Please Confirm Your Email"
+msgstr ""
 
 #. js-lingui-id: lKboI8
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts

@@ -1671,6 +1671,11 @@ msgstr "+{estimatedInstallCount} 次安装"
 msgid "+{formattedCreditsReward} each"
 msgstr "每项 +{formattedCreditsReward}"
 
+#. js-lingui-id: S1po2h
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "+1 Helpful"
+msgstr ""
+
 #. js-lingui-id: SMgdEJ
 #. placeholder {0}: formatNumber( section.estimatedTokenCount, { abbreviate: true, decimals: 1, }, )
 #. placeholder {0}: formatNumber(preview.estimatedTokenCount, { abbreviate: true, decimals: 1, })
@@ -2094,6 +2099,11 @@ msgstr "超出承诺数量"
 msgid "Accent color"
 msgstr "强调色"
 
+#. js-lingui-id: bzMKg7
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Accepted"
+msgstr ""
+
 #. js-lingui-id: nJJAYH
 #: src/pages/settings/legal/SettingsLegalDpa.tsx
 msgid "Accepted and signed DPAs for this workspace, with their template version and date."
@@ -2237,6 +2247,8 @@ msgstr "待审批操作"
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowAiAgentPermissionsTab.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowAiAgentPermissionsTab.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Actions"
 msgstr "操作"
 
@@ -2300,6 +2312,7 @@ msgstr "正在激活..."
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/profile/SettingsProfile.tsx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
 msgid "Active"
 msgstr "活跃"
 
@@ -2307,6 +2320,11 @@ msgstr "活跃"
 #: src/pages/settings/developers/SettingsDevelopers.tsx
 msgid "Active API keys created by you or your team."
 msgstr "由您或您的团队创建的活跃 API 密钥。"
+
+#. js-lingui-id: pOhHL+
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Active Policies"
+msgstr ""
 
 #. js-lingui-id: QHjErc
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminHealthAccountSyncCountersTable.tsx
@@ -2685,6 +2703,11 @@ msgstr "添加筛选规则"
 msgid "Add first filter"
 msgstr "添加第一个过滤器"
 
+#. js-lingui-id: 0MPqCc
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Add Gold SLA"
+msgstr ""
+
 #. js-lingui-id: 7K4Hxr
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
 msgid "Add In-Reply-To"
@@ -2731,6 +2754,16 @@ msgstr "在前面添加项目"
 #: src/modules/navigation/components/MainNavigationDrawerContextMenuContent.tsx
 msgid "Add item to {targetSectionName}"
 msgstr "将项目添加到 {targetSectionName}"
+
+#. js-lingui-id: LTE9JA
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Add Lead"
+msgstr ""
+
+#. js-lingui-id: pwb7Yo
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Add Line Item"
+msgstr ""
 
 #. js-lingui-id: VzGJRl
 #: src/modules/advanced-text-editor/components/EditLinkDropdown.tsx
@@ -2793,6 +2826,11 @@ msgstr "添加选项"
 msgid "Add or remove users"
 msgstr "添加或移除用户"
 
+#. js-lingui-id: e90O64
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Add or Update Exchange Rate"
+msgstr ""
+
 #. js-lingui-id: 7YdkgZ
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/AgentOutputSchemaBuilder.tsx
 msgid "Add Output Field"
@@ -2837,10 +2875,25 @@ msgstr ""
 msgid "Add Phone"
 msgstr "添加电话"
 
+#. js-lingui-id: PzvOd8
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Add Price Book"
+msgstr ""
+
+#. js-lingui-id: 24l4x6
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Add Product"
+msgstr ""
+
 #. js-lingui-id: Cw27zP
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
 msgid "Add question"
 msgstr "添加问题"
+
+#. js-lingui-id: 3DGZ2T
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Add Queue"
+msgstr ""
 
 #. js-lingui-id: 9OEgyT
 #: src/modules/ai-chat/messages/components/AiChatMessageReactionPicker.tsx
@@ -3263,6 +3316,11 @@ msgstr "高级对象"
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
 msgid "Advanced options"
 msgstr "高级选项"
+
+#. js-lingui-id: 3DJ9CO
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "AES-256-GCM Field Encryption"
+msgstr ""
 
 #. js-lingui-id: 1Cox/a
 #: src/modules/localization/hooks/useLocaleOptions.ts
@@ -4021,6 +4079,16 @@ msgstr "允许的操作"
 msgid "Allowed redirect URIs for OAuth flows"
 msgstr "OAuth 流程允许的重定向 URI"
 
+#. js-lingui-id: hxMI5D
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Allowed Stages"
+msgstr ""
+
+#. js-lingui-id: ZEDZhp
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Allowed stages (comma-separated)"
+msgstr ""
+
 #. js-lingui-id: L36XXB
 #: src/modules/settings/roles/role-permissions/object-overrides/components/SettingsRolePermissionsObjectOverridePanel.tsx
 #: src/modules/settings/roles/role-permissions/object-overrides/components/SettingsRolePermissionsObjectOverridePanel.tsx
@@ -4099,6 +4167,7 @@ msgstr "琥珀色"
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceCreditGrantsTable.tsx
 #: src/modules/settings/billing/utils/getUsageLimitAmountInput.ts
 #: src/modules/settings/data-model/constants/CompositeFieldSubFieldLabelMessages.ts
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Amount"
 msgstr "金额"
 
@@ -4583,6 +4652,11 @@ msgstr "在覆盖之前应用于所有对象"
 msgid "Apply"
 msgstr "应用"
 
+#. js-lingui-id: +KKCmm
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Apply Commit Override"
+msgstr ""
+
 #. js-lingui-id: 2+R4Vf
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Apply private records on objects that aren't private by default. Always on for workspaces that have set record sharing. Turning this off makes records set as private on those objects visible again."
@@ -4593,13 +4667,25 @@ msgstr "将私密记录应用于默认不私密的对象。对于已设置记录
 msgid "Apply{progressText}"
 msgstr "应用{progressText}"
 
+#. js-lingui-id: qLQAqC
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Approval Processes"
+msgstr ""
+
 #. js-lingui-id: YLFgbC
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalReviewDeck.tsx
 msgid "Approval review"
 msgstr "审批审核"
 
+#. js-lingui-id: yRsSBw
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Approvals"
+msgstr ""
+
 #. js-lingui-id: Z7ZXbT
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalArgumentsCard.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Approve"
 msgstr "批准"
 
@@ -4615,6 +4701,7 @@ msgstr "批准 {applicationName} 访问媒体？"
 
 #. js-lingui-id: 7kb4LU
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalDecidedDetails.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Approved"
 msgstr "已批准"
 
@@ -4844,6 +4931,16 @@ msgstr "向右箭头"
 #: src/modules/ui/navigation/hooks/useShortcutAccessibleKeyLabels.ts
 msgid "Arrow up"
 msgstr "向上箭头"
+
+#. js-lingui-id: SW/8hi
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Article content"
+msgstr ""
+
+#. js-lingui-id: BmtT5C
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Article title"
+msgstr ""
 
 #. js-lingui-id: cybVUo
 #: src/modules/settings/members/components/MemberInfosTab.tsx
@@ -5182,6 +5279,11 @@ msgstr "附件"
 msgid "Attachments"
 msgstr "附件"
 
+#. js-lingui-id: C9TYX2
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Attainment"
+msgstr ""
+
 #. js-lingui-id: 9SZT4E
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionCreateCalendarEvent.tsx
 msgid "Attendees"
@@ -5409,11 +5511,21 @@ msgstr "头像"
 msgid "Average"
 msgstr "平均"
 
+#. js-lingui-id: OYGaS7
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "AVG"
+msgstr ""
+
 #. js-lingui-id: RSsxRl
 #: src/modules/object-core/agents/components/CoreAgentOverviewTab.tsx
 #: src/modules/object-core/workflows/components/CoreWorkflowOverviewTab.tsx
 msgid "Avg duration"
 msgstr "平均持续时间"
+
+#. js-lingui-id: 0+xgTg
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Avg Hours"
+msgstr ""
 
 #. js-lingui-id: CLc4cP
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
@@ -5529,6 +5641,11 @@ msgstr "均衡"
 msgid "Base credits"
 msgstr "基础积分"
 
+#. js-lingui-id: s4X1cI
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Base Currency"
+msgstr ""
+
 #. js-lingui-id: 9JIIfQ
 #: src/pages/settings/admin-panel/SettingsAdminAiProviderDetail.tsx
 #: src/pages/settings/admin-panel/SettingsAdminNewAiProvider.tsx
@@ -5579,6 +5696,11 @@ msgstr "属于"
 #: src/modules/settings/data-model/constants/RelationTypes.ts
 msgid "Belongs to one"
 msgstr "属于一对一"
+
+#. js-lingui-id: 327jXi
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Best Case"
+msgstr ""
 
 #. js-lingui-id: YBt9YP
 #: src/pages/settings/applications/SettingsApplications.tsx
@@ -5772,6 +5894,11 @@ msgstr "预约电话"
 #: src/pages/onboarding/UpgradeFreeTrial.tsx
 msgid "Book a Call"
 msgstr "预约电话"
+
+#. js-lingui-id: Nbhphc
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Book Price"
+msgstr ""
 
 #. js-lingui-id: bOwPjT
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/constants/OutputFieldTypeOptions.ts
@@ -5983,10 +6110,10 @@ msgstr "由 {author} 提供"
 msgid "by {trimmedAuthor}"
 msgstr "由 {trimmedAuthor} 提供"
 
-#. js-lingui-id: gynnGv
+#. js-lingui-id: dFYHxu
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
-msgstr "使用 Twenty 即表示您同意<0>服务条款</0>和<1>隐私政策</1>。"
+msgid "By using Vigilant, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>. Built by Deeven Seru."
+msgstr ""
 
 #. js-lingui-id: 7l+dLC
 #: src/modules/marketplace/constants/PermissionFlagSummaryConfigs.ts
@@ -6510,6 +6637,22 @@ msgstr "当前无法使用信用卡支付。请检查您的 Stripe 配置或联�
 msgid "Cards grouped by a Select field"
 msgstr "按 Select 字段分组的卡片"
 
+#. js-lingui-id: R285uE
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Case #"
+msgstr ""
+
+#. js-lingui-id: QkgZNT
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Case subject"
+msgstr ""
+
+#. js-lingui-id: 446OEB
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Cases"
+msgstr ""
+
 #. js-lingui-id: M1RLfx
 #: src/modules/localization/hooks/useLocaleOptions.ts
 msgid "Catalan"
@@ -6519,6 +6662,12 @@ msgstr "加泰罗尼亚语"
 #: src/pages/settings/applications/components/SettingsClaimApplicationSection.tsx
 msgid "Catalog sync started. Try your lookup again in a moment."
 msgstr "目录同步已开始。请稍后再尝试查找。"
+
+#. js-lingui-id: K7tIrx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Category"
+msgstr ""
 
 #. js-lingui-id: RpYfjZ
 #: src/modules/activities/emails/recipients/components/EmailRecipientsFieldRows.tsx
@@ -7065,6 +7214,11 @@ msgstr "选择此应用导入哪些文件夹"
 msgid "Choose your preferences for the apps installed on your workspace by the admin"
 msgstr "选择管理员为您的工作区安装的应用的偏好设置"
 
+#. js-lingui-id: jpfSd+
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Ciphertext"
+msgstr ""
+
 #. js-lingui-id: 7xMmki
 #: src/modules/ai-chat/constants/AiChatAssistantAvatarShapeLabels.ts
 msgid "Circle"
@@ -7363,6 +7517,16 @@ msgstr "关闭侧边栏"
 msgid "Close video"
 msgstr "关闭视频"
 
+#. js-lingui-id: D87pha
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Closed"
+msgstr ""
+
+#. js-lingui-id: e9vpmp
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Closed Won"
+msgstr ""
+
 #. js-lingui-id: fYGMGN
 #: src/modules/getting-started/components/step-preview/GettingStartedFollowUpPreview.tsx
 msgid "Closes in 6 days"
@@ -7645,6 +7809,16 @@ msgstr "评论"
 msgid "Commercial exceptions to the plan, with why and until when."
 msgstr "针对套餐的商业例外，包括原因和截止时间。"
 
+#. js-lingui-id: rl/8FN
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Commit"
+msgstr ""
+
+#. js-lingui-id: w1DOR0
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Commit Override"
+msgstr ""
+
 #. js-lingui-id: 1JmJ2B
 #: src/modules/settings/admin-panel/constants/BillingArrangementTypeLabels.ts
 msgid "Committed seats"
@@ -7686,6 +7860,8 @@ msgstr "公司"
 
 #. js-lingui-id: 7i8j3G
 #: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Company"
 msgstr "公司"
 
@@ -7710,6 +7886,11 @@ msgstr "十月服务中断补偿"
 #: src/modules/settings/unsubscribers/utils/getMessageSuppressionReasonBadge.ts
 msgid "Complaint"
 msgstr "投诉"
+
+#. js-lingui-id: bD8I7O
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Complete"
+msgstr ""
 
 #. js-lingui-id: 3WrMP5
 #: src/modules/settings/accounts/components/SettingsAccountsRowDropdownMenu.tsx
@@ -8261,6 +8442,11 @@ msgstr "联系人自动创建"
 msgid "Contact your admin to continue using Workflow or AI features."
 msgstr "请联系您的管理员以继续使用工作流或 AI 功能。"
 
+#. js-lingui-id: xDRw4L
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Contacted"
+msgstr ""
+
 #. js-lingui-id: vrs6yX
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
 msgid "container"
@@ -8441,6 +8627,28 @@ msgstr "与此记录关联的会话将显示在这里。"
 #: src/modules/inbox/components/InboxPageListPane.tsx
 msgid "Conversations you can open will appear here."
 msgstr "您可以打开的会话将显示在这里。"
+
+#. js-lingui-id: GEMAvO
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Conversion"
+msgstr ""
+
+#. js-lingui-id: mTQLsL
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Conversion failed"
+msgstr ""
+
+#. js-lingui-id: hvZwVx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Convert"
+msgstr ""
+
+#. js-lingui-id: sUu7Wg
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Converted"
+msgstr ""
 
 #. js-lingui-id: HRGl1X
 #: src/modules/settings/members/components/MemberNameFields.tsx
@@ -8889,6 +9097,11 @@ msgstr "无法上传附件。"
 msgid "Count"
 msgstr "计数"
 
+#. js-lingui-id: BkEIfl
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "COUNT"
+msgstr ""
+
 #. js-lingui-id: EkZfen
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
 #: src/modules/sign-in-background-mock/components/BackgroundMockTable.tsx
@@ -8900,10 +9113,10 @@ msgstr "计算所有"
 msgid "Count by"
 msgstr "按以下内容计数"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: U+UggV
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "在访问原始页面前，通过 Twenty 路由营销活动链接以统计点击次数。"
+msgid "Count clicks by routing campaign links through Vigilant before the original page."
+msgstr ""
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -9154,6 +9367,16 @@ msgstr "创建备注"
 msgid "Create or Update Record"
 msgstr "创建或更新记录"
 
+#. js-lingui-id: BujAVb
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Create Process"
+msgstr ""
+
+#. js-lingui-id: a0EjD+
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Create Product"
+msgstr ""
+
 #. js-lingui-id: gSyzEV
 #: src/modules/onboarding/components/free-credits/OnboardingFreeCreditsPopoverContent.tsx
 #: src/pages/onboarding/CreateProfile.tsx
@@ -9164,6 +9387,11 @@ msgstr "创建个人资料"
 #: src/utils/title-utils.ts
 msgid "Create Profile"
 msgstr "创建个人资料"
+
+#. js-lingui-id: YFGreB
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Create Quote"
+msgstr ""
 
 #. js-lingui-id: Qjz7vW
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
@@ -9176,11 +9404,21 @@ msgstr "创建记录"
 msgid "Create Record"
 msgstr "创建记录"
 
+#. js-lingui-id: GXpFJW
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Create Record Type"
+msgstr ""
+
 #. js-lingui-id: fRYkDa
 #: src/modules/page-layout/widgets/timeline/components/WidgetActionTimelineCreateRelated.tsx
 #: src/modules/side-panel/hooks/useOpenCreateRelatedRecordInSidePanel.ts
 msgid "Create related"
 msgstr "创建相关记录"
+
+#. js-lingui-id: bsfMt3
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Create Report"
+msgstr ""
 
 #. js-lingui-id: RoyYUE
 #: src/modules/settings/roles/components/SettingsRolesList.tsx
@@ -9494,6 +9732,11 @@ msgstr "本月已使用积分"
 msgid "Crimson"
 msgstr "深红色"
 
+#. js-lingui-id: J5nbej
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Critical"
+msgstr ""
+
 #. js-lingui-id: 6Oaeoc
 #: src/modules/settings/logic-functions/components/tabs/SettingsLogicFunctionTestTab.tsx
 #: src/modules/settings/logic-functions/components/triggers/SettingsLogicFunctionCronTriggerSection.tsx
@@ -9547,11 +9790,18 @@ msgstr "累计"
 msgid "currencies"
 msgstr "货币"
 
+#. js-lingui-id: W9narx
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+msgid "Currencies"
+msgstr ""
+
 #. js-lingui-id: Q2lUR2
 #: src/modules/object-record/record-field/ui/meta-types/input/components/CurrencyFieldInput.tsx
 #: src/modules/settings/data-model/constants/CompositeFieldSubFieldLabelMessages.ts
 #: src/modules/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton.tsx
 #: src/modules/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton.tsx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Currency"
 msgstr "货币"
 
@@ -9565,6 +9815,16 @@ msgstr "货币"
 #: src/modules/object-record/record-field/ui/form-types/components/FormCurrencyFieldInput.tsx
 msgid "Currency Code"
 msgstr "货币代码"
+
+#. js-lingui-id: BGkqTw
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Currency code (e.g. EUR)"
+msgstr ""
+
+#. js-lingui-id: /6HSIS
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Currency Converter"
+msgstr ""
 
 #. js-lingui-id: oXgwB7
 #: src/modules/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton.tsx
@@ -9770,6 +10030,11 @@ msgstr "对于最多 {0} 个席位的组织，自定义提供商免费提供。�
 #: src/modules/settings/admin-panel/ai/hooks/useCustomAiProviderAccess.ts
 msgid "Custom providers are complimentary up to {0} seats. This instance has {1}. Upgrade to add more."
 msgstr "最多 {0} 个席位可免费使用自定义提供商。此实例有 {1} 个席位。升级以添加更多席位。"
+
+#. js-lingui-id: fVFRPv
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Custom Report Builder"
+msgstr ""
 
 #. js-lingui-id: jspdE3
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
@@ -10302,10 +10567,20 @@ msgstr "调试"
 msgid "Decide which Sub-address fields you want to display"
 msgstr "请选择您要显示的子地址字段"
 
+#. js-lingui-id: kqbORG
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Decisions"
+msgstr ""
+
 #. js-lingui-id: NdfaZV
 #: src/modules/settings/components/SettingsCounter.tsx
 msgid "Decrease value"
 msgstr "减小值"
+
+#. js-lingui-id: jz8hGr
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Decrypted"
+msgstr ""
 
 #. js-lingui-id: ovBPCi
 #: src/modules/advanced-text-editor/components/RichTextColorDropdown.tsx
@@ -10317,6 +10592,8 @@ msgstr "减小值"
 #: src/modules/settings/data-model/fields/forms/date/utils/getDisplayFormatLabel.ts
 #: src/pages/settings/ai/constants/SettingsAiAssistantFaceLabels.ts
 #: src/pages/settings/layout/SettingsLayoutPageLayoutDetail.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
 msgid "Default"
 msgstr "默认"
 
@@ -11231,6 +11508,11 @@ msgstr "禁用规则以停止依据该规则检查记录。"
 msgid "Disabled"
 msgstr "禁用"
 
+#. js-lingui-id: CkO5Rq
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Disc %"
+msgstr ""
+
 #. js-lingui-id: bzSI52
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalEmailCard.tsx
 #: src/modules/side-panel/pages/compose-calendar-event/components/SidePanelComposeCalendarEventPage.tsx
@@ -11267,6 +11549,11 @@ msgstr "Discord"
 #: src/modules/settings/admin-panel/constants/BillingArrangementTypeLabels.ts
 msgid "Discount"
 msgstr "折扣"
+
+#. js-lingui-id: ypJ62C
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Discount %"
+msgstr ""
 
 #. js-lingui-id: xt4a74
 #: src/modules/settings/security/components/SettingsSecurityAuthProvidersOptionsList.tsx
@@ -11570,6 +11857,11 @@ msgstr "下载文件"
 msgid "Download Files"
 msgstr "下载文件"
 
+#. js-lingui-id: KMdYRY
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Download PDF"
+msgstr ""
+
 #. js-lingui-id: BU+6gf
 #: src/modules/spreadsheet-import/steps/components/UploadStep/components/DropZone.tsx
 msgid "Download sample"
@@ -11582,6 +11874,7 @@ msgstr "下载示例文件"
 #: src/modules/object-core/workflows/versions/constants/CoreWorkflowVersionStatusLabels.ts
 #: src/modules/settings/applications/constants/ApplicationContentTypeConfigs.ts
 #: src/modules/workflow/workflow-diagram/utils/getWorkflowVersionStatusTagProps.ts
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Draft"
 msgstr "草稿"
 
@@ -12093,6 +12386,11 @@ msgstr ""
 msgid "Editor"
 msgstr "编辑器"
 
+#. js-lingui-id: jSLCIQ
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Effective Commit"
+msgstr ""
+
 #. js-lingui-id: QyUT/d
 #: src/modules/ai-chat/components/AiModelTierInformationButton.tsx
 msgid "Effort"
@@ -12134,6 +12432,8 @@ msgstr "否则如果"
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersInviteTab.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersTeamTab.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Email"
 msgstr "电子邮件"
 
@@ -13182,10 +13482,25 @@ msgstr "切换订阅时出错。"
 msgid "Errors"
 msgstr "错误"
 
+#. js-lingui-id: 4MHNxd
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Escalated"
+msgstr ""
+
 #. js-lingui-id: 69KLIV
 #: src/modules/ui/navigation/hooks/useShortcutAccessibleKeyLabels.ts
 msgid "Escape"
 msgstr "Esc"
+
+#. js-lingui-id: 6LBoIO
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Est. value"
+msgstr ""
+
+#. js-lingui-id: RnNOP8
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Est. Value"
+msgstr ""
 
 #. js-lingui-id: JLxMta
 #: src/pages/settings/developers/SettingsDevelopers.tsx
@@ -13196,6 +13511,11 @@ msgstr "建立 Webhook 端点，用于通知异步事件。"
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
 msgid "Estimate a probability"
 msgstr "估计概率"
+
+#. js-lingui-id: 4VGkfh
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Estimated Total"
+msgstr ""
 
 #. js-lingui-id: MzEfu4
 #: src/modules/settings/privacy/components/SettingsPrivacyAiDataProcessing.tsx
@@ -13239,8 +13559,14 @@ msgstr "event"
 #: src/modules/workflow/workflow-trigger/components/WorkflowEditTriggerAppEventForm.tsx
 #: src/modules/workflow/workflow-variables/constants/WorkflowPersistedOutputSchemaLabels.ts
 #: src/pages/settings/applications/tabs/SettingsApplicationTimelineActivityTypeSettingsTab.tsx
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
 msgid "Event"
 msgstr "事件"
+
+#. js-lingui-id: wPPQFX
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Event Monitoring Log"
+msgstr ""
 
 #. js-lingui-id: cW8SdW
 #: src/modules/settings/event-logs/components/EventLogFilters.tsx
@@ -13914,10 +14240,20 @@ msgstr "创建智能体失败"
 msgid "Failed to create calendar event"
 msgstr "创建日历事件失败"
 
+#. js-lingui-id: aOug+/
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Failed to create lead"
+msgstr ""
+
 #. js-lingui-id: 8qnNWI
 #: src/modules/settings/mcp-servers/hooks/useCreateMcpServer.ts
 msgid "Failed to create MCP server"
 msgstr "创建 MCP 服务器失败"
+
+#. js-lingui-id: 2m7rOO
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Failed to create quote"
+msgstr ""
 
 #. js-lingui-id: +xlTfK
 #: src/modules/object-record/hooks/useCreateOneRecord.ts
@@ -14083,6 +14419,11 @@ msgstr "未能将相关记录链接到此事件"
 msgid "Failed to load agent details."
 msgstr "未能加载智能体详细信息。"
 
+#. js-lingui-id: xdmqHK
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Failed to load approvals"
+msgstr ""
+
 #. js-lingui-id: dQLWeE
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceBillingArrangementsSection.tsx
 msgid "Failed to load billing arrangements."
@@ -14093,6 +14434,21 @@ msgstr "加载计费安排失败。"
 #: src/modules/settings/billing/components/SettingsBillingPageLayout.tsx
 msgid "Failed to load billing plans"
 msgstr "加载计费方案失败"
+
+#. js-lingui-id: dtxnXq
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Failed to load cases"
+msgstr ""
+
+#. js-lingui-id: fQcPwE
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Failed to load currencies"
+msgstr ""
+
+#. js-lingui-id: tiwNFs
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Failed to load forecast"
+msgstr ""
 
 #. js-lingui-id: mvgFp1
 #. placeholder {0}: error.message
@@ -14105,6 +14461,16 @@ msgstr "加载 Front 组件失败：{0}"
 msgid "Failed to load front component: {errorMessage}"
 msgstr "加载 Front 组件失败：{errorMessage}"
 
+#. js-lingui-id: MHxT3F
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Failed to load knowledge base"
+msgstr ""
+
+#. js-lingui-id: GOsuUx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Failed to load leads"
+msgstr ""
+
 #. js-lingui-id: wEebE8
 #: src/modules/settings/mcp-servers/components/SettingsMcpServerDetail.tsx
 msgid "Failed to load MCP server"
@@ -14114,6 +14480,31 @@ msgstr "加载 MCP 服务器失败"
 #: src/modules/settings/mcp-servers/components/SettingsMcpServersTable.tsx
 msgid "Failed to load MCP servers"
 msgstr "加载 MCP 服务器失败"
+
+#. js-lingui-id: Bgpn/g
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Failed to load products"
+msgstr ""
+
+#. js-lingui-id: lFGDBO
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Failed to load quotes"
+msgstr ""
+
+#. js-lingui-id: 4eorf9
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Failed to load record types"
+msgstr ""
+
+#. js-lingui-id: miO4ii
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Failed to load reports"
+msgstr ""
+
+#. js-lingui-id: 1kUO7G
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Failed to load security shield"
+msgstr ""
 
 #. js-lingui-id: VxZSi+
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdmins.tsx
@@ -14998,6 +15389,7 @@ msgstr "第一个事件"
 #: src/modules/object-record/record-form/components/RecordFormFullNameFieldInput.tsx
 #: src/modules/object-record/record-form/components/RecordFormFullNameFieldInput.tsx
 #: src/modules/object-record/record-title-cell/components/RecordTitleFullNameFieldInput.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "First name"
 msgstr "名字"
 
@@ -15109,6 +15501,11 @@ msgstr "例如：该客户会根据其反馈推荐此服务吗？"
 #: src/modules/settings/roles/components/SettingsRolesDefaultRole.tsx
 msgid "For members who join without a role or lose theirs"
 msgstr "适用于无角色加入或失去角色的成员"
+
+#. js-lingui-id: K9x7GM
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Forecasts"
+msgstr ""
 
 #. js-lingui-id: glx6on
 #: src/modules/auth/sign-in-up/components/SignInUpGlobalScopeForm.tsx
@@ -15749,6 +16146,11 @@ msgstr "Goose"
 msgid "Grade on a scale"
 msgstr "按等级评分"
 
+#. js-lingui-id: 48dyCy
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Grand Total"
+msgstr ""
+
 #. js-lingui-id: nE5VAt
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceCreditGrantModal.tsx
 msgid "Grant"
@@ -15869,6 +16271,11 @@ msgstr "分组"
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
 msgid "Group by"
 msgstr "分组依据"
+
+#. js-lingui-id: TogWK7
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Group by field"
+msgstr ""
 
 #. js-lingui-id: tyyaxS
 #: src/modules/side-panel/pages/page-layout/components/SidePanelPageLayoutRecordPageWidgetTypeSelect.tsx
@@ -16134,6 +16541,11 @@ msgstr "帮助中心"
 msgid "Help improve Twenty"
 msgstr "帮助改进 Twenty"
 
+#. js-lingui-id: CgrULx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Helpful"
+msgstr ""
+
 #. js-lingui-id: tIb8bD
 #: src/modules/ai-chat/constants/AiChatAssistantAvatarShapeLabels.ts
 msgid "Hexagon"
@@ -16257,6 +16669,7 @@ msgstr "隐藏系统索引"
 
 #. js-lingui-id: yx/fMc
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "High"
 msgstr "高"
 
@@ -16768,10 +17181,10 @@ msgstr "仅导入选定的文件夹/标签"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "从 JetBrains 设置中导入或添加 MCP 配置。"
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: NER1IW
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "将附加文件导入 Twenty。分析其中包含哪些记录，并据此塑造工作区：复用适合的对象和字段，添加缺失的对象和字段，然后创建记录并将它们关联起来。"
+msgid "Import the attached files into Vigilant. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr ""
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -17733,6 +18146,11 @@ msgstr "任务名称"
 msgid "Job rate limit"
 msgstr "任务速率限制"
 
+#. js-lingui-id: qMgKul
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Job title"
+msgstr ""
+
 #. js-lingui-id: 27z+FV
 #: src/pages/onboarding/CreateProfile.tsx
 msgid "Job Title"
@@ -17836,11 +18254,11 @@ msgstr "继续跟踪我的打开记录"
 msgid "Keep tracking my opens and clicks"
 msgstr "继续跟踪我的打开记录和点击记录"
 
-#. js-lingui-id: TOIQKe
+#. js-lingui-id: xuUbwK
 #: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
 #: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Twenty"
-msgstr "保留 Twenty"
+msgid "Keep Vigilant"
+msgstr ""
 
 #. js-lingui-id: 7sMeHQ
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/KeyValuePairInput.tsx
@@ -17891,6 +18309,12 @@ msgstr "键"
 #: src/modules/validation-rules/components/SettingsValidationRuleHelperDetails.tsx
 msgid "Keyword"
 msgstr "关键词"
+
+#. js-lingui-id: yWH3P0
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Knowledge Base"
+msgstr ""
 
 #. js-lingui-id: h6S9Yz
 #: src/modules/localization/hooks/useLocaleOptions.ts
@@ -18150,6 +18574,7 @@ msgstr "最后一条消息"
 #: src/modules/object-record/record-title-cell/components/RecordTitleFullNameFieldInput.tsx
 #: src/modules/settings/members/components/MemberNameFields.tsx
 #: src/pages/onboarding/CreateProfile.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Last name"
 msgstr ""
 
@@ -18330,6 +18755,13 @@ msgstr "布局"
 #: src/modules/settings/applications/constants/ApplicationContentTypeConfigs.ts
 msgid "Layouts for record pages, dashboards and other pages"
 msgstr "记录页面、仪表板及其他页面的布局"
+
+#. js-lingui-id: LhgWCf
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Leads"
+msgstr ""
 
 #. js-lingui-id: zwWKhA
 #: src/modules/information-banner/components/maintenance/InformationBannerMaintenance.tsx
@@ -18646,6 +19078,11 @@ msgstr "折线图"
 msgid "Line height"
 msgstr "行高"
 
+#. js-lingui-id: XOxXXw
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Line item"
+msgstr ""
+
 #. js-lingui-id: vQ2Ad9
 #: src/modules/settings/mcp-servers/components/SettingsMcpServerFormFields.tsx
 msgid "linear"
@@ -18768,6 +19205,11 @@ msgstr "列表已复制，包含 {memberCount, plural, other {# 位成员}}"
 #: src/modules/advanced-text-editor/constants/RichTextBlockSlashCommands.ts
 msgid "List item that hides its content"
 msgstr "隐藏其内容的列表项"
+
+#. js-lingui-id: iY1X5D
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "List Price"
+msgstr ""
 
 #. js-lingui-id: 3xTn5L
 #: src/modules/views/types/ViewType.ts
@@ -19203,6 +19645,7 @@ msgstr "爱心"
 
 #. js-lingui-id: nTWWCZ
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Low"
 msgstr "低"
 
@@ -19495,6 +19938,11 @@ msgstr "应用市场"
 msgid "Marketplace catalog synchronization started."
 msgstr "应用市场目录同步已开始。"
 
+#. js-lingui-id: ruTkfo
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Masked"
+msgstr ""
+
 #. js-lingui-id: 8r6vNs
 #. placeholder {0}: fieldLabel ?? ''
 #: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/UnmatchColumn.tsx
@@ -19684,6 +20132,7 @@ msgstr "媒体访问请求"
 
 #. js-lingui-id: agPptk
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Medium"
 msgstr "中"
 
@@ -19980,6 +20429,11 @@ msgstr "最小"
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
 msgid "Min range"
 msgstr "最小范围"
+
+#. js-lingui-id: XASdzQ
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Min threshold"
+msgstr ""
 
 #. js-lingui-id: 8GG+Pa
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
@@ -20415,6 +20869,11 @@ msgstr "将正在进行的试用结束日期延至此日期。再次添加将替
 msgid "ms"
 msgstr "毫秒"
 
+#. js-lingui-id: Q64S7X
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Multi-Currency & Exchange Rates"
+msgstr ""
+
 #. js-lingui-id: SAcUP6
 #: src/modules/settings/data-model/constants/SettingsNonCompositeFieldTypeConfigs.ts
 msgctxt "Field type"
@@ -20553,6 +21012,10 @@ msgstr "不适用"
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeyDetail.tsx
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeysNew.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersTeamTab.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 #: src/testing/mock-data/tableData.ts
 msgid "Name"
 msgstr "名称"
@@ -20677,6 +21140,11 @@ msgstr "需要一个 Select 字段"
 msgid "Needs input"
 msgstr "需要输入"
 
+#. js-lingui-id: K7lqZC
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Needs Review"
+msgstr ""
+
 #. js-lingui-id: wW3b68
 #: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/log-console/constants/LogConsoleWebhookStatusColumn.tsx
@@ -20726,6 +21194,8 @@ msgstr "绝不由 Twenty 或提供商使用"
 #: src/modules/ui/navigation/navigation-drawer/components/NavigationDrawerItem.tsx
 #: src/pages/settings/accounts/SettingsNewAccount.tsx
 #: src/pages/settings/data-model/SettingsNewObject.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "New"
 msgstr "新"
 
@@ -20767,6 +21237,11 @@ msgstr "新建 AI 聊天"
 #: src/pages/settings/admin-panel/SettingsAdminNewAiProvider.tsx
 msgid "New AI Provider"
 msgstr "新建 AI 提供商"
+
+#. js-lingui-id: FyGKoq
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "New Approval Process"
+msgstr ""
 
 #. js-lingui-id: 2qr/61
 #: src/pages/settings/security/SettingsSecurityApprovedAccessDomain.tsx
@@ -20895,6 +21370,11 @@ msgstr "新密钥"
 msgid "New Key"
 msgstr "新密钥"
 
+#. js-lingui-id: erNgjI
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "New Lead"
+msgstr ""
+
 #. js-lingui-id: +7nlzA
 #: src/pages/settings/billing/SettingsBillingLimits.tsx
 #: src/pages/settings/billing/SettingsBillingNewLimit.tsx
@@ -20932,6 +21412,11 @@ msgstr "新对象"
 #: src/pages/auth/PasswordReset.tsx
 msgid "New Password"
 msgstr "新密码"
+
+#. js-lingui-id: pThh6y
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "New Record Type"
+msgstr ""
 
 #. js-lingui-id: b7dIer
 #: src/modules/settings/roles/role-permissions/object-overrides/components/SettingsRolePermissionsObjectOverrideNewRuleButton.tsx
@@ -20975,6 +21460,11 @@ msgstr "新 SSO 配置"
 #: src/pages/settings/security/SettingsSecuritySsoIdentifyProvider.tsx
 msgid "New SSO provider"
 msgstr "新 SSO 提供商"
+
+#. js-lingui-id: eTfA4M
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "New Support Case"
+msgstr ""
 
 #. js-lingui-id: 3YvS+c
 #: src/modules/navigation/components/MainNavigationDrawerAddTabButton.tsx
@@ -21816,6 +22306,11 @@ msgstr "未找到付款方式。请更新您的账单明细。"
 msgid "No provenance attestation was found for this package. Publish it from GitHub Actions with npm trusted publishing, then try claiming again."
 msgstr "未找到此软件包的来源证明。请使用 npm 可信发布从 GitHub Actions 发布该软件包，然后再次尝试认领。"
 
+#. js-lingui-id: xMVHjo
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "No queue"
+msgstr ""
+
 #. js-lingui-id: fHi2Mr
 #: src/modules/settings/application-monitoring/components/ApplicationMonitoring.tsx
 msgid "No rate limit hit in this period"
@@ -22004,6 +22499,11 @@ msgstr "未找到使用 HTTP-Redirect 或 HTTP-POST 绑定的 SingleSignOnServic
 #: src/modules/ai-chat/composer/components/AiChatAddMenuSkillsPage.tsx
 msgid "No skills found"
 msgstr "未找到技能"
+
+#. js-lingui-id: iwU1WV
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "No SLA entitlement"
+msgstr ""
 
 #. js-lingui-id: JXsce6
 #: src/modules/page-layout/widgets/call-recording/utils/getCallRecordingStatusDisplayConfiguration.ts
@@ -22651,6 +23151,8 @@ msgstr "对象"
 #: src/pages/settings/layout/SettingsLayoutPageLayoutDetail.tsx
 #: src/pages/settings/layout/SettingsLayoutPageLayoutDetail.tsx
 #: src/pages/settings/layout/SettingsLayoutViewDetail.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Object"
 msgstr "对象"
 
@@ -22673,6 +23175,11 @@ msgstr "对象事件"
 #: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 msgid "Object ID"
 msgstr "对象 ID"
+
+#. js-lingui-id: afsWF6
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Object name"
+msgstr ""
 
 #. js-lingui-id: PezPrT
 #: src/modules/object-record/record-index/components/RecordIndexEmptyStateNotShared.tsx
@@ -23113,6 +23620,11 @@ msgstr "打开应用首选项"
 msgid "Open as link"
 msgstr "作为链接打开"
 
+#. js-lingui-id: oykxYV
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Open Case"
+msgstr ""
+
 #. js-lingui-id: 6I7cJR
 #: src/modules/command-menu-item/engine-command/constants/EngineComponentKeyHeadlessComponentMap.tsx
 msgid "Open chat"
@@ -23317,6 +23829,7 @@ msgstr "操作"
 
 #. js-lingui-id: 4MyDFl
 #: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Opportunities"
 msgstr "机会"
 
@@ -23708,8 +24221,19 @@ msgstr "独立数据库架构"
 #: src/pages/settings/admin-panel/SettingsAdminApplicationRegistrationClaims.tsx
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationGeneralInfo.tsx
 #: src/pages/settings/applications/SettingsApplicationRegistrationDetails.tsx
+#: src/pages/vigilant/VigilantForecastingPage.tsx
 msgid "Owner"
 msgstr "所有者"
+
+#. js-lingui-id: cyCCiv
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Owner ID"
+msgstr ""
+
+#. js-lingui-id: Z6+uGK
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Owner Name"
+msgstr ""
 
 #. js-lingui-id: oDAEQq
 #: src/pages/settings/admin-panel/SettingsAdminApplicationRegistrationClaims.tsx
@@ -23829,10 +24353,10 @@ msgstr "页面布局"
 msgid "Page name"
 msgstr "页面名称"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: tL5IUO
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "页面未找到 | Twenty"
+msgid "Page Not Found | Vigilant"
+msgstr ""
 
 #. js-lingui-id: QbrUIo
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -23869,6 +24393,11 @@ msgstr ""
 #: src/pages/settings/ai/SettingsToolDetail.tsx
 msgid "Parameters"
 msgstr "参数"
+
+#. js-lingui-id: YUpxD+
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Parent Role ID (optional)"
+msgstr ""
 
 #. js-lingui-id: MZHPuB
 #: src/modules/ai-chat/usage/components/AiChatContextChatDetailsFields.tsx
@@ -24035,6 +24564,7 @@ msgstr "付款成功。"
 
 #. js-lingui-id: CcK+Ft
 #: src/pages/settings/admin-panel/SettingsAdminNewAiModel.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "PDF"
 msgstr "PDF"
 
@@ -24133,6 +24663,11 @@ msgstr ""
 #: src/modules/settings/event-logs/components/EventLogFilters.tsx
 msgid "Period"
 msgstr "周期"
+
+#. js-lingui-id: zI2Hzr
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Period (e.g. 2026-Q4)"
+msgstr ""
 
 #. js-lingui-id: wSpwGR
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
@@ -24370,6 +24905,16 @@ msgstr "固定字段"
 #: src/modules/page-layout/components/PageLayoutRecordIdentifierBar.tsx
 msgid "Pinned tab, always shown on the left"
 msgstr "固定选项卡，始终显示在左侧"
+
+#. js-lingui-id: 67RoFa
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Pipeline"
+msgstr ""
+
+#. js-lingui-id: WCJKfX
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Pipeline Forecasting"
+msgstr ""
 
 #. js-lingui-id: hx1ePY
 #: src/modules/workflow/workflow-steps/workflow-actions/form-action/components/WorkflowFormFieldSettingsNumber.tsx
@@ -24615,6 +25160,11 @@ msgstr "正在准备转录文本"
 msgid "Preparing…"
 msgstr "正在准备…"
 
+#. js-lingui-id: VnVq47
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Presented"
+msgstr ""
+
 #. js-lingui-id: NwnQoz
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Preset link"
@@ -24729,6 +25279,16 @@ msgstr "上一步"
 msgid "Previous value:"
 msgstr "先前值："
 
+#. js-lingui-id: JjLNRG
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Price book name"
+msgstr ""
+
+#. js-lingui-id: hk6Qbz
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Price Books"
+msgstr ""
+
 #. js-lingui-id: aHCEmh
 #: src/pages/settings/admin-panel/SettingsAdminNewAiModel.tsx
 msgid "Pricing"
@@ -24787,6 +25347,7 @@ msgstr "已优先处理"
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 #: src/modules/settings/components/SettingsDnsRecordsTable.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Priority"
 msgstr "优先级"
 
@@ -24839,6 +25400,16 @@ msgstr "概率"
 msgid "Probability of true"
 msgstr "值为 true 的概率"
 
+#. js-lingui-id: 1B9XX0
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Process"
+msgstr ""
+
+#. js-lingui-id: BS1QJr
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Process name"
+msgstr ""
+
 #. js-lingui-id: vrnnn9
 #: src/modules/activities/calendar/components/CalendarEventCallRecorderAvatar.tsx
 msgid "Processing"
@@ -24860,11 +25431,31 @@ msgstr "处理区域"
 msgid "Processing..."
 msgstr "处理中……"
 
+#. js-lingui-id: K47k8R
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Product"
+msgstr ""
+
+#. js-lingui-id: mZW+k8
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Product name"
+msgstr ""
+
 #. js-lingui-id: L/DLV1
 #: src/pages/settings/communications/SettingsWorkspaceNewUnsubscribeTopic.tsx
 #: src/pages/settings/communications/SettingsWorkspaceUnsubscribeTopicDetail.tsx
 msgid "Product news and tips, once a month"
 msgstr "产品新闻和提示，每月一次"
+
+#. js-lingui-id: N0qXpE
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Products"
+msgstr ""
+
+#. js-lingui-id: 7kjtSU
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Products & Price Books"
+msgstr ""
 
 #. js-lingui-id: N0/YTc
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
@@ -24991,8 +25582,14 @@ msgstr "公开主题会显示在收件人首选项页面上。"
 
 #. js-lingui-id: EEYbdt
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalFrontComponentCard.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
 msgid "Publish"
 msgstr "发布"
+
+#. js-lingui-id: J9YETK
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Publish Article"
+msgstr ""
 
 #. js-lingui-id: zSYgxW
 #: src/pages/settings/applications/tabs/SettingsApplicationRegistrationDistributionTab.tsx
@@ -25015,6 +25612,16 @@ msgstr "紫色"
 #: src/modules/ai-chat/message-content/components/CodeExecutionDisplay.tsx
 msgid "Python Code Execution"
 msgstr "Python 代码执行"
+
+#. js-lingui-id: oWXNE5
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Qty"
+msgstr ""
+
+#. js-lingui-id: hi3Du/
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Qualified"
+msgstr ""
 
 #. js-lingui-id: VbWX2u
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -25108,6 +25715,11 @@ msgstr "问题已跳过"
 msgid "Queue information is not available because the worker is down"
 msgstr "队列信息不可用，因为工作程序已关闭"
 
+#. js-lingui-id: Io9Y1D
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Queue name"
+msgstr ""
+
 #. js-lingui-id: e9OqcR
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkerQueueMetricsSection.tsx
 msgid "Queue performance"
@@ -25128,10 +25740,26 @@ msgstr "已排队"
 msgid "Queued messages"
 msgstr "排队的消息"
 
+#. js-lingui-id: fjYES5
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Queues & SLA Entitlements"
+msgstr ""
+
 #. js-lingui-id: WmhhWd
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Quick install"
 msgstr "快速安装"
+
+#. js-lingui-id: vEkTR9
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Quota"
+msgstr ""
+
+#. js-lingui-id: X8ZsIT
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Quota & Commit Override"
+msgstr ""
 
 #. js-lingui-id: h3jEHK
 #: src/modules/advanced-text-editor/extensions/slash-command/DefaultSlashCommands.ts
@@ -25146,6 +25774,27 @@ msgstr "引用"
 #: src/modules/advanced-text-editor/hooks/useTurnIntoBlockOptions.ts
 msgid "Quote"
 msgstr "引用"
+
+#. js-lingui-id: fHNhS3
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Quote #"
+msgstr ""
+
+#. js-lingui-id: p/VJoI
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Quote title"
+msgstr ""
+
+#. js-lingui-id: eWLklq
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Quotes"
+msgstr ""
+
+#. js-lingui-id: qtKwuF
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Quotes & PDFs"
+msgstr ""
 
 #. js-lingui-id: 4JbV5W
 #: src/modules/ai/utils/tool-display/getToolDisplayMessage.ts
@@ -25172,6 +25821,16 @@ msgstr "已触发速率限制"
 #: src/modules/settings/application-monitoring/components/ApplicationMonitoring.tsx
 msgid "Rate limits"
 msgstr "速率限制"
+
+#. js-lingui-id: BcFH1G
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Rate to base"
+msgstr ""
+
+#. js-lingui-id: 77dYP0
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Rate to Base"
+msgstr ""
 
 #. js-lingui-id: z1U/Fh
 #: src/modules/ui/field/input/components/RatingInput.tsx
@@ -25507,6 +26166,7 @@ msgstr "记录"
 #: src/modules/workflow/workflow-steps/workflow-actions/form-action/constants/FormSelectFieldTypeOptions.ts
 #: src/modules/workflow/workflow-variables/utils/generate/computeStepOutputSchema.ts
 #: src/modules/workflow/workflow-variables/utils/generate/generateFindRecordsOutputSchema.ts
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Record"
 msgstr "记录"
 
@@ -25606,6 +26266,11 @@ msgstr "记录已更新"
 msgid "Record label"
 msgstr "记录标签"
 
+#. js-lingui-id: QeB7cw
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Record label (e.g. Q-1001)"
+msgstr ""
+
 #. js-lingui-id: XueM/X
 #: src/modules/inbox/constants/InboxLayoutOptions.ts
 #: src/modules/settings/data-model/object-details/components/tabs/ObjectLayout.tsx
@@ -25643,6 +26308,17 @@ msgstr "记录文本"
 #: src/modules/workflow/workflow-trigger/components/WorkflowEditTriggerDatabaseEventForm.tsx
 msgid "Record Type"
 msgstr "记录类型"
+
+#. js-lingui-id: n03LYn
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Record type name (e.g. Enterprise Deal)"
+msgstr ""
+
+#. js-lingui-id: ueOiP4
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Record Types"
+msgstr ""
 
 #. js-lingui-id: Sn+a2t
 #: src/modules/object-core/agents/components/CoreAgentDataAccessSection.tsx
@@ -25852,12 +26528,14 @@ msgstr "已在 Twenty 中注册为官方 {appName}"
 
 #. js-lingui-id: 1t/NnN
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalArgumentsCard.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Reject"
 msgstr "拒绝"
 
 #. js-lingui-id: ekCRTP
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalDecidedDetails.tsx
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalStatusRenderer.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Rejected"
 msgstr "已拒绝"
 
@@ -26389,15 +27067,36 @@ msgstr "回复全部"
 msgid "Replying to"
 msgstr "正在回复"
 
+#. js-lingui-id: gjpdaf
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Report"
+msgstr ""
+
 #. js-lingui-id: Q3LOVJ
 #: src/modules/settings/applications/components/SettingsApplicationAboutSidebar.tsx
 msgid "Report an issue"
 msgstr "报告问题"
 
+#. js-lingui-id: uNQ40X
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Report name"
+msgstr ""
+
+#. js-lingui-id: M7/mjk
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Report Output"
+msgstr ""
+
 #. js-lingui-id: t9yxlZ
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
 msgid "Reports"
 msgstr "报告"
+
+#. js-lingui-id: WjcCCM
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Reports & Stage Analytics"
+msgstr ""
 
 #. js-lingui-id: OlFf9i
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/WorkflowRunStepLogsHttpRequestDetail.tsx
@@ -26585,6 +27284,11 @@ msgstr "调整输出大小"
 #: src/modules/side-panel/components/SidePanelForDesktop.tsx
 msgid "Resize side panel"
 msgstr "调整侧边栏大小"
+
+#. js-lingui-id: nvAt0H
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Resource"
+msgstr ""
 
 #. js-lingui-id: N0vrR6
 #: src/modules/settings/billing/components/internal/ResourceCreditPriceSelector.tsx
@@ -26849,12 +27553,28 @@ msgstr "角色"
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeyDetail.tsx
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeysNew.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersInviteTab.tsx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
 msgid "Role"
 msgstr "角色"
 
 #. js-lingui-id: l2yKTq
 #: src/modules/object-core/agents/components/CoreAgentNewRoleDraftEffect.tsx
 msgid "Role for {agentLabel} agent"
+msgstr ""
+
+#. js-lingui-id: 9DJqY3
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Role Hierarchy"
+msgstr ""
+
+#. js-lingui-id: PQ4GEs
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Role ID"
+msgstr ""
+
+#. js-lingui-id: F73IHH
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Role Label"
 msgstr ""
 
 #. js-lingui-id: iSfzXo
@@ -26967,6 +27687,7 @@ msgstr "行级安全"
 
 #. js-lingui-id: OXexf7
 #: src/modules/advanced-text-editor/constants/RichTextBlockSlashCommands.ts
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "rows"
 msgstr "行"
 
@@ -27015,6 +27736,11 @@ msgstr "规则选项"
 msgid "Rule updated."
 msgstr "规则已更新。"
 
+#. js-lingui-id: 3JjdaA
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Run"
+msgstr ""
+
 #. js-lingui-id: 1GQ5z+
 #: src/modules/workflow/workflow-steps/workflow-actions/mcp-tool-action/components/McpToolTestResult.tsx
 msgid "Run a test to see what the tool returns and use its fields in the next steps."
@@ -27040,6 +27766,11 @@ msgstr "运行代码"
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useActionRolePermissionFlagConfig.ts
 msgid "Run code to analyze files and data"
 msgstr "运行代码以分析文件和数据"
+
+#. js-lingui-id: I2UZ8G
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Run Escalation Rules"
+msgstr ""
 
 #. js-lingui-id: UPaWvi
 #: src/modules/settings/logic-functions/components/tabs/SettingsLogicFunctionTestTab.tsx
@@ -27251,6 +27982,21 @@ msgstr "保存项目"
 msgid "Save or cancel dashboard changes before editing the layout."
 msgstr "在编辑布局之前，请先保存或取消仪表板的更改。"
 
+#. js-lingui-id: wtlvfp
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Save Quote"
+msgstr ""
+
+#. js-lingui-id: LuBPbq
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Save Rate"
+msgstr ""
+
+#. js-lingui-id: ijiSZU
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Save Role Node"
+msgstr ""
+
 #. js-lingui-id: haaI+P
 #: src/pages/settings/accounts/SettingsApplicationPreferencesDetail.tsx
 #: src/pages/settings/applications/SettingsApplicationDetails.tsx
@@ -27334,6 +28080,11 @@ msgstr "已计划变更"
 msgid "Scheduled maintenance: {startFormatted} — {endFormatted}"
 msgstr "计划维护：{startFormatted} — {endFormatted}"
 
+#. js-lingui-id: oZppdg
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Scheduled Subscriptions"
+msgstr ""
+
 #. js-lingui-id: SxCO0O
 #: src/modules/ai-chat/tool-calls/components/AiChatSchedulingPreferences.tsx
 msgid "Scheduling preferences"
@@ -27364,6 +28115,7 @@ msgstr "范围"
 
 #. js-lingui-id: Eq6YVV
 #: src/modules/workflow/workflow-variables/utils/generate/generateClassifyOutputSchema.ts
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Score"
 msgstr "分数"
 
@@ -27541,6 +28293,11 @@ msgstr "搜索任意字段"
 #: src/modules/settings/roles/role-assignment/components/SettingsRoleAssignmentEntityPickerDropdown.tsx
 msgid "Search API keys"
 msgstr "搜索 API 密钥"
+
+#. js-lingui-id: a8do19
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Search articles..."
+msgstr ""
 
 #. js-lingui-id: fLbp9m
 #: src/modules/ai-chat/tool-calls/components/AiChatSchedulingPreferences.tsx
@@ -28419,6 +29176,21 @@ msgstr "选择操作数"
 msgid "Select options"
 msgstr "选择选项"
 
+#. js-lingui-id: HD6/pm
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Select price book"
+msgstr ""
+
+#. js-lingui-id: FiH6Vd
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Select process"
+msgstr ""
+
+#. js-lingui-id: F6h84B
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Select product"
+msgstr ""
+
 #. js-lingui-id: TC9hnQ
 #: src/modules/ai-chat/composer/components/AiChatNewThreadRecipientPicker.tsx
 msgid "Select recipients"
@@ -28768,6 +29540,11 @@ msgstr "服务器变量"
 msgid "Server variables are applied to all workspace installations."
 msgstr "服务器变量将应用于所有工作区的安装。"
 
+#. js-lingui-id: PIeBfu
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Service Cases & SLAs"
+msgstr ""
+
 #. js-lingui-id: LUc0oL
 #: src/modules/settings/security/components/sso/SettingsSsoSamlForm.tsx
 msgid "Service Provider Details"
@@ -28798,6 +29575,11 @@ msgstr "会话"
 msgid "Set {placeholderForEmptyCell}"
 msgstr "设置{placeholderForEmptyCell}"
 
+#. js-lingui-id: DKldTu
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Set as Base"
+msgstr ""
+
 #. js-lingui-id: PPcets
 #: src/modules/settings/data-model/fields/forms/select/components/SettingsDataModelFieldSelectFormOptionRow.tsx
 msgid "Set as default"
@@ -28812,6 +29594,11 @@ msgstr "设为主要"
 #: src/modules/object-record/record-field/ui/meta-types/input/components/MultiItemFieldMenuItem.tsx
 msgid "Set as Primary"
 msgstr "设为主要"
+
+#. js-lingui-id: yElUn2
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Set Entry Price"
+msgstr ""
 
 #. js-lingui-id: qFjlHh
 #: src/modules/side-panel/pages/page-layout/components/NewFieldDefaultVisibilitySwitch.tsx
@@ -28833,6 +29620,11 @@ msgstr "为此工作区设置限制"
 #: src/pages/auth/PasswordReset.tsx
 msgid "Set Password"
 msgstr "设置密码"
+
+#. js-lingui-id: m8gI1F
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Set Quota"
+msgstr ""
 
 #. js-lingui-id: qNbuWB
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
@@ -28992,6 +29784,11 @@ msgstr "设置您的 2FA"
 msgid "Seventh"
 msgstr "第七"
 
+#. js-lingui-id: BDHA/i
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Severity"
+msgstr ""
+
 #. js-lingui-id: WkbAmY
 #: src/modules/object-core/agents/components/CoreAgentAvatarPicker.tsx
 #: src/pages/settings/ai/components/SettingsAiAssistantCustomizeMenu.tsx
@@ -29072,6 +29869,11 @@ msgstr "已共享记录"
 msgid "Sharing record"
 msgstr "正在共享记录"
 
+#. js-lingui-id: Dtut+W
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Sharing Rules"
+msgstr ""
+
 #. js-lingui-id: Z+MFnO
 #: src/modules/side-panel/pages/share-record/components/SidePanelShareRecordContent.tsx
 msgid "Sharing settings could not be loaded."
@@ -29081,6 +29883,16 @@ msgstr "无法加载共享设置。"
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
 msgid "Sharing with Twenty"
 msgstr "与 Twenty 共享"
+
+#. js-lingui-id: c14FqT
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Shield & Role Hierarchy"
+msgstr ""
+
+#. js-lingui-id: +3Ydax
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+msgid "Shield & Security"
+msgstr ""
 
 #. js-lingui-id: PGetcZ
 #: src/modules/ui/navigation/hooks/useShortcutAccessibleKeyLabels.ts
@@ -29522,11 +30334,28 @@ msgstr "跳过连接对象 (类似于多对多关系)"
 msgid "Skipped"
 msgstr "已跳过"
 
+#. js-lingui-id: y90mqQ
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "SKU"
+msgstr ""
+
 #. js-lingui-id: BIZl8w
 #: src/modules/ui/input/hooks/useColorLabels.ts
 #: src/pages/settings/ai/constants/SettingsAiAssistantColorLabels.ts
 msgid "Sky"
 msgstr "天空蓝"
+
+#. js-lingui-id: R7s5tf
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "SLA entitlement name"
+msgstr ""
+
+#. js-lingui-id: VbkQOt
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "SLA Milestones"
+msgstr ""
 
 #. js-lingui-id: u9Z+qJ
 #: src/pages/settings/ai/constants/SettingsAiAssistantFaceLabels.ts
@@ -29927,6 +30756,11 @@ msgstr ""
 msgid "Stacks on top of your plan and never expires"
 msgstr "叠加在您的套餐之上，且永不过期"
 
+#. js-lingui-id: 3PRxO3
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Stage"
+msgstr ""
+
 #. js-lingui-id: ErU1td
 #: src/modules/views/view-picker/components/ViewPickerContentCreateMode.tsx
 msgid "Stages"
@@ -30128,8 +30962,18 @@ msgstr "统计"
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Status"
 msgstr "状态"
+
+#. js-lingui-id: m6egHK
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Status update failed"
+msgstr ""
 
 #. js-lingui-id: Db4W3/
 #: src/modules/object-core/workflows/constants/CoreWorkflowFilterFields.ts
@@ -30141,6 +30985,11 @@ msgstr "状态"
 #: src/pages/settings/community/SettingsCommunity.tsx
 msgid "Stay up to date with product news and community updates."
 msgstr "及时获取产品资讯和社区更新。"
+
+#. js-lingui-id: cj1/wV
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Step"
+msgstr ""
 
 #. js-lingui-id: lATgy+
 #: src/modules/workflow/workflow-steps/filters/components/WorkflowStepFilterGroupOptionsDropdown.tsx
@@ -30349,6 +31198,7 @@ msgstr ""
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalEmailReview.tsx
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalEmailReview.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Subject"
 msgstr "主题"
 
@@ -30372,13 +31222,24 @@ msgstr "主题未共享"
 msgid "Subject, body and attachments will be shared with your team."
 msgstr "主题、正文和附件将与您的团队分享。"
 
+#. js-lingui-id: SuJTFv
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Submission failed"
+msgstr ""
+
 #. js-lingui-id: hQRttt
 #: src/modules/ai-chat/tool-calls/components/AiChatFormCardContent.tsx
 #: src/modules/auth/sign-in-up/components/internal/SignInUpTwoFactorAuthenticationVerification.tsx
 #: src/modules/spreadsheet-import/steps/components/ValidationStep/ValidationStep.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/form-action/components/WorkflowFormStepSubmitButton.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Submit"
 msgstr "提交"
+
+#. js-lingui-id: XAZUbJ
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Submit Record for Approval"
+msgstr ""
 
 #. js-lingui-id: amVqRj
 #: src/modules/settings/privacy/components/SettingsPrivacyCompliance.tsx
@@ -30387,8 +31248,14 @@ msgstr "分包处理商"
 
 #. js-lingui-id: EDl9kS
 #: src/modules/information-banner/components/billing/InformationBannerNoBillingSubscription.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Subscribe"
 msgstr "订阅"
+
+#. js-lingui-id: zRqfV4
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Subscribe email"
+msgstr ""
 
 #. js-lingui-id: ShbDuS
 #: src/modules/ai-chat/usage/components/AiChatWorkspaceCreditsExhaustedBanner.tsx
@@ -30504,6 +31371,11 @@ msgstr "建议"
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationShortLabel.ts
 msgid "Sum"
 msgstr "总和"
+
+#. js-lingui-id: hCREvG
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "SUM"
+msgstr ""
 
 #. js-lingui-id: UjjqZc
 #: src/modules/ai-chat/suggested-prompts/contextual-suggested-prompts.ts
@@ -30903,6 +31775,11 @@ msgstr "与我们的团队沟通"
 msgid "Tarball"
 msgstr "Tarball"
 
+#. js-lingui-id: IArASR
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Target object (e.g. quote)"
+msgstr ""
+
 #. js-lingui-id: sceIIK
 #: src/modules/settings/data-model/fields/forms/morph-relation/components/SettingsDataModelFieldRelationJunctionForm.tsx
 msgid "Target relation on Junction Object"
@@ -30928,6 +31805,11 @@ msgstr "任务标题"
 #: src/modules/activities/notes/components/NoteTile.tsx
 msgid "Task Title"
 msgstr "任务标题"
+
+#. js-lingui-id: NWF5NR
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Tax %"
+msgstr ""
 
 #. js-lingui-id: KM6m8p
 #: src/modules/settings/members/constants/SettingsMembersPage.ts
@@ -31010,6 +31892,11 @@ msgstr "测试代理"
 #: src/modules/activities/emails/hooks/useSendMessageCampaignTest.ts
 msgid "Test email sent to {0}"
 msgstr "测试邮件已发送至 {0}"
+
+#. js-lingui-id: vORABy
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Test Encrypt / Decrypt"
+msgstr ""
 
 #. js-lingui-id: XZcrB5
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/HttpRequestTestVariableInput.tsx
@@ -32378,6 +33265,11 @@ msgstr "时间格式"
 msgid "Time zone"
 msgstr "时区"
 
+#. js-lingui-id: jqKlUv
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Time-in-Stage Velocity"
+msgstr ""
+
 #. js-lingui-id: cklVjM
 #: src/modules/object-record/object-options-dropdown/components/ObjectOptionsDropdownCalendarViewContent.tsx
 msgid "Timeline"
@@ -32423,6 +33315,7 @@ msgstr "超时分钟数（可选）"
 #. js-lingui-id: 8TMaZI
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminQueueJobsTable.tsx
 #: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
 msgid "Timestamp"
 msgstr "时间戳"
 
@@ -32451,6 +33344,7 @@ msgstr "标题"
 #: src/modules/activities/calendar/components/CalendarEventComposerFields.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionCreateCalendarEvent.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
 msgid "Title"
 msgstr "标题"
 
@@ -32666,6 +33560,11 @@ msgstr "按用户数量排名的前 10 个工作区"
 msgid "Top errors and warnings"
 msgstr "主要错误和警告"
 
+#. js-lingui-id: H5qP6l
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Top Level"
+msgstr ""
+
 #. js-lingui-id: A4dnvW
 #: src/modules/settings/admin-panel/constants/SettingsAdminPage.ts
 msgid "Top Workspaces"
@@ -32780,6 +33679,11 @@ msgstr "转移所有权"
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 msgid "Transferring..."
 msgstr "正在转移..."
+
+#. js-lingui-id: 6OTcf0
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Transitions"
+msgstr ""
 
 #. js-lingui-id: 0DTqrp
 #: src/modules/settings/data-model/object-details/components/SettingsUpdateDataModelObjectAboutForm.tsx
@@ -33072,36 +33976,15 @@ msgstr "将 true 变为 false，并将 false 变为 true。"
 msgid "Turquoise"
 msgstr "绿松石色"
 
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty 会添加您通过电子邮件联系和会面的人，并无需手动输入数据即可使其信息保持最新。"
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "Twenty 云"
 
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Twenty 字段"
-
 #. js-lingui-id: pNo8xt
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
 msgid "Twenty fills each level with the best model that meets your requirements"
 msgstr "Twenty 会为每个级别配置满足您要求的最佳模型"
-
-#. js-lingui-id: WGKXUo
-#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
-msgid "Twenty team"
-msgstr "Twenty 团队"
-
-#. js-lingui-id: qUadjH
-#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-msgid "Twenty works better with your team"
-msgstr "Twenty 与您的团队配合使用效果更佳"
 
 #. js-lingui-id: 0F2sI+
 #: src/modules/settings/community/constants/SettingsCommunityPage.ts
@@ -33400,6 +34283,12 @@ msgstr "单位"
 msgid "Unit"
 msgstr "单位"
 
+#. js-lingui-id: phPGy4
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Unit price"
+msgstr ""
+
 #. js-lingui-id: Eh7Dql
 #: src/modules/ai/constants/DataResidencyConfig.ts
 msgid "United Kingdom"
@@ -33622,6 +34511,11 @@ msgstr "取消固定"
 #: src/modules/side-panel/pages/page-layout/utils/getTabSettingsPlacementItems.ts
 msgid "Unpin tab"
 msgstr "取消固定选项卡"
+
+#. js-lingui-id: CvVvPj
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Unqualified"
+msgstr ""
 
 #. js-lingui-id: 1rXqkB
 #: src/modules/command-menu-item/engine-command/record/single-record/message-campaign/components/CancelMessageCampaignSingleRecordCommand.tsx
@@ -34929,6 +35823,37 @@ msgstr "查看者"
 msgid "Views"
 msgstr "视图"
 
+#. js-lingui-id: WARIFI
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Vigilant adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr ""
+
+#. js-lingui-id: exqPpG
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+msgid "Vigilant Enterprise"
+msgstr ""
+
+#. js-lingui-id: saTt60
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Vigilant fields"
+msgstr ""
+
+#. js-lingui-id: AhPIE5
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Vigilant Suite"
+msgstr ""
+
+#. js-lingui-id: 93i8FV
+#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
+msgid "Vigilant team"
+msgstr ""
+
+#. js-lingui-id: ooLRc7
+#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
+msgid "Vigilant works better with your team"
+msgstr ""
+
 #. js-lingui-id: eedtPL
 #: src/modules/ui/input/hooks/useColorLabels.ts
 msgid "Violet"
@@ -35024,6 +35949,7 @@ msgstr "请等待附件上传完成。"
 #. js-lingui-id: uUehLT
 #: src/modules/object-core/agents/utils/getCoreAgentRunStatusLabelAndColor.ts
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminQueueJobsTable.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Waiting"
 msgstr "等待中"
 
@@ -35394,10 +36320,10 @@ msgstr "每周个人 AI 使用额度已用尽。现正使用工作区积分。"
 msgid "weeks"
 msgstr ""
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: cs+/ll
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "欢迎来到 Twenty"
+msgid "Welcome to Vigilant"
+msgstr ""
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/ai-chat/workspace-setup/components/WorkspaceSetupChatPreamble.tsx
@@ -35799,6 +36725,11 @@ msgstr "工作流"
 #: src/modules/settings/applications/constants/ApplicationContentSections.ts
 msgid "Workflows, functions, agents and tools that act for your team."
 msgstr "代表您的团队执行操作的工作流、函数、智能体和工具。"
+
+#. js-lingui-id: b4itZn
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Working"
+msgstr ""
 
 #. js-lingui-id: OskBrZ
 #: src/modules/ai-chat/tool-calls/components/AiChatSchedulingPreferences.tsx

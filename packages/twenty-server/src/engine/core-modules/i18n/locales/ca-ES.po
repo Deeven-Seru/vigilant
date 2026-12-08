@@ -8457,10 +8457,10 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Taula d'unió que enllaça les associacions de missatges del canal de missatges amb les carpetes de missatges"
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: FnuyqR
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
-msgid "Join your team on Twenty"
-msgstr "Uneix-te al teu equip a Twenty"
+msgid "Join your team on Vigilant"
+msgstr ""
 
 #. js-lingui-id: +KEn4d
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-recording-standard-flat-field-metadata.util.ts
@@ -18409,10 +18409,10 @@ msgstr "Webhook no trobat."
 msgid "Wednesday"
 msgstr "Dimecres"
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: mthjHc
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
-msgid "Welcome to Twenty: Please Confirm Your Email"
-msgstr "Benvingut a Twenty: si us plau, confirma el teu correu electrònic"
+msgid "Welcome to Vigilant: Please Confirm Your Email"
+msgstr ""
 
 #. js-lingui-id: lKboI8
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts

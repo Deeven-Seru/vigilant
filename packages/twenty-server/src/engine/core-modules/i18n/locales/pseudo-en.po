@@ -8452,9 +8452,9 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr ""
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: FnuyqR
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
-msgid "Join your team on Twenty"
+msgid "Join your team on Vigilant"
 msgstr ""
 
 #. js-lingui-id: +KEn4d
@@ -18404,9 +18404,9 @@ msgstr ""
 msgid "Wednesday"
 msgstr ""
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: mthjHc
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
-msgid "Welcome to Twenty: Please Confirm Your Email"
+msgid "Welcome to Vigilant: Please Confirm Your Email"
 msgstr ""
 
 #. js-lingui-id: lKboI8

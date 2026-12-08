@@ -8457,10 +8457,10 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Mesaj kanalı mesaj ilişkilendirmelerini mesaj klasörlerine bağlayan ilişki tablosu"
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: FnuyqR
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
-msgid "Join your team on Twenty"
-msgstr "Ekibinize Twenty'de katılın"
+msgid "Join your team on Vigilant"
+msgstr ""
 
 #. js-lingui-id: +KEn4d
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-recording-standard-flat-field-metadata.util.ts
@@ -18409,10 +18409,10 @@ msgstr "Webhook bulunamadı."
 msgid "Wednesday"
 msgstr "Çarşamba"
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: mthjHc
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
-msgid "Welcome to Twenty: Please Confirm Your Email"
-msgstr "Twenty'e Hoş Geldiniz: Lütfen E-postanızı Onaylayın"
+msgid "Welcome to Vigilant: Please Confirm Your Email"
+msgstr ""
 
 #. js-lingui-id: lKboI8
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts

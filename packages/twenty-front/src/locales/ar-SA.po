@@ -1671,6 +1671,11 @@ msgstr "+{estimatedInstallCount} عملية تثبيت"
 msgid "+{formattedCreditsReward} each"
 msgstr "+{formattedCreditsReward} لكل منها"
 
+#. js-lingui-id: S1po2h
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "+1 Helpful"
+msgstr ""
+
 #. js-lingui-id: SMgdEJ
 #. placeholder {0}: formatNumber( section.estimatedTokenCount, { abbreviate: true, decimals: 1, }, )
 #. placeholder {0}: formatNumber(preview.estimatedTokenCount, { abbreviate: true, decimals: 1, })
@@ -2094,6 +2099,11 @@ msgstr "فوق الالتزام"
 msgid "Accent color"
 msgstr "لون التمييز"
 
+#. js-lingui-id: bzMKg7
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Accepted"
+msgstr ""
+
 #. js-lingui-id: nJJAYH
 #: src/pages/settings/legal/SettingsLegalDpa.tsx
 msgid "Accepted and signed DPAs for this workspace, with their template version and date."
@@ -2237,6 +2247,8 @@ msgstr "إجراء للموافقة عليه"
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowAiAgentPermissionsTab.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowAiAgentPermissionsTab.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Actions"
 msgstr "الإجراءات"
 
@@ -2300,6 +2312,7 @@ msgstr "جارٍ التفعيل..."
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/profile/SettingsProfile.tsx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
 msgid "Active"
 msgstr "نشط"
 
@@ -2307,6 +2320,11 @@ msgstr "نشط"
 #: src/pages/settings/developers/SettingsDevelopers.tsx
 msgid "Active API keys created by you or your team."
 msgstr "مفاتيح واجهة برمجة التطبيقات النشطة التي تم إنشاؤها من قبلك أو فريقك."
+
+#. js-lingui-id: pOhHL+
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Active Policies"
+msgstr ""
 
 #. js-lingui-id: QHjErc
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminHealthAccountSyncCountersTable.tsx
@@ -2685,6 +2703,11 @@ msgstr "إضافة قاعدة تصفية"
 msgid "Add first filter"
 msgstr "أضف أول فلتر"
 
+#. js-lingui-id: 0MPqCc
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Add Gold SLA"
+msgstr ""
+
 #. js-lingui-id: 7K4Hxr
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
 msgid "Add In-Reply-To"
@@ -2731,6 +2754,16 @@ msgstr "إضافة عنصر قبله"
 #: src/modules/navigation/components/MainNavigationDrawerContextMenuContent.tsx
 msgid "Add item to {targetSectionName}"
 msgstr "إضافة عنصر إلى {targetSectionName}"
+
+#. js-lingui-id: LTE9JA
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Add Lead"
+msgstr ""
+
+#. js-lingui-id: pwb7Yo
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Add Line Item"
+msgstr ""
 
 #. js-lingui-id: VzGJRl
 #: src/modules/advanced-text-editor/components/EditLinkDropdown.tsx
@@ -2793,6 +2826,11 @@ msgstr "إضافة خيار"
 msgid "Add or remove users"
 msgstr "إضافة أو إزالة المستخدمين"
 
+#. js-lingui-id: e90O64
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Add or Update Exchange Rate"
+msgstr ""
+
 #. js-lingui-id: 7YdkgZ
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/AgentOutputSchemaBuilder.tsx
 msgid "Add Output Field"
@@ -2837,10 +2875,25 @@ msgstr "إضافة صلاحية"
 msgid "Add Phone"
 msgstr "إضافة هاتف"
 
+#. js-lingui-id: PzvOd8
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Add Price Book"
+msgstr ""
+
+#. js-lingui-id: 24l4x6
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Add Product"
+msgstr ""
+
 #. js-lingui-id: Cw27zP
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
 msgid "Add question"
 msgstr "إضافة سؤال"
+
+#. js-lingui-id: 3DGZ2T
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Add Queue"
+msgstr ""
 
 #. js-lingui-id: 9OEgyT
 #: src/modules/ai-chat/messages/components/AiChatMessageReactionPicker.tsx
@@ -3263,6 +3316,11 @@ msgstr "كائنات متقدمة"
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
 msgid "Advanced options"
 msgstr "خيارات متقدمة"
+
+#. js-lingui-id: 3DJ9CO
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "AES-256-GCM Field Encryption"
+msgstr ""
 
 #. js-lingui-id: 1Cox/a
 #: src/modules/localization/hooks/useLocaleOptions.ts
@@ -4021,6 +4079,16 @@ msgstr "الإجراءات المسموح بها"
 msgid "Allowed redirect URIs for OAuth flows"
 msgstr "عناوين URI لإعادة التوجيه المسموح بها لتدفقات OAuth"
 
+#. js-lingui-id: hxMI5D
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Allowed Stages"
+msgstr ""
+
+#. js-lingui-id: ZEDZhp
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Allowed stages (comma-separated)"
+msgstr ""
+
 #. js-lingui-id: L36XXB
 #: src/modules/settings/roles/role-permissions/object-overrides/components/SettingsRolePermissionsObjectOverridePanel.tsx
 #: src/modules/settings/roles/role-permissions/object-overrides/components/SettingsRolePermissionsObjectOverridePanel.tsx
@@ -4099,6 +4167,7 @@ msgstr "كهرماني"
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceCreditGrantsTable.tsx
 #: src/modules/settings/billing/utils/getUsageLimitAmountInput.ts
 #: src/modules/settings/data-model/constants/CompositeFieldSubFieldLabelMessages.ts
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Amount"
 msgstr "المبلغ"
 
@@ -4583,6 +4652,11 @@ msgstr "ينطبق على جميع الكائنات قبل التجاوزات"
 msgid "Apply"
 msgstr "تطبيق"
 
+#. js-lingui-id: +KKCmm
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Apply Commit Override"
+msgstr ""
+
 #. js-lingui-id: 2+R4Vf
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Apply private records on objects that aren't private by default. Always on for workspaces that have set record sharing. Turning this off makes records set as private on those objects visible again."
@@ -4593,13 +4667,25 @@ msgstr "تطبيق السجلات الخاصة على الكائنات التي 
 msgid "Apply{progressText}"
 msgstr "تطبيق{progressText}"
 
+#. js-lingui-id: qLQAqC
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Approval Processes"
+msgstr ""
+
 #. js-lingui-id: YLFgbC
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalReviewDeck.tsx
 msgid "Approval review"
 msgstr "مراجعة الموافقة"
 
+#. js-lingui-id: yRsSBw
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Approvals"
+msgstr ""
+
 #. js-lingui-id: Z7ZXbT
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalArgumentsCard.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Approve"
 msgstr "موافقة"
 
@@ -4615,6 +4701,7 @@ msgstr "هل توافق على وصول {applicationName} إلى الوسائط�
 
 #. js-lingui-id: 7kb4LU
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalDecidedDetails.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Approved"
 msgstr "تمت الموافقة"
 
@@ -4844,6 +4931,16 @@ msgstr "سهم لليمين"
 #: src/modules/ui/navigation/hooks/useShortcutAccessibleKeyLabels.ts
 msgid "Arrow up"
 msgstr "سهم لأعلى"
+
+#. js-lingui-id: SW/8hi
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Article content"
+msgstr ""
+
+#. js-lingui-id: BmtT5C
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Article title"
+msgstr ""
 
 #. js-lingui-id: cybVUo
 #: src/modules/settings/members/components/MemberInfosTab.tsx
@@ -5182,6 +5279,11 @@ msgstr "المرفق"
 msgid "Attachments"
 msgstr "المرفقات"
 
+#. js-lingui-id: C9TYX2
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Attainment"
+msgstr ""
+
 #. js-lingui-id: 9SZT4E
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionCreateCalendarEvent.tsx
 msgid "Attendees"
@@ -5409,11 +5511,21 @@ msgstr "الصورة الرمزية"
 msgid "Average"
 msgstr "متوسط"
 
+#. js-lingui-id: OYGaS7
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "AVG"
+msgstr ""
+
 #. js-lingui-id: RSsxRl
 #: src/modules/object-core/agents/components/CoreAgentOverviewTab.tsx
 #: src/modules/object-core/workflows/components/CoreWorkflowOverviewTab.tsx
 msgid "Avg duration"
 msgstr "متوسط المدة"
+
+#. js-lingui-id: 0+xgTg
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Avg Hours"
+msgstr ""
 
 #. js-lingui-id: CLc4cP
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
@@ -5529,6 +5641,11 @@ msgstr "متوازن"
 msgid "Base credits"
 msgstr "الأرصدة الأساسية"
 
+#. js-lingui-id: s4X1cI
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Base Currency"
+msgstr ""
+
 #. js-lingui-id: 9JIIfQ
 #: src/pages/settings/admin-panel/SettingsAdminAiProviderDetail.tsx
 #: src/pages/settings/admin-panel/SettingsAdminNewAiProvider.tsx
@@ -5579,6 +5696,11 @@ msgstr "ينتمي إلى"
 #: src/modules/settings/data-model/constants/RelationTypes.ts
 msgid "Belongs to one"
 msgstr "ينتمي إلى واحد"
+
+#. js-lingui-id: 327jXi
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Best Case"
+msgstr ""
 
 #. js-lingui-id: YBt9YP
 #: src/pages/settings/applications/SettingsApplications.tsx
@@ -5772,6 +5894,11 @@ msgstr "احجز مكالمة"
 #: src/pages/onboarding/UpgradeFreeTrial.tsx
 msgid "Book a Call"
 msgstr "احجز مكالمة"
+
+#. js-lingui-id: Nbhphc
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Book Price"
+msgstr ""
 
 #. js-lingui-id: bOwPjT
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/constants/OutputFieldTypeOptions.ts
@@ -5983,10 +6110,10 @@ msgstr "بواسطة {author}"
 msgid "by {trimmedAuthor}"
 msgstr "بواسطة {trimmedAuthor}"
 
-#. js-lingui-id: gynnGv
+#. js-lingui-id: dFYHxu
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
-msgstr "باستخدام Twenty، فإنك توافق على <0>شروط الخدمة</0> و<1>سياسة الخصوصية</1>."
+msgid "By using Vigilant, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>. Built by Deeven Seru."
+msgstr ""
 
 #. js-lingui-id: 7l+dLC
 #: src/modules/marketplace/constants/PermissionFlagSummaryConfigs.ts
@@ -6510,6 +6637,22 @@ msgstr "الدفع بالبطاقة غير متاح حاليًا. يُرجى ا�
 msgid "Cards grouped by a Select field"
 msgstr "البطاقات المجمعة حسب حقل من نوع اختيار"
 
+#. js-lingui-id: R285uE
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Case #"
+msgstr ""
+
+#. js-lingui-id: QkgZNT
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Case subject"
+msgstr ""
+
+#. js-lingui-id: 446OEB
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Cases"
+msgstr ""
+
 #. js-lingui-id: M1RLfx
 #: src/modules/localization/hooks/useLocaleOptions.ts
 msgid "Catalan"
@@ -6519,6 +6662,12 @@ msgstr "الكاتالانية"
 #: src/pages/settings/applications/components/SettingsClaimApplicationSection.tsx
 msgid "Catalog sync started. Try your lookup again in a moment."
 msgstr "تم بدء مزامنة الكتالوج. حاول البحث مرة أخرى بعد لحظات."
+
+#. js-lingui-id: K7tIrx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Category"
+msgstr ""
 
 #. js-lingui-id: RpYfjZ
 #: src/modules/activities/emails/recipients/components/EmailRecipientsFieldRows.tsx
@@ -7065,6 +7214,11 @@ msgstr "اختر المجلدات التي يستوردها هذا التطبي�
 msgid "Choose your preferences for the apps installed on your workspace by the admin"
 msgstr "اختر تفضيلاتك للتطبيقات التي ثبّتها المسؤول في مساحة العمل الخاصة بك"
 
+#. js-lingui-id: jpfSd+
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Ciphertext"
+msgstr ""
+
 #. js-lingui-id: 7xMmki
 #: src/modules/ai-chat/constants/AiChatAssistantAvatarShapeLabels.ts
 msgid "Circle"
@@ -7363,6 +7517,16 @@ msgstr "إغلاق اللوحة الجانبية"
 msgid "Close video"
 msgstr "إغلاق الفيديو"
 
+#. js-lingui-id: D87pha
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Closed"
+msgstr ""
+
+#. js-lingui-id: e9vpmp
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Closed Won"
+msgstr ""
+
 #. js-lingui-id: fYGMGN
 #: src/modules/getting-started/components/step-preview/GettingStartedFollowUpPreview.tsx
 msgid "Closes in 6 days"
@@ -7645,6 +7809,16 @@ msgstr "تعليق"
 msgid "Commercial exceptions to the plan, with why and until when."
 msgstr "استثناءات تجارية للخطة، مع ذكر السبب وموعد انتهائها."
 
+#. js-lingui-id: rl/8FN
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Commit"
+msgstr ""
+
+#. js-lingui-id: w1DOR0
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Commit Override"
+msgstr ""
+
 #. js-lingui-id: 1JmJ2B
 #: src/modules/settings/admin-panel/constants/BillingArrangementTypeLabels.ts
 msgid "Committed seats"
@@ -7686,6 +7860,8 @@ msgstr "الشركات"
 
 #. js-lingui-id: 7i8j3G
 #: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Company"
 msgstr "الشركة"
 
@@ -7710,6 +7886,11 @@ msgstr "تعويض عن انقطاع الخدمة في أكتوبر"
 #: src/modules/settings/unsubscribers/utils/getMessageSuppressionReasonBadge.ts
 msgid "Complaint"
 msgstr "شكوى"
+
+#. js-lingui-id: bD8I7O
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Complete"
+msgstr ""
 
 #. js-lingui-id: 3WrMP5
 #: src/modules/settings/accounts/components/SettingsAccountsRowDropdownMenu.tsx
@@ -8261,6 +8442,11 @@ msgstr "إنشاء جهات الاتصال تلقائيًا"
 msgid "Contact your admin to continue using Workflow or AI features."
 msgstr "تواصل مع المسؤول لديك لمواصلة استخدام ميزات سير العمل أو الذكاء الاصطناعي."
 
+#. js-lingui-id: xDRw4L
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Contacted"
+msgstr ""
+
 #. js-lingui-id: vrs6yX
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
 msgid "container"
@@ -8441,6 +8627,28 @@ msgstr "ستظهر هنا المحادثات المرتبطة بهذا السج�
 #: src/modules/inbox/components/InboxPageListPane.tsx
 msgid "Conversations you can open will appear here."
 msgstr "ستظهر هنا المحادثات التي يمكنك فتحها."
+
+#. js-lingui-id: GEMAvO
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Conversion"
+msgstr ""
+
+#. js-lingui-id: mTQLsL
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Conversion failed"
+msgstr ""
+
+#. js-lingui-id: hvZwVx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Convert"
+msgstr ""
+
+#. js-lingui-id: sUu7Wg
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Converted"
+msgstr ""
 
 #. js-lingui-id: HRGl1X
 #: src/modules/settings/members/components/MemberNameFields.tsx
@@ -8889,6 +9097,11 @@ msgstr "تعذر رفع المرفق."
 msgid "Count"
 msgstr "عدد"
 
+#. js-lingui-id: BkEIfl
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "COUNT"
+msgstr ""
+
 #. js-lingui-id: EkZfen
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
 #: src/modules/sign-in-background-mock/components/BackgroundMockTable.tsx
@@ -8900,10 +9113,10 @@ msgstr "عدّ الجميع"
 msgid "Count by"
 msgstr "العدّ حسب"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: U+UggV
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "احسب النقرات بتوجيه روابط الحملة عبر Twenty قبل الصفحة الأصلية."
+msgid "Count clicks by routing campaign links through Vigilant before the original page."
+msgstr ""
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -9154,6 +9367,16 @@ msgstr "إنشاء ملاحظة"
 msgid "Create or Update Record"
 msgstr "إنشاء سجل أو تحديثه"
 
+#. js-lingui-id: BujAVb
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Create Process"
+msgstr ""
+
+#. js-lingui-id: a0EjD+
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Create Product"
+msgstr ""
+
 #. js-lingui-id: gSyzEV
 #: src/modules/onboarding/components/free-credits/OnboardingFreeCreditsPopoverContent.tsx
 #: src/pages/onboarding/CreateProfile.tsx
@@ -9164,6 +9387,11 @@ msgstr "إنشاء ملف شخصي"
 #: src/utils/title-utils.ts
 msgid "Create Profile"
 msgstr "إنشاء ملف شخصي"
+
+#. js-lingui-id: YFGreB
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Create Quote"
+msgstr ""
 
 #. js-lingui-id: Qjz7vW
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
@@ -9176,11 +9404,21 @@ msgstr "إنشاء سجل"
 msgid "Create Record"
 msgstr "إنشاء سجل"
 
+#. js-lingui-id: GXpFJW
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Create Record Type"
+msgstr ""
+
 #. js-lingui-id: fRYkDa
 #: src/modules/page-layout/widgets/timeline/components/WidgetActionTimelineCreateRelated.tsx
 #: src/modules/side-panel/hooks/useOpenCreateRelatedRecordInSidePanel.ts
 msgid "Create related"
 msgstr "إنشاء سجل ذو صلة"
+
+#. js-lingui-id: bsfMt3
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Create Report"
+msgstr ""
 
 #. js-lingui-id: RoyYUE
 #: src/modules/settings/roles/components/SettingsRolesList.tsx
@@ -9494,6 +9732,11 @@ msgstr "الأرصدة المستخدمة هذا الشهر"
 msgid "Crimson"
 msgstr "قرمزي"
 
+#. js-lingui-id: J5nbej
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Critical"
+msgstr ""
+
 #. js-lingui-id: 6Oaeoc
 #: src/modules/settings/logic-functions/components/tabs/SettingsLogicFunctionTestTab.tsx
 #: src/modules/settings/logic-functions/components/triggers/SettingsLogicFunctionCronTriggerSection.tsx
@@ -9547,11 +9790,18 @@ msgstr "تراكمي"
 msgid "currencies"
 msgstr "العملات"
 
+#. js-lingui-id: W9narx
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+msgid "Currencies"
+msgstr ""
+
 #. js-lingui-id: Q2lUR2
 #: src/modules/object-record/record-field/ui/meta-types/input/components/CurrencyFieldInput.tsx
 #: src/modules/settings/data-model/constants/CompositeFieldSubFieldLabelMessages.ts
 #: src/modules/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton.tsx
 #: src/modules/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton.tsx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Currency"
 msgstr "العملة"
 
@@ -9565,6 +9815,16 @@ msgstr "العملة"
 #: src/modules/object-record/record-field/ui/form-types/components/FormCurrencyFieldInput.tsx
 msgid "Currency Code"
 msgstr "رمز العملة"
+
+#. js-lingui-id: BGkqTw
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Currency code (e.g. EUR)"
+msgstr ""
+
+#. js-lingui-id: /6HSIS
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Currency Converter"
+msgstr ""
 
 #. js-lingui-id: oXgwB7
 #: src/modules/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton.tsx
@@ -9770,6 +10030,11 @@ msgstr "الموفرون المخصصون مجانيون للمؤسسات الت
 #: src/modules/settings/admin-panel/ai/hooks/useCustomAiProviderAccess.ts
 msgid "Custom providers are complimentary up to {0} seats. This instance has {1}. Upgrade to add more."
 msgstr "الموفرون المخصصون مجانيون لما يصل إلى {0} مقاعد. يحتوي هذا المثيل على {1}. قم بالترقية لإضافة المزيد."
+
+#. js-lingui-id: fVFRPv
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Custom Report Builder"
+msgstr ""
 
 #. js-lingui-id: jspdE3
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
@@ -10302,10 +10567,20 @@ msgstr "تصحيح الأخطاء"
 msgid "Decide which Sub-address fields you want to display"
 msgstr "قرر أي حقول العناوين الفرعية تريد عرضها"
 
+#. js-lingui-id: kqbORG
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Decisions"
+msgstr ""
+
 #. js-lingui-id: NdfaZV
 #: src/modules/settings/components/SettingsCounter.tsx
 msgid "Decrease value"
 msgstr "تقليل القيمة"
+
+#. js-lingui-id: jz8hGr
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Decrypted"
+msgstr ""
 
 #. js-lingui-id: ovBPCi
 #: src/modules/advanced-text-editor/components/RichTextColorDropdown.tsx
@@ -10317,6 +10592,8 @@ msgstr "تقليل القيمة"
 #: src/modules/settings/data-model/fields/forms/date/utils/getDisplayFormatLabel.ts
 #: src/pages/settings/ai/constants/SettingsAiAssistantFaceLabels.ts
 #: src/pages/settings/layout/SettingsLayoutPageLayoutDetail.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
 msgid "Default"
 msgstr "الإعداد الافتراضي"
 
@@ -11231,6 +11508,11 @@ msgstr "عطّل القاعدة لإيقاف التحقق من السجلات و
 msgid "Disabled"
 msgstr "معطل"
 
+#. js-lingui-id: CkO5Rq
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Disc %"
+msgstr ""
+
 #. js-lingui-id: bzSI52
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalEmailCard.tsx
 #: src/modules/side-panel/pages/compose-calendar-event/components/SidePanelComposeCalendarEventPage.tsx
@@ -11267,6 +11549,11 @@ msgstr "Discord"
 #: src/modules/settings/admin-panel/constants/BillingArrangementTypeLabels.ts
 msgid "Discount"
 msgstr "خصم"
+
+#. js-lingui-id: ypJ62C
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Discount %"
+msgstr ""
 
 #. js-lingui-id: xt4a74
 #: src/modules/settings/security/components/SettingsSecurityAuthProvidersOptionsList.tsx
@@ -11570,6 +11857,11 @@ msgstr "تنزيل الملفات"
 msgid "Download Files"
 msgstr "تنزيل الملفات"
 
+#. js-lingui-id: KMdYRY
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Download PDF"
+msgstr ""
+
 #. js-lingui-id: BU+6gf
 #: src/modules/spreadsheet-import/steps/components/UploadStep/components/DropZone.tsx
 msgid "Download sample"
@@ -11582,6 +11874,7 @@ msgstr "تنزيل نموذج"
 #: src/modules/object-core/workflows/versions/constants/CoreWorkflowVersionStatusLabels.ts
 #: src/modules/settings/applications/constants/ApplicationContentTypeConfigs.ts
 #: src/modules/workflow/workflow-diagram/utils/getWorkflowVersionStatusTagProps.ts
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Draft"
 msgstr "مسودة"
 
@@ -12093,6 +12386,11 @@ msgstr "حقول الملف الشخصي القابلة للتعديل"
 msgid "Editor"
 msgstr "محرر"
 
+#. js-lingui-id: jSLCIQ
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Effective Commit"
+msgstr ""
+
 #. js-lingui-id: QyUT/d
 #: src/modules/ai-chat/components/AiModelTierInformationButton.tsx
 msgid "Effort"
@@ -12134,6 +12432,8 @@ msgstr "وإلا إذا"
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersInviteTab.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersTeamTab.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Email"
 msgstr "البريد الإلكتروني"
 
@@ -13182,10 +13482,25 @@ msgstr "حدث خطأ أثناء تغيير الاشتراك."
 msgid "Errors"
 msgstr "الأخطاء"
 
+#. js-lingui-id: 4MHNxd
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Escalated"
+msgstr ""
+
 #. js-lingui-id: 69KLIV
 #: src/modules/ui/navigation/hooks/useShortcutAccessibleKeyLabels.ts
 msgid "Escape"
 msgstr "هروب"
+
+#. js-lingui-id: 6LBoIO
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Est. value"
+msgstr ""
+
+#. js-lingui-id: RnNOP8
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Est. Value"
+msgstr ""
 
 #. js-lingui-id: JLxMta
 #: src/pages/settings/developers/SettingsDevelopers.tsx
@@ -13196,6 +13511,11 @@ msgstr "حدد نقاط نهاية Webhook للإشعارات بالأحداث �
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
 msgid "Estimate a probability"
 msgstr "تقدير احتمال"
+
+#. js-lingui-id: 4VGkfh
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Estimated Total"
+msgstr ""
 
 #. js-lingui-id: MzEfu4
 #: src/modules/settings/privacy/components/SettingsPrivacyAiDataProcessing.tsx
@@ -13239,8 +13559,14 @@ msgstr "event"
 #: src/modules/workflow/workflow-trigger/components/WorkflowEditTriggerAppEventForm.tsx
 #: src/modules/workflow/workflow-variables/constants/WorkflowPersistedOutputSchemaLabels.ts
 #: src/pages/settings/applications/tabs/SettingsApplicationTimelineActivityTypeSettingsTab.tsx
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
 msgid "Event"
 msgstr "حدث"
+
+#. js-lingui-id: wPPQFX
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Event Monitoring Log"
+msgstr ""
 
 #. js-lingui-id: cW8SdW
 #: src/modules/settings/event-logs/components/EventLogFilters.tsx
@@ -13914,10 +14240,20 @@ msgstr "فشل إنشاء الوكيل"
 msgid "Failed to create calendar event"
 msgstr "فشل إنشاء حدث التقويم"
 
+#. js-lingui-id: aOug+/
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Failed to create lead"
+msgstr ""
+
 #. js-lingui-id: 8qnNWI
 #: src/modules/settings/mcp-servers/hooks/useCreateMcpServer.ts
 msgid "Failed to create MCP server"
 msgstr "فشل إنشاء خادم MCP"
+
+#. js-lingui-id: 2m7rOO
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Failed to create quote"
+msgstr ""
 
 #. js-lingui-id: +xlTfK
 #: src/modules/object-record/hooks/useCreateOneRecord.ts
@@ -14083,6 +14419,11 @@ msgstr "فشل ربط السجلات المرتبطة بهذا الحدث"
 msgid "Failed to load agent details."
 msgstr "فشل تحميل تفاصيل الوكيل."
 
+#. js-lingui-id: xdmqHK
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Failed to load approvals"
+msgstr ""
+
 #. js-lingui-id: dQLWeE
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceBillingArrangementsSection.tsx
 msgid "Failed to load billing arrangements."
@@ -14093,6 +14434,21 @@ msgstr "فشل تحميل اتفاقيات الفوترة."
 #: src/modules/settings/billing/components/SettingsBillingPageLayout.tsx
 msgid "Failed to load billing plans"
 msgstr "فشل تحميل خطط الفوترة"
+
+#. js-lingui-id: dtxnXq
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Failed to load cases"
+msgstr ""
+
+#. js-lingui-id: fQcPwE
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Failed to load currencies"
+msgstr ""
+
+#. js-lingui-id: tiwNFs
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Failed to load forecast"
+msgstr ""
 
 #. js-lingui-id: mvgFp1
 #. placeholder {0}: error.message
@@ -14105,6 +14461,16 @@ msgstr "فشل في تحميل مكوّن Front: {0}"
 msgid "Failed to load front component: {errorMessage}"
 msgstr "فشل في تحميل مكوّن Front: {errorMessage}"
 
+#. js-lingui-id: MHxT3F
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Failed to load knowledge base"
+msgstr ""
+
+#. js-lingui-id: GOsuUx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Failed to load leads"
+msgstr ""
+
 #. js-lingui-id: wEebE8
 #: src/modules/settings/mcp-servers/components/SettingsMcpServerDetail.tsx
 msgid "Failed to load MCP server"
@@ -14114,6 +14480,31 @@ msgstr "فشل تحميل خادم MCP"
 #: src/modules/settings/mcp-servers/components/SettingsMcpServersTable.tsx
 msgid "Failed to load MCP servers"
 msgstr "فشل تحميل خوادم MCP"
+
+#. js-lingui-id: Bgpn/g
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Failed to load products"
+msgstr ""
+
+#. js-lingui-id: lFGDBO
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Failed to load quotes"
+msgstr ""
+
+#. js-lingui-id: 4eorf9
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Failed to load record types"
+msgstr ""
+
+#. js-lingui-id: miO4ii
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Failed to load reports"
+msgstr ""
+
+#. js-lingui-id: 1kUO7G
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Failed to load security shield"
+msgstr ""
 
 #. js-lingui-id: VxZSi+
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdmins.tsx
@@ -14998,6 +15389,7 @@ msgstr "الحدث الأول"
 #: src/modules/object-record/record-form/components/RecordFormFullNameFieldInput.tsx
 #: src/modules/object-record/record-form/components/RecordFormFullNameFieldInput.tsx
 #: src/modules/object-record/record-title-cell/components/RecordTitleFullNameFieldInput.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "First name"
 msgstr "الاسم الأول"
 
@@ -15109,6 +15501,11 @@ msgstr "على سبيل المثال: هل سيوصي هذا العميل بال
 #: src/modules/settings/roles/components/SettingsRolesDefaultRole.tsx
 msgid "For members who join without a role or lose theirs"
 msgstr "للأعضاء الذين ينضمون دون دور أو يفقدون أدوارهم"
+
+#. js-lingui-id: K9x7GM
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Forecasts"
+msgstr ""
 
 #. js-lingui-id: glx6on
 #: src/modules/auth/sign-in-up/components/SignInUpGlobalScopeForm.tsx
@@ -15749,6 +16146,11 @@ msgstr "Goose"
 msgid "Grade on a scale"
 msgstr "التقييم على مقياس"
 
+#. js-lingui-id: 48dyCy
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Grand Total"
+msgstr ""
+
 #. js-lingui-id: nE5VAt
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceCreditGrantModal.tsx
 msgid "Grant"
@@ -15869,6 +16271,11 @@ msgstr "مجموعة"
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
 msgid "Group by"
 msgstr "تجميع حسب"
+
+#. js-lingui-id: TogWK7
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Group by field"
+msgstr ""
 
 #. js-lingui-id: tyyaxS
 #: src/modules/side-panel/pages/page-layout/components/SidePanelPageLayoutRecordPageWidgetTypeSelect.tsx
@@ -16134,6 +16541,11 @@ msgstr "مركز المساعدة"
 msgid "Help improve Twenty"
 msgstr "ساعد في تحسين Twenty"
 
+#. js-lingui-id: CgrULx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Helpful"
+msgstr ""
+
 #. js-lingui-id: tIb8bD
 #: src/modules/ai-chat/constants/AiChatAssistantAvatarShapeLabels.ts
 msgid "Hexagon"
@@ -16257,6 +16669,7 @@ msgstr "إخفاء فهارس النظام"
 
 #. js-lingui-id: yx/fMc
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "High"
 msgstr "عالية"
 
@@ -16768,10 +17181,10 @@ msgstr "استيراد المجلدات/التسميات المحددة فقط"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "استورد أو أضف تهيئة MCP من إعدادات JetBrains."
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: NER1IW
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "استورد الملفات المرفقة إلى Twenty. حدّد السجلات التي تحتويها وكيّف مساحة العمل حولها: أعد استخدام الكائنات والحقول المناسبة، وأضف الناقصة، ثم أنشئ السجلات واربطها ببعضها."
+msgid "Import the attached files into Vigilant. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr ""
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -17733,6 +18146,11 @@ msgstr "اسم الوظيفة"
 msgid "Job rate limit"
 msgstr "حد معدل المهام"
 
+#. js-lingui-id: qMgKul
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Job title"
+msgstr ""
+
 #. js-lingui-id: 27z+FV
 #: src/pages/onboarding/CreateProfile.tsx
 msgid "Job Title"
@@ -17836,11 +18254,11 @@ msgstr "استمر في تتبع مرات فتح رسائلي"
 msgid "Keep tracking my opens and clicks"
 msgstr "استمر في تتبع مرات فتح رسائلي ونقراتي"
 
-#. js-lingui-id: TOIQKe
+#. js-lingui-id: xuUbwK
 #: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
 #: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Twenty"
-msgstr "الاحتفاظ بـ Twenty"
+msgid "Keep Vigilant"
+msgstr ""
 
 #. js-lingui-id: 7sMeHQ
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/KeyValuePairInput.tsx
@@ -17891,6 +18309,12 @@ msgstr "المفاتيح"
 #: src/modules/validation-rules/components/SettingsValidationRuleHelperDetails.tsx
 msgid "Keyword"
 msgstr "كلمة مفتاحية"
+
+#. js-lingui-id: yWH3P0
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Knowledge Base"
+msgstr ""
 
 #. js-lingui-id: h6S9Yz
 #: src/modules/localization/hooks/useLocaleOptions.ts
@@ -18150,6 +18574,7 @@ msgstr "آخر رسالة"
 #: src/modules/object-record/record-title-cell/components/RecordTitleFullNameFieldInput.tsx
 #: src/modules/settings/members/components/MemberNameFields.tsx
 #: src/pages/onboarding/CreateProfile.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Last name"
 msgstr "اسم العائلة"
 
@@ -18330,6 +18755,13 @@ msgstr "تخطيطات"
 #: src/modules/settings/applications/constants/ApplicationContentTypeConfigs.ts
 msgid "Layouts for record pages, dashboards and other pages"
 msgstr "تخطيطات لصفحات السجلات ولوحات المعلومات والصفحات الأخرى"
+
+#. js-lingui-id: LhgWCf
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Leads"
+msgstr ""
 
 #. js-lingui-id: zwWKhA
 #: src/modules/information-banner/components/maintenance/InformationBannerMaintenance.tsx
@@ -18646,6 +19078,11 @@ msgstr "الرسم البياني الخطي"
 msgid "Line height"
 msgstr "ارتفاع السطر"
 
+#. js-lingui-id: XOxXXw
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Line item"
+msgstr ""
+
 #. js-lingui-id: vQ2Ad9
 #: src/modules/settings/mcp-servers/components/SettingsMcpServerFormFields.tsx
 msgid "linear"
@@ -18768,6 +19205,11 @@ msgstr "{memberCount, plural, zero {تم تكرار القائمة بدون أع
 #: src/modules/advanced-text-editor/constants/RichTextBlockSlashCommands.ts
 msgid "List item that hides its content"
 msgstr "عنصر قائمة يخفي محتواه"
+
+#. js-lingui-id: iY1X5D
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "List Price"
+msgstr ""
 
 #. js-lingui-id: 3xTn5L
 #: src/modules/views/types/ViewType.ts
@@ -19203,6 +19645,7 @@ msgstr "حب"
 
 #. js-lingui-id: nTWWCZ
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Low"
 msgstr "منخفض"
 
@@ -19495,6 +19938,11 @@ msgstr "السوق"
 msgid "Marketplace catalog synchronization started."
 msgstr "تم بدء مزامنة كتالوج السوق."
 
+#. js-lingui-id: ruTkfo
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Masked"
+msgstr ""
+
 #. js-lingui-id: 8r6vNs
 #. placeholder {0}: fieldLabel ?? ''
 #: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/UnmatchColumn.tsx
@@ -19684,6 +20132,7 @@ msgstr "طلبات الوصول إلى الوسائط"
 
 #. js-lingui-id: agPptk
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Medium"
 msgstr "متوسط"
 
@@ -19980,6 +20429,11 @@ msgstr "الأدنى"
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
 msgid "Min range"
 msgstr "الحد الأدنى للمدى"
+
+#. js-lingui-id: XASdzQ
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Min threshold"
+msgstr ""
 
 #. js-lingui-id: 8GG+Pa
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
@@ -20415,6 +20869,11 @@ msgstr "ينقل نهاية الفترة التجريبية الجارية إل�
 msgid "ms"
 msgstr "مللي ثانية"
 
+#. js-lingui-id: Q64S7X
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Multi-Currency & Exchange Rates"
+msgstr ""
+
 #. js-lingui-id: SAcUP6
 #: src/modules/settings/data-model/constants/SettingsNonCompositeFieldTypeConfigs.ts
 msgctxt "Field type"
@@ -20553,6 +21012,10 @@ msgstr "غير متاح"
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeyDetail.tsx
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeysNew.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersTeamTab.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 #: src/testing/mock-data/tableData.ts
 msgid "Name"
 msgstr "الاسم"
@@ -20677,6 +21140,11 @@ msgstr "يحتاج إلى حقل من نوع اختيار"
 msgid "Needs input"
 msgstr "يتطلب إدخالًا"
 
+#. js-lingui-id: K7lqZC
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Needs Review"
+msgstr ""
+
 #. js-lingui-id: wW3b68
 #: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/log-console/constants/LogConsoleWebhookStatusColumn.tsx
@@ -20726,6 +21194,8 @@ msgstr "أبدًا، لا بواسطة Twenty ولا بواسطة الموفّر
 #: src/modules/ui/navigation/navigation-drawer/components/NavigationDrawerItem.tsx
 #: src/pages/settings/accounts/SettingsNewAccount.tsx
 #: src/pages/settings/data-model/SettingsNewObject.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "New"
 msgstr "جديد"
 
@@ -20767,6 +21237,11 @@ msgstr "دردشة ذكاء اصطناعي جديدة"
 #: src/pages/settings/admin-panel/SettingsAdminNewAiProvider.tsx
 msgid "New AI Provider"
 msgstr "مزود ذكاء اصطناعي جديد"
+
+#. js-lingui-id: FyGKoq
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "New Approval Process"
+msgstr ""
 
 #. js-lingui-id: 2qr/61
 #: src/pages/settings/security/SettingsSecurityApprovedAccessDomain.tsx
@@ -20895,6 +21370,11 @@ msgstr "مفتاح جديد"
 msgid "New Key"
 msgstr "مفتاح جديد"
 
+#. js-lingui-id: erNgjI
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "New Lead"
+msgstr ""
+
 #. js-lingui-id: +7nlzA
 #: src/pages/settings/billing/SettingsBillingLimits.tsx
 #: src/pages/settings/billing/SettingsBillingNewLimit.tsx
@@ -20932,6 +21412,11 @@ msgstr "كائن جديد"
 #: src/pages/auth/PasswordReset.tsx
 msgid "New Password"
 msgstr "كلمة سر جديدة"
+
+#. js-lingui-id: pThh6y
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "New Record Type"
+msgstr ""
 
 #. js-lingui-id: b7dIer
 #: src/modules/settings/roles/role-permissions/object-overrides/components/SettingsRolePermissionsObjectOverrideNewRuleButton.tsx
@@ -20975,6 +21460,11 @@ msgstr "تكوين SSO الجديد"
 #: src/pages/settings/security/SettingsSecuritySsoIdentifyProvider.tsx
 msgid "New SSO provider"
 msgstr "موفر دخول موحد جديد"
+
+#. js-lingui-id: eTfA4M
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "New Support Case"
+msgstr ""
 
 #. js-lingui-id: 3YvS+c
 #: src/modules/navigation/components/MainNavigationDrawerAddTabButton.tsx
@@ -21816,6 +22306,11 @@ msgstr "لم يتم العثور على وسيلة دفع. يرجى تحديث �
 msgid "No provenance attestation was found for this package. Publish it from GitHub Actions with npm trusted publishing, then try claiming again."
 msgstr "لم يتم العثور على إثبات مصدر المنشأ لهذه الحزمة. انشرها من GitHub Actions باستخدام ميزة النشر الموثوق في npm، ثم حاول المطالبة مرة أخرى."
 
+#. js-lingui-id: xMVHjo
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "No queue"
+msgstr ""
+
 #. js-lingui-id: fHi2Mr
 #: src/modules/settings/application-monitoring/components/ApplicationMonitoring.tsx
 msgid "No rate limit hit in this period"
@@ -22004,6 +22499,11 @@ msgstr "لم يتم العثور على SingleSignOnService بربط HTTP-Redire
 #: src/modules/ai-chat/composer/components/AiChatAddMenuSkillsPage.tsx
 msgid "No skills found"
 msgstr "لم يتم العثور على مهارات"
+
+#. js-lingui-id: iwU1WV
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "No SLA entitlement"
+msgstr ""
 
 #. js-lingui-id: JXsce6
 #: src/modules/page-layout/widgets/call-recording/utils/getCallRecordingStatusDisplayConfiguration.ts
@@ -22651,6 +23151,8 @@ msgstr "كائن"
 #: src/pages/settings/layout/SettingsLayoutPageLayoutDetail.tsx
 #: src/pages/settings/layout/SettingsLayoutPageLayoutDetail.tsx
 #: src/pages/settings/layout/SettingsLayoutViewDetail.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Object"
 msgstr "كائن"
 
@@ -22673,6 +23175,11 @@ msgstr "أحداث الكائنات"
 #: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 msgid "Object ID"
 msgstr "معرّف الكائن"
+
+#. js-lingui-id: afsWF6
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Object name"
+msgstr ""
 
 #. js-lingui-id: PezPrT
 #: src/modules/object-record/record-index/components/RecordIndexEmptyStateNotShared.tsx
@@ -23113,6 +23620,11 @@ msgstr "فتح تفضيلات التطبيق"
 msgid "Open as link"
 msgstr "فتح كرابط"
 
+#. js-lingui-id: oykxYV
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Open Case"
+msgstr ""
+
 #. js-lingui-id: 6I7cJR
 #: src/modules/command-menu-item/engine-command/constants/EngineComponentKeyHeadlessComponentMap.tsx
 msgid "Open chat"
@@ -23317,6 +23829,7 @@ msgstr "العمليات"
 
 #. js-lingui-id: 4MyDFl
 #: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Opportunities"
 msgstr "الفرص"
 
@@ -23708,8 +24221,19 @@ msgstr "مخطط قاعدة البيانات الخاص"
 #: src/pages/settings/admin-panel/SettingsAdminApplicationRegistrationClaims.tsx
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationGeneralInfo.tsx
 #: src/pages/settings/applications/SettingsApplicationRegistrationDetails.tsx
+#: src/pages/vigilant/VigilantForecastingPage.tsx
 msgid "Owner"
 msgstr "المالك"
+
+#. js-lingui-id: cyCCiv
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Owner ID"
+msgstr ""
+
+#. js-lingui-id: Z6+uGK
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Owner Name"
+msgstr ""
 
 #. js-lingui-id: oDAEQq
 #: src/pages/settings/admin-panel/SettingsAdminApplicationRegistrationClaims.tsx
@@ -23829,10 +24353,10 @@ msgstr "تخطيطات الصفحات"
 msgid "Page name"
 msgstr "اسم الصفحة"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: tL5IUO
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "الصفحة غير موجودة | Twenty"
+msgid "Page Not Found | Vigilant"
+msgstr ""
 
 #. js-lingui-id: QbrUIo
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -23869,6 +24393,11 @@ msgstr "فقرة"
 #: src/pages/settings/ai/SettingsToolDetail.tsx
 msgid "Parameters"
 msgstr "المعلمات"
+
+#. js-lingui-id: YUpxD+
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Parent Role ID (optional)"
+msgstr ""
 
 #. js-lingui-id: MZHPuB
 #: src/modules/ai-chat/usage/components/AiChatContextChatDetailsFields.tsx
@@ -24035,6 +24564,7 @@ msgstr "تم الدفع بنجاح."
 
 #. js-lingui-id: CcK+Ft
 #: src/pages/settings/admin-panel/SettingsAdminNewAiModel.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "PDF"
 msgstr "PDF"
 
@@ -24133,6 +24663,11 @@ msgstr "قم بإجراءات إدارية أو احذف هذا المستخدم
 #: src/modules/settings/event-logs/components/EventLogFilters.tsx
 msgid "Period"
 msgstr "الفترة"
+
+#. js-lingui-id: zI2Hzr
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Period (e.g. 2026-Q4)"
+msgstr ""
 
 #. js-lingui-id: wSpwGR
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
@@ -24370,6 +24905,16 @@ msgstr "حقل مثبّت"
 #: src/modules/page-layout/components/PageLayoutRecordIdentifierBar.tsx
 msgid "Pinned tab, always shown on the left"
 msgstr "علامة تبويب مثبتة، تظهر دائمًا على اليسار"
+
+#. js-lingui-id: 67RoFa
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Pipeline"
+msgstr ""
+
+#. js-lingui-id: WCJKfX
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Pipeline Forecasting"
+msgstr ""
 
 #. js-lingui-id: hx1ePY
 #: src/modules/workflow/workflow-steps/workflow-actions/form-action/components/WorkflowFormFieldSettingsNumber.tsx
@@ -24615,6 +25160,11 @@ msgstr "جارٍ إعداد النص المفرّغ"
 msgid "Preparing…"
 msgstr "جارٍ التحضير…"
 
+#. js-lingui-id: VnVq47
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Presented"
+msgstr ""
+
 #. js-lingui-id: NwnQoz
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Preset link"
@@ -24729,6 +25279,16 @@ msgstr "الخطوة السابقة"
 msgid "Previous value:"
 msgstr "القيمة السابقة:"
 
+#. js-lingui-id: JjLNRG
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Price book name"
+msgstr ""
+
+#. js-lingui-id: hk6Qbz
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Price Books"
+msgstr ""
+
 #. js-lingui-id: aHCEmh
 #: src/pages/settings/admin-panel/SettingsAdminNewAiModel.tsx
 msgid "Pricing"
@@ -24787,6 +25347,7 @@ msgstr "ذات أولوية"
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 #: src/modules/settings/components/SettingsDnsRecordsTable.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Priority"
 msgstr "الأولوية"
 
@@ -24839,6 +25400,16 @@ msgstr "الاحتمالات"
 msgid "Probability of true"
 msgstr "احتمال true"
 
+#. js-lingui-id: 1B9XX0
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Process"
+msgstr ""
+
+#. js-lingui-id: BS1QJr
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Process name"
+msgstr ""
+
 #. js-lingui-id: vrnnn9
 #: src/modules/activities/calendar/components/CalendarEventCallRecorderAvatar.tsx
 msgid "Processing"
@@ -24860,11 +25431,31 @@ msgstr "منطقة المعالجة"
 msgid "Processing..."
 msgstr "جار المعالجة..."
 
+#. js-lingui-id: K47k8R
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Product"
+msgstr ""
+
+#. js-lingui-id: mZW+k8
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Product name"
+msgstr ""
+
 #. js-lingui-id: L/DLV1
 #: src/pages/settings/communications/SettingsWorkspaceNewUnsubscribeTopic.tsx
 #: src/pages/settings/communications/SettingsWorkspaceUnsubscribeTopicDetail.tsx
 msgid "Product news and tips, once a month"
 msgstr "أخبار المنتج ونصائحه، مرة واحدة شهريًا"
+
+#. js-lingui-id: N0qXpE
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Products"
+msgstr ""
+
+#. js-lingui-id: 7kjtSU
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Products & Price Books"
+msgstr ""
 
 #. js-lingui-id: N0/YTc
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
@@ -24991,8 +25582,14 @@ msgstr "تظهر الموضوعات العامة في صفحة تفضيلات ا
 
 #. js-lingui-id: EEYbdt
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalFrontComponentCard.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
 msgid "Publish"
 msgstr "النشر"
+
+#. js-lingui-id: J9YETK
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Publish Article"
+msgstr ""
 
 #. js-lingui-id: zSYgxW
 #: src/pages/settings/applications/tabs/SettingsApplicationRegistrationDistributionTab.tsx
@@ -25015,6 +25612,16 @@ msgstr "أرجواني"
 #: src/modules/ai-chat/message-content/components/CodeExecutionDisplay.tsx
 msgid "Python Code Execution"
 msgstr "تنفيذ شفرة بايثون"
+
+#. js-lingui-id: oWXNE5
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Qty"
+msgstr ""
+
+#. js-lingui-id: hi3Du/
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Qualified"
+msgstr ""
 
 #. js-lingui-id: VbWX2u
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -25108,6 +25715,11 @@ msgstr "تم تخطي الأسئلة"
 msgid "Queue information is not available because the worker is down"
 msgstr "معلومات الطابور غير متاحة لأن العامل متوقف"
 
+#. js-lingui-id: Io9Y1D
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Queue name"
+msgstr ""
+
 #. js-lingui-id: e9OqcR
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkerQueueMetricsSection.tsx
 msgid "Queue performance"
@@ -25128,10 +25740,26 @@ msgstr "في قائمة الانتظار"
 msgid "Queued messages"
 msgstr "الرسائل في قائمة الانتظار"
 
+#. js-lingui-id: fjYES5
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Queues & SLA Entitlements"
+msgstr ""
+
 #. js-lingui-id: WmhhWd
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Quick install"
 msgstr "تثبيت سريع"
+
+#. js-lingui-id: vEkTR9
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Quota"
+msgstr ""
+
+#. js-lingui-id: X8ZsIT
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Quota & Commit Override"
+msgstr ""
 
 #. js-lingui-id: h3jEHK
 #: src/modules/advanced-text-editor/extensions/slash-command/DefaultSlashCommands.ts
@@ -25146,6 +25774,27 @@ msgstr "اقتباس"
 #: src/modules/advanced-text-editor/hooks/useTurnIntoBlockOptions.ts
 msgid "Quote"
 msgstr "اقتباس"
+
+#. js-lingui-id: fHNhS3
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Quote #"
+msgstr ""
+
+#. js-lingui-id: p/VJoI
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Quote title"
+msgstr ""
+
+#. js-lingui-id: eWLklq
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Quotes"
+msgstr ""
+
+#. js-lingui-id: qtKwuF
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Quotes & PDFs"
+msgstr ""
 
 #. js-lingui-id: 4JbV5W
 #: src/modules/ai/utils/tool-display/getToolDisplayMessage.ts
@@ -25172,6 +25821,16 @@ msgstr "تم تقييده بالمعدل"
 #: src/modules/settings/application-monitoring/components/ApplicationMonitoring.tsx
 msgid "Rate limits"
 msgstr "حدود المعدل"
+
+#. js-lingui-id: BcFH1G
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Rate to base"
+msgstr ""
+
+#. js-lingui-id: 77dYP0
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Rate to Base"
+msgstr ""
 
 #. js-lingui-id: z1U/Fh
 #: src/modules/ui/field/input/components/RatingInput.tsx
@@ -25507,6 +26166,7 @@ msgstr "السجل"
 #: src/modules/workflow/workflow-steps/workflow-actions/form-action/constants/FormSelectFieldTypeOptions.ts
 #: src/modules/workflow/workflow-variables/utils/generate/computeStepOutputSchema.ts
 #: src/modules/workflow/workflow-variables/utils/generate/generateFindRecordsOutputSchema.ts
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Record"
 msgstr "السجل"
 
@@ -25606,6 +26266,11 @@ msgstr "تم تحديث السجل"
 msgid "Record label"
 msgstr "ملصق السجل"
 
+#. js-lingui-id: QeB7cw
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Record label (e.g. Q-1001)"
+msgstr ""
+
 #. js-lingui-id: XueM/X
 #: src/modules/inbox/constants/InboxLayoutOptions.ts
 #: src/modules/settings/data-model/object-details/components/tabs/ObjectLayout.tsx
@@ -25643,6 +26308,17 @@ msgstr "نص السجل"
 #: src/modules/workflow/workflow-trigger/components/WorkflowEditTriggerDatabaseEventForm.tsx
 msgid "Record Type"
 msgstr "نوع السجل"
+
+#. js-lingui-id: n03LYn
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Record type name (e.g. Enterprise Deal)"
+msgstr ""
+
+#. js-lingui-id: ueOiP4
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Record Types"
+msgstr ""
 
 #. js-lingui-id: Sn+a2t
 #: src/modules/object-core/agents/components/CoreAgentDataAccessSection.tsx
@@ -25852,12 +26528,14 @@ msgstr "مسجّل لدى Twenty بصفته {appName} الرسمي"
 
 #. js-lingui-id: 1t/NnN
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalArgumentsCard.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Reject"
 msgstr "رفض"
 
 #. js-lingui-id: ekCRTP
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalDecidedDetails.tsx
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalStatusRenderer.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Rejected"
 msgstr "مرفوض"
 
@@ -26389,15 +27067,36 @@ msgstr "الرد على الكل"
 msgid "Replying to"
 msgstr "الرد على"
 
+#. js-lingui-id: gjpdaf
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Report"
+msgstr ""
+
 #. js-lingui-id: Q3LOVJ
 #: src/modules/settings/applications/components/SettingsApplicationAboutSidebar.tsx
 msgid "Report an issue"
 msgstr "الإبلاغ عن مشكلة"
 
+#. js-lingui-id: uNQ40X
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Report name"
+msgstr ""
+
+#. js-lingui-id: M7/mjk
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Report Output"
+msgstr ""
+
 #. js-lingui-id: t9yxlZ
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
 msgid "Reports"
 msgstr "التقارير"
+
+#. js-lingui-id: WjcCCM
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Reports & Stage Analytics"
+msgstr ""
 
 #. js-lingui-id: OlFf9i
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/WorkflowRunStepLogsHttpRequestDetail.tsx
@@ -26585,6 +27284,11 @@ msgstr "تغيير حجم الإخراج"
 #: src/modules/side-panel/components/SidePanelForDesktop.tsx
 msgid "Resize side panel"
 msgstr "تغيير حجم اللوحة الجانبية"
+
+#. js-lingui-id: nvAt0H
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Resource"
+msgstr ""
 
 #. js-lingui-id: N0vrR6
 #: src/modules/settings/billing/components/internal/ResourceCreditPriceSelector.tsx
@@ -26849,6 +27553,7 @@ msgstr "دور"
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeyDetail.tsx
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeysNew.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersInviteTab.tsx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
 msgid "Role"
 msgstr "دور"
 
@@ -26856,6 +27561,21 @@ msgstr "دور"
 #: src/modules/object-core/agents/components/CoreAgentNewRoleDraftEffect.tsx
 msgid "Role for {agentLabel} agent"
 msgstr "دور لوكيل {agentLabel}"
+
+#. js-lingui-id: 9DJqY3
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Role Hierarchy"
+msgstr ""
+
+#. js-lingui-id: PQ4GEs
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Role ID"
+msgstr ""
+
+#. js-lingui-id: F73IHH
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Role Label"
+msgstr ""
 
 #. js-lingui-id: iSfzXo
 #: src/modules/settings/roles/role-settings/components/SettingsRoleSettings.tsx
@@ -26967,6 +27687,7 @@ msgstr "أمن على مستوى الصف"
 
 #. js-lingui-id: OXexf7
 #: src/modules/advanced-text-editor/constants/RichTextBlockSlashCommands.ts
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "rows"
 msgstr "صفوف"
 
@@ -27015,6 +27736,11 @@ msgstr "خيارات القاعدة"
 msgid "Rule updated."
 msgstr "تم تحديث القاعدة."
 
+#. js-lingui-id: 3JjdaA
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Run"
+msgstr ""
+
 #. js-lingui-id: 1GQ5z+
 #: src/modules/workflow/workflow-steps/workflow-actions/mcp-tool-action/components/McpToolTestResult.tsx
 msgid "Run a test to see what the tool returns and use its fields in the next steps."
@@ -27040,6 +27766,11 @@ msgstr "تشغيل الكود"
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useActionRolePermissionFlagConfig.ts
 msgid "Run code to analyze files and data"
 msgstr "تشغيل الشيفرة لتحليل الملفات والبيانات"
+
+#. js-lingui-id: I2UZ8G
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Run Escalation Rules"
+msgstr ""
 
 #. js-lingui-id: UPaWvi
 #: src/modules/settings/logic-functions/components/tabs/SettingsLogicFunctionTestTab.tsx
@@ -27251,6 +27982,21 @@ msgstr "حفظ العنصر"
 msgid "Save or cancel dashboard changes before editing the layout."
 msgstr "احفظ أو ألغِ تغييرات لوحة المعلومات قبل تحرير التخطيط."
 
+#. js-lingui-id: wtlvfp
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Save Quote"
+msgstr ""
+
+#. js-lingui-id: LuBPbq
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Save Rate"
+msgstr ""
+
+#. js-lingui-id: ijiSZU
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Save Role Node"
+msgstr ""
+
 #. js-lingui-id: haaI+P
 #: src/pages/settings/accounts/SettingsApplicationPreferencesDetail.tsx
 #: src/pages/settings/applications/SettingsApplicationDetails.tsx
@@ -27334,6 +28080,11 @@ msgstr "تغيير مُجدوَل"
 msgid "Scheduled maintenance: {startFormatted} — {endFormatted}"
 msgstr "صيانة مجدولة: {startFormatted} — {endFormatted}"
 
+#. js-lingui-id: oZppdg
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Scheduled Subscriptions"
+msgstr ""
+
 #. js-lingui-id: SxCO0O
 #: src/modules/ai-chat/tool-calls/components/AiChatSchedulingPreferences.tsx
 msgid "Scheduling preferences"
@@ -27364,6 +28115,7 @@ msgstr "النطاقات"
 
 #. js-lingui-id: Eq6YVV
 #: src/modules/workflow/workflow-variables/utils/generate/generateClassifyOutputSchema.ts
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Score"
 msgstr "النتيجة"
 
@@ -27541,6 +28293,11 @@ msgstr "البحث في أي حقل"
 #: src/modules/settings/roles/role-assignment/components/SettingsRoleAssignmentEntityPickerDropdown.tsx
 msgid "Search API keys"
 msgstr "البحث عن مفاتيح API"
+
+#. js-lingui-id: a8do19
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Search articles..."
+msgstr ""
 
 #. js-lingui-id: fLbp9m
 #: src/modules/ai-chat/tool-calls/components/AiChatSchedulingPreferences.tsx
@@ -28419,6 +29176,21 @@ msgstr "حدد المعامل"
 msgid "Select options"
 msgstr "حدد الخيارات"
 
+#. js-lingui-id: HD6/pm
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Select price book"
+msgstr ""
+
+#. js-lingui-id: FiH6Vd
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Select process"
+msgstr ""
+
+#. js-lingui-id: F6h84B
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Select product"
+msgstr ""
+
 #. js-lingui-id: TC9hnQ
 #: src/modules/ai-chat/composer/components/AiChatNewThreadRecipientPicker.tsx
 msgid "Select recipients"
@@ -28768,6 +29540,11 @@ msgstr "متغيّرات الخادم"
 msgid "Server variables are applied to all workspace installations."
 msgstr "تنطبق متغيرات الخادم على جميع عمليات تثبيت مساحة العمل."
 
+#. js-lingui-id: PIeBfu
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Service Cases & SLAs"
+msgstr ""
+
 #. js-lingui-id: LUc0oL
 #: src/modules/settings/security/components/sso/SettingsSsoSamlForm.tsx
 msgid "Service Provider Details"
@@ -28798,6 +29575,11 @@ msgstr "الجلسات"
 msgid "Set {placeholderForEmptyCell}"
 msgstr "عيّن {placeholderForEmptyCell}"
 
+#. js-lingui-id: DKldTu
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Set as Base"
+msgstr ""
+
 #. js-lingui-id: PPcets
 #: src/modules/settings/data-model/fields/forms/select/components/SettingsDataModelFieldSelectFormOptionRow.tsx
 msgid "Set as default"
@@ -28812,6 +29594,11 @@ msgstr "تعيين كأساسي"
 #: src/modules/object-record/record-field/ui/meta-types/input/components/MultiItemFieldMenuItem.tsx
 msgid "Set as Primary"
 msgstr "تعيين كأساسي"
+
+#. js-lingui-id: yElUn2
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Set Entry Price"
+msgstr ""
 
 #. js-lingui-id: qFjlHh
 #: src/modules/side-panel/pages/page-layout/components/NewFieldDefaultVisibilitySwitch.tsx
@@ -28833,6 +29620,11 @@ msgstr "تعيين حد لمساحة العمل هذه"
 #: src/pages/auth/PasswordReset.tsx
 msgid "Set Password"
 msgstr "تعيين كلمة المرور"
+
+#. js-lingui-id: m8gI1F
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Set Quota"
+msgstr ""
 
 #. js-lingui-id: qNbuWB
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
@@ -28992,6 +29784,11 @@ msgstr "إعداد المصادقة الثنائية"
 msgid "Seventh"
 msgstr "سابع"
 
+#. js-lingui-id: BDHA/i
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Severity"
+msgstr ""
+
 #. js-lingui-id: WkbAmY
 #: src/modules/object-core/agents/components/CoreAgentAvatarPicker.tsx
 #: src/pages/settings/ai/components/SettingsAiAssistantCustomizeMenu.tsx
@@ -29072,6 +29869,11 @@ msgstr "سجل مشترك"
 msgid "Sharing record"
 msgstr "مشاركة سجل"
 
+#. js-lingui-id: Dtut+W
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Sharing Rules"
+msgstr ""
+
 #. js-lingui-id: Z+MFnO
 #: src/modules/side-panel/pages/share-record/components/SidePanelShareRecordContent.tsx
 msgid "Sharing settings could not be loaded."
@@ -29081,6 +29883,16 @@ msgstr "تعذر تحميل إعدادات المشاركة."
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
 msgid "Sharing with Twenty"
 msgstr "المشاركة مع Twenty"
+
+#. js-lingui-id: c14FqT
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Shield & Role Hierarchy"
+msgstr ""
+
+#. js-lingui-id: +3Ydax
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+msgid "Shield & Security"
+msgstr ""
 
 #. js-lingui-id: PGetcZ
 #: src/modules/ui/navigation/hooks/useShortcutAccessibleKeyLabels.ts
@@ -29522,11 +30334,28 @@ msgstr "تخطي عنصر الربط (مشابه لعلاقات متعدد إل�
 msgid "Skipped"
 msgstr "تم تخطيه"
 
+#. js-lingui-id: y90mqQ
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "SKU"
+msgstr ""
+
 #. js-lingui-id: BIZl8w
 #: src/modules/ui/input/hooks/useColorLabels.ts
 #: src/pages/settings/ai/constants/SettingsAiAssistantColorLabels.ts
 msgid "Sky"
 msgstr "سمائي"
+
+#. js-lingui-id: R7s5tf
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "SLA entitlement name"
+msgstr ""
+
+#. js-lingui-id: VbkQOt
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "SLA Milestones"
+msgstr ""
 
 #. js-lingui-id: u9Z+qJ
 #: src/pages/settings/ai/constants/SettingsAiAssistantFaceLabels.ts
@@ -29927,6 +30756,11 @@ msgstr "خطوط متراكمة"
 msgid "Stacks on top of your plan and never expires"
 msgstr "يُضاف إلى خطتك ولا تنتهي صلاحيته أبدًا"
 
+#. js-lingui-id: 3PRxO3
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Stage"
+msgstr ""
+
 #. js-lingui-id: ErU1td
 #: src/modules/views/view-picker/components/ViewPickerContentCreateMode.tsx
 msgid "Stages"
@@ -30128,8 +30962,18 @@ msgstr "إحصاءات"
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Status"
 msgstr "الحالة"
+
+#. js-lingui-id: m6egHK
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Status update failed"
+msgstr ""
 
 #. js-lingui-id: Db4W3/
 #: src/modules/object-core/workflows/constants/CoreWorkflowFilterFields.ts
@@ -30141,6 +30985,11 @@ msgstr "الحالات"
 #: src/pages/settings/community/SettingsCommunity.tsx
 msgid "Stay up to date with product news and community updates."
 msgstr "ابق على اطلاع بأخبار المنتج وتحديثات المجتمع."
+
+#. js-lingui-id: cj1/wV
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Step"
+msgstr ""
 
 #. js-lingui-id: lATgy+
 #: src/modules/workflow/workflow-steps/filters/components/WorkflowStepFilterGroupOptionsDropdown.tsx
@@ -30349,6 +31198,7 @@ msgstr "عنوان فرعي"
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalEmailReview.tsx
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalEmailReview.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Subject"
 msgstr "الموضوع"
 
@@ -30372,13 +31222,24 @@ msgstr "الموضوع غير مشترك"
 msgid "Subject, body and attachments will be shared with your team."
 msgstr "سيتم مشاركة الموضوع والمحتوى والمرفقات مع فريقك."
 
+#. js-lingui-id: SuJTFv
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Submission failed"
+msgstr ""
+
 #. js-lingui-id: hQRttt
 #: src/modules/ai-chat/tool-calls/components/AiChatFormCardContent.tsx
 #: src/modules/auth/sign-in-up/components/internal/SignInUpTwoFactorAuthenticationVerification.tsx
 #: src/modules/spreadsheet-import/steps/components/ValidationStep/ValidationStep.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/form-action/components/WorkflowFormStepSubmitButton.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Submit"
 msgstr "إرسال"
+
+#. js-lingui-id: XAZUbJ
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Submit Record for Approval"
+msgstr ""
 
 #. js-lingui-id: amVqRj
 #: src/modules/settings/privacy/components/SettingsPrivacyCompliance.tsx
@@ -30387,8 +31248,14 @@ msgstr "معالجو البيانات الفرعيون"
 
 #. js-lingui-id: EDl9kS
 #: src/modules/information-banner/components/billing/InformationBannerNoBillingSubscription.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Subscribe"
 msgstr "اشترك"
+
+#. js-lingui-id: zRqfV4
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Subscribe email"
+msgstr ""
 
 #. js-lingui-id: ShbDuS
 #: src/modules/ai-chat/usage/components/AiChatWorkspaceCreditsExhaustedBanner.tsx
@@ -30504,6 +31371,11 @@ msgstr "اقتراحات"
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationShortLabel.ts
 msgid "Sum"
 msgstr "المجموع"
+
+#. js-lingui-id: hCREvG
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "SUM"
+msgstr ""
 
 #. js-lingui-id: UjjqZc
 #: src/modules/ai-chat/suggested-prompts/contextual-suggested-prompts.ts
@@ -30903,6 +31775,11 @@ msgstr "تحدث إلى فريقنا"
 msgid "Tarball"
 msgstr "حزمة tar"
 
+#. js-lingui-id: IArASR
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Target object (e.g. quote)"
+msgstr ""
+
 #. js-lingui-id: sceIIK
 #: src/modules/settings/data-model/fields/forms/morph-relation/components/SettingsDataModelFieldRelationJunctionForm.tsx
 msgid "Target relation on Junction Object"
@@ -30928,6 +31805,11 @@ msgstr "عنوان المهمة"
 #: src/modules/activities/notes/components/NoteTile.tsx
 msgid "Task Title"
 msgstr "عنوان المهمة"
+
+#. js-lingui-id: NWF5NR
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Tax %"
+msgstr ""
 
 #. js-lingui-id: KM6m8p
 #: src/modules/settings/members/constants/SettingsMembersPage.ts
@@ -31010,6 +31892,11 @@ msgstr "اختبار الوكيل"
 #: src/modules/activities/emails/hooks/useSendMessageCampaignTest.ts
 msgid "Test email sent to {0}"
 msgstr "تم إرسال البريد الإلكتروني التجريبي إلى {0}"
+
+#. js-lingui-id: vORABy
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Test Encrypt / Decrypt"
+msgstr ""
 
 #. js-lingui-id: XZcrB5
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/HttpRequestTestVariableInput.tsx
@@ -32378,6 +33265,11 @@ msgstr "تنسيق الوقت"
 msgid "Time zone"
 msgstr "المنطقة الزمنية"
 
+#. js-lingui-id: jqKlUv
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Time-in-Stage Velocity"
+msgstr ""
+
 #. js-lingui-id: cklVjM
 #: src/modules/object-record/object-options-dropdown/components/ObjectOptionsDropdownCalendarViewContent.tsx
 msgid "Timeline"
@@ -32423,6 +33315,7 @@ msgstr "دقائق المهلة (اختياري)"
 #. js-lingui-id: 8TMaZI
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminQueueJobsTable.tsx
 #: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
 msgid "Timestamp"
 msgstr "الطابع الزمني"
 
@@ -32451,6 +33344,7 @@ msgstr "العنوان"
 #: src/modules/activities/calendar/components/CalendarEventComposerFields.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionCreateCalendarEvent.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
 msgid "Title"
 msgstr "العنوان"
 
@@ -32666,6 +33560,11 @@ msgstr "أكثر 10 مساحات عمل من حيث عدد المستخدمين"
 msgid "Top errors and warnings"
 msgstr "أبرز الأخطاء والتحذيرات"
 
+#. js-lingui-id: H5qP6l
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Top Level"
+msgstr ""
+
 #. js-lingui-id: A4dnvW
 #: src/modules/settings/admin-panel/constants/SettingsAdminPage.ts
 msgid "Top Workspaces"
@@ -32780,6 +33679,11 @@ msgstr "نقل الملكية"
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 msgid "Transferring..."
 msgstr "جارٍ النقل..."
+
+#. js-lingui-id: 6OTcf0
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Transitions"
+msgstr ""
 
 #. js-lingui-id: 0DTqrp
 #: src/modules/settings/data-model/object-details/components/SettingsUpdateDataModelObjectAboutForm.tsx
@@ -33072,36 +33976,15 @@ msgstr "يحوّل true إلى false وfalse إلى true."
 msgid "Turquoise"
 msgstr "فيروزي"
 
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "يضيف Twenty الأشخاص الذين تراسلهم عبر البريد الإلكتروني وتلتقي بهم، ويحافظ على تحديث بياناتهم دون إدخال يدوي للبيانات."
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "سحابة Twenty"
 
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "حقول Twenty"
-
 #. js-lingui-id: pNo8xt
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
 msgid "Twenty fills each level with the best model that meets your requirements"
 msgstr "يملأ Twenty كل مستوى بأفضل نموذج يلبي متطلباتك"
-
-#. js-lingui-id: WGKXUo
-#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
-msgid "Twenty team"
-msgstr "فريق Twenty"
-
-#. js-lingui-id: qUadjH
-#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-msgid "Twenty works better with your team"
-msgstr "يعمل Twenty بشكل أفضل مع فريقك"
 
 #. js-lingui-id: 0F2sI+
 #: src/modules/settings/community/constants/SettingsCommunityPage.ts
@@ -33400,6 +34283,12 @@ msgstr "وحدة"
 msgid "Unit"
 msgstr "وحدة"
 
+#. js-lingui-id: phPGy4
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Unit price"
+msgstr ""
+
 #. js-lingui-id: Eh7Dql
 #: src/modules/ai/constants/DataResidencyConfig.ts
 msgid "United Kingdom"
@@ -33622,6 +34511,11 @@ msgstr "إلغاء التثبيت"
 #: src/modules/side-panel/pages/page-layout/utils/getTabSettingsPlacementItems.ts
 msgid "Unpin tab"
 msgstr "إلغاء تثبيت علامة التبويب"
+
+#. js-lingui-id: CvVvPj
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Unqualified"
+msgstr ""
 
 #. js-lingui-id: 1rXqkB
 #: src/modules/command-menu-item/engine-command/record/single-record/message-campaign/components/CancelMessageCampaignSingleRecordCommand.tsx
@@ -34929,6 +35823,37 @@ msgstr "عارض"
 msgid "Views"
 msgstr "العروض"
 
+#. js-lingui-id: WARIFI
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Vigilant adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr ""
+
+#. js-lingui-id: exqPpG
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+msgid "Vigilant Enterprise"
+msgstr ""
+
+#. js-lingui-id: saTt60
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Vigilant fields"
+msgstr ""
+
+#. js-lingui-id: AhPIE5
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Vigilant Suite"
+msgstr ""
+
+#. js-lingui-id: 93i8FV
+#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
+msgid "Vigilant team"
+msgstr ""
+
+#. js-lingui-id: ooLRc7
+#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
+msgid "Vigilant works better with your team"
+msgstr ""
+
 #. js-lingui-id: eedtPL
 #: src/modules/ui/input/hooks/useColorLabels.ts
 msgid "Violet"
@@ -35024,6 +35949,7 @@ msgstr "انتظر حتى تنتهي المرفقات من الرفع."
 #. js-lingui-id: uUehLT
 #: src/modules/object-core/agents/utils/getCoreAgentRunStatusLabelAndColor.ts
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminQueueJobsTable.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Waiting"
 msgstr "في انتظار"
 
@@ -35394,10 +36320,10 @@ msgstr "تم بلوغ حد الاستخدام الشخصي الأسبوعي لل
 msgid "weeks"
 msgstr "أسابيع"
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: cs+/ll
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "مرحبًا بك في Twenty"
+msgid "Welcome to Vigilant"
+msgstr ""
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/ai-chat/workspace-setup/components/WorkspaceSetupChatPreamble.tsx
@@ -35799,6 +36725,11 @@ msgstr "سير العمل"
 #: src/modules/settings/applications/constants/ApplicationContentSections.ts
 msgid "Workflows, functions, agents and tools that act for your team."
 msgstr "سير العمل والوظائف والوكلاء والأدوات التي تعمل لصالح فريقك."
+
+#. js-lingui-id: b4itZn
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Working"
+msgstr ""
 
 #. js-lingui-id: OskBrZ
 #: src/modules/ai-chat/tool-calls/components/AiChatSchedulingPreferences.tsx

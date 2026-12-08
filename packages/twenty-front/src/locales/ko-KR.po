@@ -1671,6 +1671,11 @@ msgstr "+{estimatedInstallCount}회 설치됨"
 msgid "+{formattedCreditsReward} each"
 msgstr "각각 +{formattedCreditsReward}"
 
+#. js-lingui-id: S1po2h
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "+1 Helpful"
+msgstr ""
+
 #. js-lingui-id: SMgdEJ
 #. placeholder {0}: formatNumber( section.estimatedTokenCount, { abbreviate: true, decimals: 1, }, )
 #. placeholder {0}: formatNumber(preview.estimatedTokenCount, { abbreviate: true, decimals: 1, })
@@ -2094,6 +2099,11 @@ msgstr "약정 초과"
 msgid "Accent color"
 msgstr "강조 색상"
 
+#. js-lingui-id: bzMKg7
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Accepted"
+msgstr ""
+
 #. js-lingui-id: nJJAYH
 #: src/pages/settings/legal/SettingsLegalDpa.tsx
 msgid "Accepted and signed DPAs for this workspace, with their template version and date."
@@ -2237,6 +2247,8 @@ msgstr "승인할 작업"
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowAiAgentPermissionsTab.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowAiAgentPermissionsTab.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Actions"
 msgstr "작업"
 
@@ -2300,6 +2312,7 @@ msgstr "활성화 중..."
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/profile/SettingsProfile.tsx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
 msgid "Active"
 msgstr "활성"
 
@@ -2307,6 +2320,11 @@ msgstr "활성"
 #: src/pages/settings/developers/SettingsDevelopers.tsx
 msgid "Active API keys created by you or your team."
 msgstr "본인 또는 팀이 생성한 활성 API 키입니다."
+
+#. js-lingui-id: pOhHL+
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Active Policies"
+msgstr ""
 
 #. js-lingui-id: QHjErc
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminHealthAccountSyncCountersTable.tsx
@@ -2685,6 +2703,11 @@ msgstr "필터 규칙 추가"
 msgid "Add first filter"
 msgstr "첫 번째 필터 추가"
 
+#. js-lingui-id: 0MPqCc
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Add Gold SLA"
+msgstr ""
+
 #. js-lingui-id: 7K4Hxr
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
 msgid "Add In-Reply-To"
@@ -2731,6 +2754,16 @@ msgstr "앞에 항목 추가"
 #: src/modules/navigation/components/MainNavigationDrawerContextMenuContent.tsx
 msgid "Add item to {targetSectionName}"
 msgstr "{targetSectionName}에 항목 추가"
+
+#. js-lingui-id: LTE9JA
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Add Lead"
+msgstr ""
+
+#. js-lingui-id: pwb7Yo
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Add Line Item"
+msgstr ""
 
 #. js-lingui-id: VzGJRl
 #: src/modules/advanced-text-editor/components/EditLinkDropdown.tsx
@@ -2793,6 +2826,11 @@ msgstr "옵션 추가"
 msgid "Add or remove users"
 msgstr "사용자 추가 또는 제거"
 
+#. js-lingui-id: e90O64
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Add or Update Exchange Rate"
+msgstr ""
+
 #. js-lingui-id: 7YdkgZ
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/AgentOutputSchemaBuilder.tsx
 msgid "Add Output Field"
@@ -2837,10 +2875,25 @@ msgstr ""
 msgid "Add Phone"
 msgstr "전화번호 추가"
 
+#. js-lingui-id: PzvOd8
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Add Price Book"
+msgstr ""
+
+#. js-lingui-id: 24l4x6
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Add Product"
+msgstr ""
+
 #. js-lingui-id: Cw27zP
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
 msgid "Add question"
 msgstr "질문 추가"
+
+#. js-lingui-id: 3DGZ2T
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Add Queue"
+msgstr ""
 
 #. js-lingui-id: 9OEgyT
 #: src/modules/ai-chat/messages/components/AiChatMessageReactionPicker.tsx
@@ -3263,6 +3316,11 @@ msgstr "고급 객체"
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
 msgid "Advanced options"
 msgstr "고급 옵션"
+
+#. js-lingui-id: 3DJ9CO
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "AES-256-GCM Field Encryption"
+msgstr ""
 
 #. js-lingui-id: 1Cox/a
 #: src/modules/localization/hooks/useLocaleOptions.ts
@@ -4021,6 +4079,16 @@ msgstr "허용된 작업"
 msgid "Allowed redirect URIs for OAuth flows"
 msgstr "OAuth 플로우용 허용된 리디렉션 URI"
 
+#. js-lingui-id: hxMI5D
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Allowed Stages"
+msgstr ""
+
+#. js-lingui-id: ZEDZhp
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Allowed stages (comma-separated)"
+msgstr ""
+
 #. js-lingui-id: L36XXB
 #: src/modules/settings/roles/role-permissions/object-overrides/components/SettingsRolePermissionsObjectOverridePanel.tsx
 #: src/modules/settings/roles/role-permissions/object-overrides/components/SettingsRolePermissionsObjectOverridePanel.tsx
@@ -4099,6 +4167,7 @@ msgstr "앰버"
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceCreditGrantsTable.tsx
 #: src/modules/settings/billing/utils/getUsageLimitAmountInput.ts
 #: src/modules/settings/data-model/constants/CompositeFieldSubFieldLabelMessages.ts
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Amount"
 msgstr "금액"
 
@@ -4583,6 +4652,11 @@ msgstr "재정의 전에 모든 객체에 적용됩니다"
 msgid "Apply"
 msgstr "적용"
 
+#. js-lingui-id: +KKCmm
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Apply Commit Override"
+msgstr ""
+
 #. js-lingui-id: 2+R4Vf
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Apply private records on objects that aren't private by default. Always on for workspaces that have set record sharing. Turning this off makes records set as private on those objects visible again."
@@ -4593,13 +4667,25 @@ msgstr "기본적으로 비공개가 아닌 객체에 비공개 레코드를 적
 msgid "Apply{progressText}"
 msgstr "적용{progressText}"
 
+#. js-lingui-id: qLQAqC
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Approval Processes"
+msgstr ""
+
 #. js-lingui-id: YLFgbC
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalReviewDeck.tsx
 msgid "Approval review"
 msgstr "승인 검토"
 
+#. js-lingui-id: yRsSBw
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Approvals"
+msgstr ""
+
 #. js-lingui-id: Z7ZXbT
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalArgumentsCard.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Approve"
 msgstr "승인"
 
@@ -4615,6 +4701,7 @@ msgstr "{applicationName}의 미디어 액세스를 승인하시겠습니까?"
 
 #. js-lingui-id: 7kb4LU
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalDecidedDetails.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Approved"
 msgstr "승인됨"
 
@@ -4844,6 +4931,16 @@ msgstr "오른쪽 화살표"
 #: src/modules/ui/navigation/hooks/useShortcutAccessibleKeyLabels.ts
 msgid "Arrow up"
 msgstr "위쪽 화살표"
+
+#. js-lingui-id: SW/8hi
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Article content"
+msgstr ""
+
+#. js-lingui-id: BmtT5C
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Article title"
+msgstr ""
 
 #. js-lingui-id: cybVUo
 #: src/modules/settings/members/components/MemberInfosTab.tsx
@@ -5182,6 +5279,11 @@ msgstr "첨부 파일"
 msgid "Attachments"
 msgstr "첨부 파일"
 
+#. js-lingui-id: C9TYX2
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Attainment"
+msgstr ""
+
 #. js-lingui-id: 9SZT4E
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionCreateCalendarEvent.tsx
 msgid "Attendees"
@@ -5409,11 +5511,21 @@ msgstr "아바타"
 msgid "Average"
 msgstr "평균"
 
+#. js-lingui-id: OYGaS7
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "AVG"
+msgstr ""
+
 #. js-lingui-id: RSsxRl
 #: src/modules/object-core/agents/components/CoreAgentOverviewTab.tsx
 #: src/modules/object-core/workflows/components/CoreWorkflowOverviewTab.tsx
 msgid "Avg duration"
 msgstr "평균 지속 시간"
+
+#. js-lingui-id: 0+xgTg
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Avg Hours"
+msgstr ""
 
 #. js-lingui-id: CLc4cP
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
@@ -5529,6 +5641,11 @@ msgstr "균형"
 msgid "Base credits"
 msgstr "기본 크레딧"
 
+#. js-lingui-id: s4X1cI
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Base Currency"
+msgstr ""
+
 #. js-lingui-id: 9JIIfQ
 #: src/pages/settings/admin-panel/SettingsAdminAiProviderDetail.tsx
 #: src/pages/settings/admin-panel/SettingsAdminNewAiProvider.tsx
@@ -5579,6 +5696,11 @@ msgstr "소속"
 #: src/modules/settings/data-model/constants/RelationTypes.ts
 msgid "Belongs to one"
 msgstr "하나에 속함"
+
+#. js-lingui-id: 327jXi
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Best Case"
+msgstr ""
 
 #. js-lingui-id: YBt9YP
 #: src/pages/settings/applications/SettingsApplications.tsx
@@ -5772,6 +5894,11 @@ msgstr "통화 예약"
 #: src/pages/onboarding/UpgradeFreeTrial.tsx
 msgid "Book a Call"
 msgstr "통화 예약"
+
+#. js-lingui-id: Nbhphc
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Book Price"
+msgstr ""
 
 #. js-lingui-id: bOwPjT
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/constants/OutputFieldTypeOptions.ts
@@ -5983,10 +6110,10 @@ msgstr "제작: {author}"
 msgid "by {trimmedAuthor}"
 msgstr "제작: {trimmedAuthor}"
 
-#. js-lingui-id: gynnGv
+#. js-lingui-id: dFYHxu
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
-msgstr "Twenty를 사용하면 <0>서비스 약관</0> 및 <1>개인정보 처리방침</1>에 동의하게 됩니다."
+msgid "By using Vigilant, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>. Built by Deeven Seru."
+msgstr ""
 
 #. js-lingui-id: 7l+dLC
 #: src/modules/marketplace/constants/PermissionFlagSummaryConfigs.ts
@@ -6510,6 +6637,22 @@ msgstr "현재 카드 결제를 사용할 수 없습니다. Stripe 구성을 확
 msgid "Cards grouped by a Select field"
 msgstr "선택 필드별로 그룹화된 카드"
 
+#. js-lingui-id: R285uE
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Case #"
+msgstr ""
+
+#. js-lingui-id: QkgZNT
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Case subject"
+msgstr ""
+
+#. js-lingui-id: 446OEB
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Cases"
+msgstr ""
+
 #. js-lingui-id: M1RLfx
 #: src/modules/localization/hooks/useLocaleOptions.ts
 msgid "Catalan"
@@ -6519,6 +6662,12 @@ msgstr "카탈로니아어"
 #: src/pages/settings/applications/components/SettingsClaimApplicationSection.tsx
 msgid "Catalog sync started. Try your lookup again in a moment."
 msgstr "카탈로그 동기화를 시작했습니다. 잠시 후 다시 조회해 보세요."
+
+#. js-lingui-id: K7tIrx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Category"
+msgstr ""
 
 #. js-lingui-id: RpYfjZ
 #: src/modules/activities/emails/recipients/components/EmailRecipientsFieldRows.tsx
@@ -7065,6 +7214,11 @@ msgstr "이 애플리케이션이 가져올 폴더를 선택하세요"
 msgid "Choose your preferences for the apps installed on your workspace by the admin"
 msgstr "관리자가 워크스페이스에 설치한 앱의 기본 설정을 선택하세요"
 
+#. js-lingui-id: jpfSd+
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Ciphertext"
+msgstr ""
+
 #. js-lingui-id: 7xMmki
 #: src/modules/ai-chat/constants/AiChatAssistantAvatarShapeLabels.ts
 msgid "Circle"
@@ -7363,6 +7517,16 @@ msgstr "사이드 패널 닫기"
 msgid "Close video"
 msgstr "비디오 닫기"
 
+#. js-lingui-id: D87pha
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Closed"
+msgstr ""
+
+#. js-lingui-id: e9vpmp
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Closed Won"
+msgstr ""
+
 #. js-lingui-id: fYGMGN
 #: src/modules/getting-started/components/step-preview/GettingStartedFollowUpPreview.tsx
 msgid "Closes in 6 days"
@@ -7645,6 +7809,16 @@ msgstr "댓글"
 msgid "Commercial exceptions to the plan, with why and until when."
 msgstr "사유와 종료 시점을 포함한 플랜의 상업적 예외 사항입니다."
 
+#. js-lingui-id: rl/8FN
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Commit"
+msgstr ""
+
+#. js-lingui-id: w1DOR0
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Commit Override"
+msgstr ""
+
 #. js-lingui-id: 1JmJ2B
 #: src/modules/settings/admin-panel/constants/BillingArrangementTypeLabels.ts
 msgid "Committed seats"
@@ -7686,6 +7860,8 @@ msgstr "회사"
 
 #. js-lingui-id: 7i8j3G
 #: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Company"
 msgstr "회사"
 
@@ -7710,6 +7886,11 @@ msgstr "10월 서비스 중단에 대한 보상"
 #: src/modules/settings/unsubscribers/utils/getMessageSuppressionReasonBadge.ts
 msgid "Complaint"
 msgstr "스팸 신고"
+
+#. js-lingui-id: bD8I7O
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Complete"
+msgstr ""
 
 #. js-lingui-id: 3WrMP5
 #: src/modules/settings/accounts/components/SettingsAccountsRowDropdownMenu.tsx
@@ -8261,6 +8442,11 @@ msgstr "연락처 자동 생성"
 msgid "Contact your admin to continue using Workflow or AI features."
 msgstr "워크플로 또는 AI 기능을 계속 사용하려면 관리자에게 문의하세요."
 
+#. js-lingui-id: xDRw4L
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Contacted"
+msgstr ""
+
 #. js-lingui-id: vrs6yX
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
 msgid "container"
@@ -8441,6 +8627,28 @@ msgstr "이 레코드에 연결된 대화가 여기에 표시됩니다."
 #: src/modules/inbox/components/InboxPageListPane.tsx
 msgid "Conversations you can open will appear here."
 msgstr "열 수 있는 대화가 여기에 표시됩니다."
+
+#. js-lingui-id: GEMAvO
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Conversion"
+msgstr ""
+
+#. js-lingui-id: mTQLsL
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Conversion failed"
+msgstr ""
+
+#. js-lingui-id: hvZwVx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Convert"
+msgstr ""
+
+#. js-lingui-id: sUu7Wg
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Converted"
+msgstr ""
 
 #. js-lingui-id: HRGl1X
 #: src/modules/settings/members/components/MemberNameFields.tsx
@@ -8889,6 +9097,11 @@ msgstr "첨부 파일을 업로드할 수 없습니다."
 msgid "Count"
 msgstr "개수"
 
+#. js-lingui-id: BkEIfl
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "COUNT"
+msgstr ""
+
 #. js-lingui-id: EkZfen
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
 #: src/modules/sign-in-background-mock/components/BackgroundMockTable.tsx
@@ -8900,10 +9113,10 @@ msgstr "전체 개수"
 msgid "Count by"
 msgstr "집계 기준"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: U+UggV
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "원본 페이지로 이동하기 전에 캠페인 링크가 Twenty를 거치도록 하여 클릭 수를 집계합니다."
+msgid "Count clicks by routing campaign links through Vigilant before the original page."
+msgstr ""
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -9154,6 +9367,16 @@ msgstr "노트 생성"
 msgid "Create or Update Record"
 msgstr "레코드 생성 또는 업데이트"
 
+#. js-lingui-id: BujAVb
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Create Process"
+msgstr ""
+
+#. js-lingui-id: a0EjD+
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Create Product"
+msgstr ""
+
 #. js-lingui-id: gSyzEV
 #: src/modules/onboarding/components/free-credits/OnboardingFreeCreditsPopoverContent.tsx
 #: src/pages/onboarding/CreateProfile.tsx
@@ -9164,6 +9387,11 @@ msgstr "프로필 생성"
 #: src/utils/title-utils.ts
 msgid "Create Profile"
 msgstr "프로필 생성"
+
+#. js-lingui-id: YFGreB
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Create Quote"
+msgstr ""
 
 #. js-lingui-id: Qjz7vW
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
@@ -9176,11 +9404,21 @@ msgstr "레코드 생성"
 msgid "Create Record"
 msgstr "레코드 생성"
 
+#. js-lingui-id: GXpFJW
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Create Record Type"
+msgstr ""
+
 #. js-lingui-id: fRYkDa
 #: src/modules/page-layout/widgets/timeline/components/WidgetActionTimelineCreateRelated.tsx
 #: src/modules/side-panel/hooks/useOpenCreateRelatedRecordInSidePanel.ts
 msgid "Create related"
 msgstr "연관 생성"
+
+#. js-lingui-id: bsfMt3
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Create Report"
+msgstr ""
 
 #. js-lingui-id: RoyYUE
 #: src/modules/settings/roles/components/SettingsRolesList.tsx
@@ -9494,6 +9732,11 @@ msgstr "이번 달 사용한 크레딧"
 msgid "Crimson"
 msgstr "크림슨"
 
+#. js-lingui-id: J5nbej
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Critical"
+msgstr ""
+
 #. js-lingui-id: 6Oaeoc
 #: src/modules/settings/logic-functions/components/tabs/SettingsLogicFunctionTestTab.tsx
 #: src/modules/settings/logic-functions/components/triggers/SettingsLogicFunctionCronTriggerSection.tsx
@@ -9547,11 +9790,18 @@ msgstr "누적"
 msgid "currencies"
 msgstr "통화"
 
+#. js-lingui-id: W9narx
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+msgid "Currencies"
+msgstr ""
+
 #. js-lingui-id: Q2lUR2
 #: src/modules/object-record/record-field/ui/meta-types/input/components/CurrencyFieldInput.tsx
 #: src/modules/settings/data-model/constants/CompositeFieldSubFieldLabelMessages.ts
 #: src/modules/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton.tsx
 #: src/modules/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton.tsx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Currency"
 msgstr "통화"
 
@@ -9565,6 +9815,16 @@ msgstr "통화"
 #: src/modules/object-record/record-field/ui/form-types/components/FormCurrencyFieldInput.tsx
 msgid "Currency Code"
 msgstr "통화 코드"
+
+#. js-lingui-id: BGkqTw
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Currency code (e.g. EUR)"
+msgstr ""
+
+#. js-lingui-id: /6HSIS
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Currency Converter"
+msgstr ""
 
 #. js-lingui-id: oXgwB7
 #: src/modules/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton.tsx
@@ -9770,6 +10030,11 @@ msgstr "사용자 지정 공급자는 최대 {0}석의 조직에 무료로 제�
 #: src/modules/settings/admin-panel/ai/hooks/useCustomAiProviderAccess.ts
 msgid "Custom providers are complimentary up to {0} seats. This instance has {1}. Upgrade to add more."
 msgstr "사용자 지정 공급자는 최대 {0}석까지 무료로 제공됩니다. 이 인스턴스에는 {1}석이 있습니다. 더 추가하려면 업그레이드하세요."
+
+#. js-lingui-id: fVFRPv
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Custom Report Builder"
+msgstr ""
 
 #. js-lingui-id: jspdE3
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
@@ -10302,10 +10567,20 @@ msgstr "디버그"
 msgid "Decide which Sub-address fields you want to display"
 msgstr "표시할 하위 주소 필드를 선택하세요"
 
+#. js-lingui-id: kqbORG
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Decisions"
+msgstr ""
+
 #. js-lingui-id: NdfaZV
 #: src/modules/settings/components/SettingsCounter.tsx
 msgid "Decrease value"
 msgstr "값 감소"
+
+#. js-lingui-id: jz8hGr
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Decrypted"
+msgstr ""
 
 #. js-lingui-id: ovBPCi
 #: src/modules/advanced-text-editor/components/RichTextColorDropdown.tsx
@@ -10317,6 +10592,8 @@ msgstr "값 감소"
 #: src/modules/settings/data-model/fields/forms/date/utils/getDisplayFormatLabel.ts
 #: src/pages/settings/ai/constants/SettingsAiAssistantFaceLabels.ts
 #: src/pages/settings/layout/SettingsLayoutPageLayoutDetail.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
 msgid "Default"
 msgstr "기본값"
 
@@ -11231,6 +11508,11 @@ msgstr "이 규칙에 대해 레코드를 검사하지 않으려면 규칙을 �
 msgid "Disabled"
 msgstr "비활성화"
 
+#. js-lingui-id: CkO5Rq
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Disc %"
+msgstr ""
+
 #. js-lingui-id: bzSI52
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalEmailCard.tsx
 #: src/modules/side-panel/pages/compose-calendar-event/components/SidePanelComposeCalendarEventPage.tsx
@@ -11267,6 +11549,11 @@ msgstr "디스코드"
 #: src/modules/settings/admin-panel/constants/BillingArrangementTypeLabels.ts
 msgid "Discount"
 msgstr "할인"
+
+#. js-lingui-id: ypJ62C
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Discount %"
+msgstr ""
 
 #. js-lingui-id: xt4a74
 #: src/modules/settings/security/components/SettingsSecurityAuthProvidersOptionsList.tsx
@@ -11570,6 +11857,11 @@ msgstr "파일 다운로드"
 msgid "Download Files"
 msgstr "파일 다운로드"
 
+#. js-lingui-id: KMdYRY
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Download PDF"
+msgstr ""
+
 #. js-lingui-id: BU+6gf
 #: src/modules/spreadsheet-import/steps/components/UploadStep/components/DropZone.tsx
 msgid "Download sample"
@@ -11582,6 +11874,7 @@ msgstr "샘플 파일 다운로드"
 #: src/modules/object-core/workflows/versions/constants/CoreWorkflowVersionStatusLabels.ts
 #: src/modules/settings/applications/constants/ApplicationContentTypeConfigs.ts
 #: src/modules/workflow/workflow-diagram/utils/getWorkflowVersionStatusTagProps.ts
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Draft"
 msgstr "초안"
 
@@ -12093,6 +12386,11 @@ msgstr ""
 msgid "Editor"
 msgstr "편집기"
 
+#. js-lingui-id: jSLCIQ
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Effective Commit"
+msgstr ""
+
 #. js-lingui-id: QyUT/d
 #: src/modules/ai-chat/components/AiModelTierInformationButton.tsx
 msgid "Effort"
@@ -12134,6 +12432,8 @@ msgstr "그 외의 조건"
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersInviteTab.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersTeamTab.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Email"
 msgstr "이메일"
 
@@ -13182,10 +13482,25 @@ msgstr "구독 전환 중 오류 발생."
 msgid "Errors"
 msgstr "오류"
 
+#. js-lingui-id: 4MHNxd
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Escalated"
+msgstr ""
+
 #. js-lingui-id: 69KLIV
 #: src/modules/ui/navigation/hooks/useShortcutAccessibleKeyLabels.ts
 msgid "Escape"
 msgstr "이스케이프"
+
+#. js-lingui-id: 6LBoIO
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Est. value"
+msgstr ""
+
+#. js-lingui-id: RnNOP8
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Est. Value"
+msgstr ""
 
 #. js-lingui-id: JLxMta
 #: src/pages/settings/developers/SettingsDevelopers.tsx
@@ -13196,6 +13511,11 @@ msgstr "비동기 이벤트 알림을 위한 Webhook 엔드포인트 설정."
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
 msgid "Estimate a probability"
 msgstr "확률 추정"
+
+#. js-lingui-id: 4VGkfh
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Estimated Total"
+msgstr ""
 
 #. js-lingui-id: MzEfu4
 #: src/modules/settings/privacy/components/SettingsPrivacyAiDataProcessing.tsx
@@ -13239,8 +13559,14 @@ msgstr "event"
 #: src/modules/workflow/workflow-trigger/components/WorkflowEditTriggerAppEventForm.tsx
 #: src/modules/workflow/workflow-variables/constants/WorkflowPersistedOutputSchemaLabels.ts
 #: src/pages/settings/applications/tabs/SettingsApplicationTimelineActivityTypeSettingsTab.tsx
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
 msgid "Event"
 msgstr "이벤트"
+
+#. js-lingui-id: wPPQFX
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Event Monitoring Log"
+msgstr ""
 
 #. js-lingui-id: cW8SdW
 #: src/modules/settings/event-logs/components/EventLogFilters.tsx
@@ -13914,10 +14240,20 @@ msgstr "에이전트 생성 실패"
 msgid "Failed to create calendar event"
 msgstr "캘린더 이벤트 생성 실패"
 
+#. js-lingui-id: aOug+/
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Failed to create lead"
+msgstr ""
+
 #. js-lingui-id: 8qnNWI
 #: src/modules/settings/mcp-servers/hooks/useCreateMcpServer.ts
 msgid "Failed to create MCP server"
 msgstr "MCP 서버 생성에 실패했습니다"
+
+#. js-lingui-id: 2m7rOO
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Failed to create quote"
+msgstr ""
 
 #. js-lingui-id: +xlTfK
 #: src/modules/object-record/hooks/useCreateOneRecord.ts
@@ -14083,6 +14419,11 @@ msgstr "관련 레코드를 이 이벤트에 연결하지 못했습니다"
 msgid "Failed to load agent details."
 msgstr "에이전트 세부 정보를 불러오지 못했습니다."
 
+#. js-lingui-id: xdmqHK
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Failed to load approvals"
+msgstr ""
+
 #. js-lingui-id: dQLWeE
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceBillingArrangementsSection.tsx
 msgid "Failed to load billing arrangements."
@@ -14093,6 +14434,21 @@ msgstr "청구 약정을 불러오지 못했습니다."
 #: src/modules/settings/billing/components/SettingsBillingPageLayout.tsx
 msgid "Failed to load billing plans"
 msgstr "청구 플랜을 불러오지 못했습니다"
+
+#. js-lingui-id: dtxnXq
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Failed to load cases"
+msgstr ""
+
+#. js-lingui-id: fQcPwE
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Failed to load currencies"
+msgstr ""
+
+#. js-lingui-id: tiwNFs
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Failed to load forecast"
+msgstr ""
 
 #. js-lingui-id: mvgFp1
 #. placeholder {0}: error.message
@@ -14105,6 +14461,16 @@ msgstr "프런트 컴포넌트 로드에 실패했습니다: {0}"
 msgid "Failed to load front component: {errorMessage}"
 msgstr "프런트 컴포넌트 로드에 실패했습니다: {errorMessage}"
 
+#. js-lingui-id: MHxT3F
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Failed to load knowledge base"
+msgstr ""
+
+#. js-lingui-id: GOsuUx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Failed to load leads"
+msgstr ""
+
 #. js-lingui-id: wEebE8
 #: src/modules/settings/mcp-servers/components/SettingsMcpServerDetail.tsx
 msgid "Failed to load MCP server"
@@ -14114,6 +14480,31 @@ msgstr "MCP 서버를 불러오지 못했습니다"
 #: src/modules/settings/mcp-servers/components/SettingsMcpServersTable.tsx
 msgid "Failed to load MCP servers"
 msgstr "MCP 서버를 불러오지 못했습니다"
+
+#. js-lingui-id: Bgpn/g
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Failed to load products"
+msgstr ""
+
+#. js-lingui-id: lFGDBO
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Failed to load quotes"
+msgstr ""
+
+#. js-lingui-id: 4eorf9
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Failed to load record types"
+msgstr ""
+
+#. js-lingui-id: miO4ii
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Failed to load reports"
+msgstr ""
+
+#. js-lingui-id: 1kUO7G
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Failed to load security shield"
+msgstr ""
 
 #. js-lingui-id: VxZSi+
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdmins.tsx
@@ -14998,6 +15389,7 @@ msgstr "첫 번째 이벤트"
 #: src/modules/object-record/record-form/components/RecordFormFullNameFieldInput.tsx
 #: src/modules/object-record/record-form/components/RecordFormFullNameFieldInput.tsx
 #: src/modules/object-record/record-title-cell/components/RecordTitleFullNameFieldInput.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "First name"
 msgstr "이름"
 
@@ -15109,6 +15501,11 @@ msgstr "예: 이 고객은 피드백을 바탕으로 서비스를 추천할까�
 #: src/modules/settings/roles/components/SettingsRolesDefaultRole.tsx
 msgid "For members who join without a role or lose theirs"
 msgstr "역할 없이 참여하거나 역할을 잃은 구성원용"
+
+#. js-lingui-id: K9x7GM
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Forecasts"
+msgstr ""
 
 #. js-lingui-id: glx6on
 #: src/modules/auth/sign-in-up/components/SignInUpGlobalScopeForm.tsx
@@ -15749,6 +16146,11 @@ msgstr "Goose"
 msgid "Grade on a scale"
 msgstr "척도로 평가"
 
+#. js-lingui-id: 48dyCy
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Grand Total"
+msgstr ""
+
 #. js-lingui-id: nE5VAt
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceCreditGrantModal.tsx
 msgid "Grant"
@@ -15869,6 +16271,11 @@ msgstr "그룹"
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
 msgid "Group by"
 msgstr "그룹별"
+
+#. js-lingui-id: TogWK7
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Group by field"
+msgstr ""
 
 #. js-lingui-id: tyyaxS
 #: src/modules/side-panel/pages/page-layout/components/SidePanelPageLayoutRecordPageWidgetTypeSelect.tsx
@@ -16134,6 +16541,11 @@ msgstr "도움말 센터"
 msgid "Help improve Twenty"
 msgstr "Twenty 개선에 도움 주기"
 
+#. js-lingui-id: CgrULx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Helpful"
+msgstr ""
+
 #. js-lingui-id: tIb8bD
 #: src/modules/ai-chat/constants/AiChatAssistantAvatarShapeLabels.ts
 msgid "Hexagon"
@@ -16257,6 +16669,7 @@ msgstr "시스템 인덱스 숨기기"
 
 #. js-lingui-id: yx/fMc
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "High"
 msgstr "높음"
 
@@ -16768,10 +17181,10 @@ msgstr "선택된 폴더/레이블만 가져오기"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "JetBrains 설정에서 MCP 구성을 가져오거나 추가하세요."
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: NER1IW
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "첨부된 파일을 Twenty로 가져오세요. 파일에 포함된 레코드를 파악하고 그에 맞게 작업 공간을 구성하세요. 적합한 객체와 필드를 재사용하고, 누락된 항목을 추가한 다음 레코드를 생성하고 서로 연결하세요."
+msgid "Import the attached files into Vigilant. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr ""
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -17733,6 +18146,11 @@ msgstr "작업 이름"
 msgid "Job rate limit"
 msgstr "작업 속도 제한"
 
+#. js-lingui-id: qMgKul
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Job title"
+msgstr ""
+
 #. js-lingui-id: 27z+FV
 #: src/pages/onboarding/CreateProfile.tsx
 msgid "Job Title"
@@ -17836,11 +18254,11 @@ msgstr "내 이메일 열람 추적 계속"
 msgid "Keep tracking my opens and clicks"
 msgstr "내 이메일 열람 및 클릭 추적 계속"
 
-#. js-lingui-id: TOIQKe
+#. js-lingui-id: xuUbwK
 #: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
 #: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Twenty"
-msgstr "Twenty 유지"
+msgid "Keep Vigilant"
+msgstr ""
 
 #. js-lingui-id: 7sMeHQ
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/KeyValuePairInput.tsx
@@ -17891,6 +18309,12 @@ msgstr "키"
 #: src/modules/validation-rules/components/SettingsValidationRuleHelperDetails.tsx
 msgid "Keyword"
 msgstr "키워드"
+
+#. js-lingui-id: yWH3P0
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Knowledge Base"
+msgstr ""
 
 #. js-lingui-id: h6S9Yz
 #: src/modules/localization/hooks/useLocaleOptions.ts
@@ -18150,6 +18574,7 @@ msgstr "마지막 메시지"
 #: src/modules/object-record/record-title-cell/components/RecordTitleFullNameFieldInput.tsx
 #: src/modules/settings/members/components/MemberNameFields.tsx
 #: src/pages/onboarding/CreateProfile.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Last name"
 msgstr ""
 
@@ -18330,6 +18755,13 @@ msgstr "레이아웃"
 #: src/modules/settings/applications/constants/ApplicationContentTypeConfigs.ts
 msgid "Layouts for record pages, dashboards and other pages"
 msgstr "레코드 페이지, 대시보드 및 기타 페이지의 레이아웃"
+
+#. js-lingui-id: LhgWCf
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Leads"
+msgstr ""
 
 #. js-lingui-id: zwWKhA
 #: src/modules/information-banner/components/maintenance/InformationBannerMaintenance.tsx
@@ -18646,6 +19078,11 @@ msgstr "선형 차트"
 msgid "Line height"
 msgstr "줄 간격"
 
+#. js-lingui-id: XOxXXw
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Line item"
+msgstr ""
+
 #. js-lingui-id: vQ2Ad9
 #: src/modules/settings/mcp-servers/components/SettingsMcpServerFormFields.tsx
 msgid "linear"
@@ -18768,6 +19205,11 @@ msgstr "{memberCount, plural, other {#명의 구성원으로 목록이 복제됨
 #: src/modules/advanced-text-editor/constants/RichTextBlockSlashCommands.ts
 msgid "List item that hides its content"
 msgstr "내용을 숨기는 목록 항목"
+
+#. js-lingui-id: iY1X5D
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "List Price"
+msgstr ""
 
 #. js-lingui-id: 3xTn5L
 #: src/modules/views/types/ViewType.ts
@@ -19203,6 +19645,7 @@ msgstr "사랑"
 
 #. js-lingui-id: nTWWCZ
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Low"
 msgstr "낮음"
 
@@ -19495,6 +19938,11 @@ msgstr "마켓플레이스"
 msgid "Marketplace catalog synchronization started."
 msgstr "마켓플레이스 카탈로그 동기화가 시작되었습니다."
 
+#. js-lingui-id: ruTkfo
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Masked"
+msgstr ""
+
 #. js-lingui-id: 8r6vNs
 #. placeholder {0}: fieldLabel ?? ''
 #: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/UnmatchColumn.tsx
@@ -19684,6 +20132,7 @@ msgstr "미디어 액세스 요청"
 
 #. js-lingui-id: agPptk
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Medium"
 msgstr "중간"
 
@@ -19980,6 +20429,11 @@ msgstr "최소"
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
 msgid "Min range"
 msgstr "최소 범위"
+
+#. js-lingui-id: XASdzQ
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Min threshold"
+msgstr ""
 
 #. js-lingui-id: 8GG+Pa
 #: src/modules/ai/utils/getAiModelEffortLabel.ts
@@ -20415,6 +20869,11 @@ msgstr "진행 중인 평가판의 종료일을 이 날짜로 변경합니다. �
 msgid "ms"
 msgstr "밀리초"
 
+#. js-lingui-id: Q64S7X
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Multi-Currency & Exchange Rates"
+msgstr ""
+
 #. js-lingui-id: SAcUP6
 #: src/modules/settings/data-model/constants/SettingsNonCompositeFieldTypeConfigs.ts
 msgctxt "Field type"
@@ -20553,6 +21012,10 @@ msgstr "해당 없음"
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeyDetail.tsx
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeysNew.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersTeamTab.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 #: src/testing/mock-data/tableData.ts
 msgid "Name"
 msgstr "이름"
@@ -20677,6 +21140,11 @@ msgstr "선택 필드가 필요합니다"
 msgid "Needs input"
 msgstr "입력 필요"
 
+#. js-lingui-id: K7lqZC
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Needs Review"
+msgstr ""
+
 #. js-lingui-id: wW3b68
 #: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/log-console/constants/LogConsoleWebhookStatusColumn.tsx
@@ -20726,6 +21194,8 @@ msgstr "Twenty 또는 제공업체에서 절대 사용 안 함"
 #: src/modules/ui/navigation/navigation-drawer/components/NavigationDrawerItem.tsx
 #: src/pages/settings/accounts/SettingsNewAccount.tsx
 #: src/pages/settings/data-model/SettingsNewObject.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "New"
 msgstr "새로운"
 
@@ -20767,6 +21237,11 @@ msgstr "새 AI 채팅"
 #: src/pages/settings/admin-panel/SettingsAdminNewAiProvider.tsx
 msgid "New AI Provider"
 msgstr "새 AI 공급자"
+
+#. js-lingui-id: FyGKoq
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "New Approval Process"
+msgstr ""
 
 #. js-lingui-id: 2qr/61
 #: src/pages/settings/security/SettingsSecurityApprovedAccessDomain.tsx
@@ -20895,6 +21370,11 @@ msgstr "새 키"
 msgid "New Key"
 msgstr "새 키"
 
+#. js-lingui-id: erNgjI
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "New Lead"
+msgstr ""
+
 #. js-lingui-id: +7nlzA
 #: src/pages/settings/billing/SettingsBillingLimits.tsx
 #: src/pages/settings/billing/SettingsBillingNewLimit.tsx
@@ -20932,6 +21412,11 @@ msgstr "새 개체"
 #: src/pages/auth/PasswordReset.tsx
 msgid "New Password"
 msgstr "새 비밀번호"
+
+#. js-lingui-id: pThh6y
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "New Record Type"
+msgstr ""
 
 #. js-lingui-id: b7dIer
 #: src/modules/settings/roles/role-permissions/object-overrides/components/SettingsRolePermissionsObjectOverrideNewRuleButton.tsx
@@ -20975,6 +21460,11 @@ msgstr "새 SSO 구성"
 #: src/pages/settings/security/SettingsSecuritySsoIdentifyProvider.tsx
 msgid "New SSO provider"
 msgstr "새 SSO 공급자"
+
+#. js-lingui-id: eTfA4M
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "New Support Case"
+msgstr ""
 
 #. js-lingui-id: 3YvS+c
 #: src/modules/navigation/components/MainNavigationDrawerAddTabButton.tsx
@@ -21816,6 +22306,11 @@ msgstr "결제 수단을 찾을 수 없습니다. 청구 정보를 업데이트�
 msgid "No provenance attestation was found for this package. Publish it from GitHub Actions with npm trusted publishing, then try claiming again."
 msgstr "이 패키지에 대한 출처 증명이 없습니다. npm trusted publishing을 사용하여 GitHub Actions에서 게시한 다음, 다시 클레임을 시도하세요."
 
+#. js-lingui-id: xMVHjo
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "No queue"
+msgstr ""
+
 #. js-lingui-id: fHi2Mr
 #: src/modules/settings/application-monitoring/components/ApplicationMonitoring.tsx
 msgid "No rate limit hit in this period"
@@ -22004,6 +22499,11 @@ msgstr "HTTP-Redirect 또는 HTTP-POST 바인딩을 사용하는 SingleSignOnSer
 #: src/modules/ai-chat/composer/components/AiChatAddMenuSkillsPage.tsx
 msgid "No skills found"
 msgstr "스킬을 찾을 수 없습니다"
+
+#. js-lingui-id: iwU1WV
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "No SLA entitlement"
+msgstr ""
 
 #. js-lingui-id: JXsce6
 #: src/modules/page-layout/widgets/call-recording/utils/getCallRecordingStatusDisplayConfiguration.ts
@@ -22651,6 +23151,8 @@ msgstr "개체"
 #: src/pages/settings/layout/SettingsLayoutPageLayoutDetail.tsx
 #: src/pages/settings/layout/SettingsLayoutPageLayoutDetail.tsx
 #: src/pages/settings/layout/SettingsLayoutViewDetail.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Object"
 msgstr "개체"
 
@@ -22673,6 +23175,11 @@ msgstr "객체 이벤트"
 #: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 msgid "Object ID"
 msgstr "객체 ID"
+
+#. js-lingui-id: afsWF6
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Object name"
+msgstr ""
 
 #. js-lingui-id: PezPrT
 #: src/modules/object-record/record-index/components/RecordIndexEmptyStateNotShared.tsx
@@ -23113,6 +23620,11 @@ msgstr "앱 환경설정 열기"
 msgid "Open as link"
 msgstr "링크로 열기"
 
+#. js-lingui-id: oykxYV
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Open Case"
+msgstr ""
+
 #. js-lingui-id: 6I7cJR
 #: src/modules/command-menu-item/engine-command/constants/EngineComponentKeyHeadlessComponentMap.tsx
 msgid "Open chat"
@@ -23317,6 +23829,7 @@ msgstr "작업"
 
 #. js-lingui-id: 4MyDFl
 #: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Opportunities"
 msgstr "기회"
 
@@ -23708,8 +24221,19 @@ msgstr "자체 데이터베이스 스키마"
 #: src/pages/settings/admin-panel/SettingsAdminApplicationRegistrationClaims.tsx
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationGeneralInfo.tsx
 #: src/pages/settings/applications/SettingsApplicationRegistrationDetails.tsx
+#: src/pages/vigilant/VigilantForecastingPage.tsx
 msgid "Owner"
 msgstr "소유자"
+
+#. js-lingui-id: cyCCiv
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Owner ID"
+msgstr ""
+
+#. js-lingui-id: Z6+uGK
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Owner Name"
+msgstr ""
 
 #. js-lingui-id: oDAEQq
 #: src/pages/settings/admin-panel/SettingsAdminApplicationRegistrationClaims.tsx
@@ -23829,10 +24353,10 @@ msgstr "페이지 레이아웃"
 msgid "Page name"
 msgstr "페이지 이름"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: tL5IUO
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "페이지를 찾을 수 없음 | Twenty"
+msgid "Page Not Found | Vigilant"
+msgstr ""
 
 #. js-lingui-id: QbrUIo
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -23869,6 +24393,11 @@ msgstr ""
 #: src/pages/settings/ai/SettingsToolDetail.tsx
 msgid "Parameters"
 msgstr "매개변수"
+
+#. js-lingui-id: YUpxD+
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Parent Role ID (optional)"
+msgstr ""
 
 #. js-lingui-id: MZHPuB
 #: src/modules/ai-chat/usage/components/AiChatContextChatDetailsFields.tsx
@@ -24035,6 +24564,7 @@ msgstr "결제에 성공했습니다."
 
 #. js-lingui-id: CcK+Ft
 #: src/pages/settings/admin-panel/SettingsAdminNewAiModel.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "PDF"
 msgstr "PDF"
 
@@ -24133,6 +24663,11 @@ msgstr ""
 #: src/modules/settings/event-logs/components/EventLogFilters.tsx
 msgid "Period"
 msgstr "기간"
+
+#. js-lingui-id: zI2Hzr
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Period (e.g. 2026-Q4)"
+msgstr ""
 
 #. js-lingui-id: wSpwGR
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
@@ -24370,6 +24905,16 @@ msgstr "고정된 필드"
 #: src/modules/page-layout/components/PageLayoutRecordIdentifierBar.tsx
 msgid "Pinned tab, always shown on the left"
 msgstr "왼쪽에 항상 표시되는 고정된 탭"
+
+#. js-lingui-id: 67RoFa
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Pipeline"
+msgstr ""
+
+#. js-lingui-id: WCJKfX
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Pipeline Forecasting"
+msgstr ""
 
 #. js-lingui-id: hx1ePY
 #: src/modules/workflow/workflow-steps/workflow-actions/form-action/components/WorkflowFormFieldSettingsNumber.tsx
@@ -24615,6 +25160,11 @@ msgstr "전사본 준비 중"
 msgid "Preparing…"
 msgstr "준비 중…"
 
+#. js-lingui-id: VnVq47
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Presented"
+msgstr ""
+
 #. js-lingui-id: NwnQoz
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Preset link"
@@ -24729,6 +25279,16 @@ msgstr "이전 단계"
 msgid "Previous value:"
 msgstr "이전 값:"
 
+#. js-lingui-id: JjLNRG
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Price book name"
+msgstr ""
+
+#. js-lingui-id: hk6Qbz
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Price Books"
+msgstr ""
+
 #. js-lingui-id: aHCEmh
 #: src/pages/settings/admin-panel/SettingsAdminNewAiModel.tsx
 msgid "Pricing"
@@ -24787,6 +25347,7 @@ msgstr "우선 순위"
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 #: src/modules/settings/components/SettingsDnsRecordsTable.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Priority"
 msgstr "우선 순위"
 
@@ -24839,6 +25400,16 @@ msgstr "확률"
 msgid "Probability of true"
 msgstr "true일 확률"
 
+#. js-lingui-id: 1B9XX0
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Process"
+msgstr ""
+
+#. js-lingui-id: BS1QJr
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Process name"
+msgstr ""
+
 #. js-lingui-id: vrnnn9
 #: src/modules/activities/calendar/components/CalendarEventCallRecorderAvatar.tsx
 msgid "Processing"
@@ -24860,11 +25431,31 @@ msgstr "처리 지역"
 msgid "Processing..."
 msgstr "처리 중..."
 
+#. js-lingui-id: K47k8R
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Product"
+msgstr ""
+
+#. js-lingui-id: mZW+k8
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Product name"
+msgstr ""
+
 #. js-lingui-id: L/DLV1
 #: src/pages/settings/communications/SettingsWorkspaceNewUnsubscribeTopic.tsx
 #: src/pages/settings/communications/SettingsWorkspaceUnsubscribeTopicDetail.tsx
 msgid "Product news and tips, once a month"
 msgstr "매월 한 번, 제품 뉴스 및 팁"
+
+#. js-lingui-id: N0qXpE
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Products"
+msgstr ""
+
+#. js-lingui-id: 7kjtSU
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Products & Price Books"
+msgstr ""
 
 #. js-lingui-id: N0/YTc
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
@@ -24991,8 +25582,14 @@ msgstr "공개 주제는 수신자 환경설정 페이지에 표시됩니다."
 
 #. js-lingui-id: EEYbdt
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalFrontComponentCard.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
 msgid "Publish"
 msgstr "게시"
+
+#. js-lingui-id: J9YETK
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Publish Article"
+msgstr ""
 
 #. js-lingui-id: zSYgxW
 #: src/pages/settings/applications/tabs/SettingsApplicationRegistrationDistributionTab.tsx
@@ -25015,6 +25612,16 @@ msgstr "보라색"
 #: src/modules/ai-chat/message-content/components/CodeExecutionDisplay.tsx
 msgid "Python Code Execution"
 msgstr "Python 코드 실행"
+
+#. js-lingui-id: oWXNE5
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Qty"
+msgstr ""
+
+#. js-lingui-id: hi3Du/
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Qualified"
+msgstr ""
 
 #. js-lingui-id: VbWX2u
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -25108,6 +25715,11 @@ msgstr "질문 건너뜀"
 msgid "Queue information is not available because the worker is down"
 msgstr "워크가 다운되어 대기열 정보를 사용할 수 없습니다"
 
+#. js-lingui-id: Io9Y1D
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Queue name"
+msgstr ""
+
 #. js-lingui-id: e9OqcR
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkerQueueMetricsSection.tsx
 msgid "Queue performance"
@@ -25128,10 +25740,26 @@ msgstr "대기 중"
 msgid "Queued messages"
 msgstr "대기열에 있는 메시지"
 
+#. js-lingui-id: fjYES5
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Queues & SLA Entitlements"
+msgstr ""
+
 #. js-lingui-id: WmhhWd
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
 msgid "Quick install"
 msgstr "빠른 설치"
+
+#. js-lingui-id: vEkTR9
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Quota"
+msgstr ""
+
+#. js-lingui-id: X8ZsIT
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Quota & Commit Override"
+msgstr ""
 
 #. js-lingui-id: h3jEHK
 #: src/modules/advanced-text-editor/extensions/slash-command/DefaultSlashCommands.ts
@@ -25146,6 +25774,27 @@ msgstr "인용"
 #: src/modules/advanced-text-editor/hooks/useTurnIntoBlockOptions.ts
 msgid "Quote"
 msgstr "인용"
+
+#. js-lingui-id: fHNhS3
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Quote #"
+msgstr ""
+
+#. js-lingui-id: p/VJoI
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Quote title"
+msgstr ""
+
+#. js-lingui-id: eWLklq
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Quotes"
+msgstr ""
+
+#. js-lingui-id: qtKwuF
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Quotes & PDFs"
+msgstr ""
 
 #. js-lingui-id: 4JbV5W
 #: src/modules/ai/utils/tool-display/getToolDisplayMessage.ts
@@ -25172,6 +25821,16 @@ msgstr "속도 제한됨"
 #: src/modules/settings/application-monitoring/components/ApplicationMonitoring.tsx
 msgid "Rate limits"
 msgstr "속도 제한"
+
+#. js-lingui-id: BcFH1G
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Rate to base"
+msgstr ""
+
+#. js-lingui-id: 77dYP0
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Rate to Base"
+msgstr ""
 
 #. js-lingui-id: z1U/Fh
 #: src/modules/ui/field/input/components/RatingInput.tsx
@@ -25507,6 +26166,7 @@ msgstr "기록"
 #: src/modules/workflow/workflow-steps/workflow-actions/form-action/constants/FormSelectFieldTypeOptions.ts
 #: src/modules/workflow/workflow-variables/utils/generate/computeStepOutputSchema.ts
 #: src/modules/workflow/workflow-variables/utils/generate/generateFindRecordsOutputSchema.ts
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Record"
 msgstr "기록"
 
@@ -25606,6 +26266,11 @@ msgstr "레코드 업데이트됨"
 msgid "Record label"
 msgstr "레코드 레이블"
 
+#. js-lingui-id: QeB7cw
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Record label (e.g. Q-1001)"
+msgstr ""
+
 #. js-lingui-id: XueM/X
 #: src/modules/inbox/constants/InboxLayoutOptions.ts
 #: src/modules/settings/data-model/object-details/components/tabs/ObjectLayout.tsx
@@ -25643,6 +26308,17 @@ msgstr "레코드 텍스트"
 #: src/modules/workflow/workflow-trigger/components/WorkflowEditTriggerDatabaseEventForm.tsx
 msgid "Record Type"
 msgstr "레코드 유형"
+
+#. js-lingui-id: n03LYn
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Record type name (e.g. Enterprise Deal)"
+msgstr ""
+
+#. js-lingui-id: ueOiP4
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+#: src/pages/settings/vigilant/SettingsVigilantRecordTypes.tsx
+msgid "Record Types"
+msgstr ""
 
 #. js-lingui-id: Sn+a2t
 #: src/modules/object-core/agents/components/CoreAgentDataAccessSection.tsx
@@ -25852,12 +26528,14 @@ msgstr "공식 {appName}(으)로 Twenty에 등록됨"
 
 #. js-lingui-id: 1t/NnN
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalArgumentsCard.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Reject"
 msgstr "거부"
 
 #. js-lingui-id: ekCRTP
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalDecidedDetails.tsx
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalStatusRenderer.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Rejected"
 msgstr "거부됨"
 
@@ -26389,15 +27067,36 @@ msgstr "모두에게 답장"
 msgid "Replying to"
 msgstr "답장 대상"
 
+#. js-lingui-id: gjpdaf
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Report"
+msgstr ""
+
 #. js-lingui-id: Q3LOVJ
 #: src/modules/settings/applications/components/SettingsApplicationAboutSidebar.tsx
 msgid "Report an issue"
 msgstr "문제 신고"
 
+#. js-lingui-id: uNQ40X
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Report name"
+msgstr ""
+
+#. js-lingui-id: M7/mjk
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Report Output"
+msgstr ""
+
 #. js-lingui-id: t9yxlZ
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
 msgid "Reports"
 msgstr "리포트"
+
+#. js-lingui-id: WjcCCM
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Reports & Stage Analytics"
+msgstr ""
 
 #. js-lingui-id: OlFf9i
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/WorkflowRunStepLogsHttpRequestDetail.tsx
@@ -26585,6 +27284,11 @@ msgstr "출력 크기 조정"
 #: src/modules/side-panel/components/SidePanelForDesktop.tsx
 msgid "Resize side panel"
 msgstr "사이드 패널 크기 조정"
+
+#. js-lingui-id: nvAt0H
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Resource"
+msgstr ""
 
 #. js-lingui-id: N0vrR6
 #: src/modules/settings/billing/components/internal/ResourceCreditPriceSelector.tsx
@@ -26849,12 +27553,28 @@ msgstr "역할"
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeyDetail.tsx
 #: src/pages/settings/developers/api-keys/SettingsDevelopersApiKeysNew.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersInviteTab.tsx
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
 msgid "Role"
 msgstr "역할"
 
 #. js-lingui-id: l2yKTq
 #: src/modules/object-core/agents/components/CoreAgentNewRoleDraftEffect.tsx
 msgid "Role for {agentLabel} agent"
+msgstr ""
+
+#. js-lingui-id: 9DJqY3
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Role Hierarchy"
+msgstr ""
+
+#. js-lingui-id: PQ4GEs
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Role ID"
+msgstr ""
+
+#. js-lingui-id: F73IHH
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Role Label"
 msgstr ""
 
 #. js-lingui-id: iSfzXo
@@ -26967,6 +27687,7 @@ msgstr "행 수준 보안"
 
 #. js-lingui-id: OXexf7
 #: src/modules/advanced-text-editor/constants/RichTextBlockSlashCommands.ts
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "rows"
 msgstr "행"
 
@@ -27015,6 +27736,11 @@ msgstr "규칙 옵션"
 msgid "Rule updated."
 msgstr "규칙이 업데이트되었습니다."
 
+#. js-lingui-id: 3JjdaA
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Run"
+msgstr ""
+
 #. js-lingui-id: 1GQ5z+
 #: src/modules/workflow/workflow-steps/workflow-actions/mcp-tool-action/components/McpToolTestResult.tsx
 msgid "Run a test to see what the tool returns and use its fields in the next steps."
@@ -27040,6 +27766,11 @@ msgstr "코드 실행"
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useActionRolePermissionFlagConfig.ts
 msgid "Run code to analyze files and data"
 msgstr "코드를 실행하여 파일과 데이터를 분석합니다"
+
+#. js-lingui-id: I2UZ8G
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Run Escalation Rules"
+msgstr ""
 
 #. js-lingui-id: UPaWvi
 #: src/modules/settings/logic-functions/components/tabs/SettingsLogicFunctionTestTab.tsx
@@ -27251,6 +27982,21 @@ msgstr "항목 저장"
 msgid "Save or cancel dashboard changes before editing the layout."
 msgstr "레이아웃을 편집하기 전에 대시보드 변경 사항을 저장하거나 취소하세요."
 
+#. js-lingui-id: wtlvfp
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Save Quote"
+msgstr ""
+
+#. js-lingui-id: LuBPbq
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Save Rate"
+msgstr ""
+
+#. js-lingui-id: ijiSZU
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Save Role Node"
+msgstr ""
+
 #. js-lingui-id: haaI+P
 #: src/pages/settings/accounts/SettingsApplicationPreferencesDetail.tsx
 #: src/pages/settings/applications/SettingsApplicationDetails.tsx
@@ -27334,6 +28080,11 @@ msgstr "예약된 변경"
 msgid "Scheduled maintenance: {startFormatted} — {endFormatted}"
 msgstr "예정된 유지 관리: {startFormatted} — {endFormatted}"
 
+#. js-lingui-id: oZppdg
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Scheduled Subscriptions"
+msgstr ""
+
 #. js-lingui-id: SxCO0O
 #: src/modules/ai-chat/tool-calls/components/AiChatSchedulingPreferences.tsx
 msgid "Scheduling preferences"
@@ -27364,6 +28115,7 @@ msgstr "범위"
 
 #. js-lingui-id: Eq6YVV
 #: src/modules/workflow/workflow-variables/utils/generate/generateClassifyOutputSchema.ts
+#: src/pages/vigilant/VigilantLeadsPage.tsx
 msgid "Score"
 msgstr "점수"
 
@@ -27541,6 +28293,11 @@ msgstr "모든 필드 검색"
 #: src/modules/settings/roles/role-assignment/components/SettingsRoleAssignmentEntityPickerDropdown.tsx
 msgid "Search API keys"
 msgstr "API 키 검색"
+
+#. js-lingui-id: a8do19
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+msgid "Search articles..."
+msgstr ""
 
 #. js-lingui-id: fLbp9m
 #: src/modules/ai-chat/tool-calls/components/AiChatSchedulingPreferences.tsx
@@ -28419,6 +29176,21 @@ msgstr "피연산자 선택"
 msgid "Select options"
 msgstr "옵션 선택"
 
+#. js-lingui-id: HD6/pm
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Select price book"
+msgstr ""
+
+#. js-lingui-id: FiH6Vd
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Select process"
+msgstr ""
+
+#. js-lingui-id: F6h84B
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Select product"
+msgstr ""
+
 #. js-lingui-id: TC9hnQ
 #: src/modules/ai-chat/composer/components/AiChatNewThreadRecipientPicker.tsx
 msgid "Select recipients"
@@ -28768,6 +29540,11 @@ msgstr "서버 변수"
 msgid "Server variables are applied to all workspace installations."
 msgstr "서버 변수는 모든 워크스페이스 설치에 적용됩니다."
 
+#. js-lingui-id: PIeBfu
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Service Cases & SLAs"
+msgstr ""
+
 #. js-lingui-id: LUc0oL
 #: src/modules/settings/security/components/sso/SettingsSsoSamlForm.tsx
 msgid "Service Provider Details"
@@ -28798,6 +29575,11 @@ msgstr "세션"
 msgid "Set {placeholderForEmptyCell}"
 msgstr "{placeholderForEmptyCell} 설정"
 
+#. js-lingui-id: DKldTu
+#: src/pages/settings/vigilant/SettingsVigilantCurrencies.tsx
+msgid "Set as Base"
+msgstr ""
+
 #. js-lingui-id: PPcets
 #: src/modules/settings/data-model/fields/forms/select/components/SettingsDataModelFieldSelectFormOptionRow.tsx
 msgid "Set as default"
@@ -28812,6 +29594,11 @@ msgstr "기본으로 설정"
 #: src/modules/object-record/record-field/ui/meta-types/input/components/MultiItemFieldMenuItem.tsx
 msgid "Set as Primary"
 msgstr "기본으로 설정"
+
+#. js-lingui-id: yElUn2
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "Set Entry Price"
+msgstr ""
 
 #. js-lingui-id: qFjlHh
 #: src/modules/side-panel/pages/page-layout/components/NewFieldDefaultVisibilitySwitch.tsx
@@ -28833,6 +29620,11 @@ msgstr "이 워크스페이스의 한도 설정"
 #: src/pages/auth/PasswordReset.tsx
 msgid "Set Password"
 msgstr "비밀번호 설정"
+
+#. js-lingui-id: m8gI1F
+#: src/pages/vigilant/VigilantForecastingPage.tsx
+msgid "Set Quota"
+msgstr ""
 
 #. js-lingui-id: qNbuWB
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
@@ -28992,6 +29784,11 @@ msgstr "2단계 인증 설정하기"
 msgid "Seventh"
 msgstr "일곱 번째"
 
+#. js-lingui-id: BDHA/i
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Severity"
+msgstr ""
+
 #. js-lingui-id: WkbAmY
 #: src/modules/object-core/agents/components/CoreAgentAvatarPicker.tsx
 #: src/pages/settings/ai/components/SettingsAiAssistantCustomizeMenu.tsx
@@ -29072,6 +29869,11 @@ msgstr "공유된 레코드"
 msgid "Sharing record"
 msgstr "레코드 공유 중"
 
+#. js-lingui-id: Dtut+W
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Sharing Rules"
+msgstr ""
+
 #. js-lingui-id: Z+MFnO
 #: src/modules/side-panel/pages/share-record/components/SidePanelShareRecordContent.tsx
 msgid "Sharing settings could not be loaded."
@@ -29081,6 +29883,16 @@ msgstr "공유 설정을 불러올 수 없습니다."
 #: src/modules/settings/privacy/components/SettingsPrivacySharingWithTwenty.tsx
 msgid "Sharing with Twenty"
 msgstr "Twenty와 공유"
+
+#. js-lingui-id: c14FqT
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Shield & Role Hierarchy"
+msgstr ""
+
+#. js-lingui-id: +3Ydax
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+msgid "Shield & Security"
+msgstr ""
 
 #. js-lingui-id: PGetcZ
 #: src/modules/ui/navigation/hooks/useShortcutAccessibleKeyLabels.ts
@@ -29522,11 +30334,28 @@ msgstr "정션 오브젝트를 건너뛰기(다대다 관계와 유사)"
 msgid "Skipped"
 msgstr "건너뜀"
 
+#. js-lingui-id: y90mqQ
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantProductsPage.tsx
+msgid "SKU"
+msgstr ""
+
 #. js-lingui-id: BIZl8w
 #: src/modules/ui/input/hooks/useColorLabels.ts
 #: src/pages/settings/ai/constants/SettingsAiAssistantColorLabels.ts
 msgid "Sky"
 msgstr "하늘색"
+
+#. js-lingui-id: R7s5tf
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "SLA entitlement name"
+msgstr ""
+
+#. js-lingui-id: VbkQOt
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "SLA Milestones"
+msgstr ""
 
 #. js-lingui-id: u9Z+qJ
 #: src/pages/settings/ai/constants/SettingsAiAssistantFaceLabels.ts
@@ -29927,6 +30756,11 @@ msgstr ""
 msgid "Stacks on top of your plan and never expires"
 msgstr "현재 요금제에 추가되며 만료되지 않습니다"
 
+#. js-lingui-id: 3PRxO3
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Stage"
+msgstr ""
+
 #. js-lingui-id: ErU1td
 #: src/modules/views/view-picker/components/ViewPickerContentCreateMode.tsx
 msgid "Stages"
@@ -30128,8 +30962,18 @@ msgstr "통계"
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
 msgid "Status"
 msgstr "상태"
+
+#. js-lingui-id: m6egHK
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Status update failed"
+msgstr ""
 
 #. js-lingui-id: Db4W3/
 #: src/modules/object-core/workflows/constants/CoreWorkflowFilterFields.ts
@@ -30141,6 +30985,11 @@ msgstr "상태"
 #: src/pages/settings/community/SettingsCommunity.tsx
 msgid "Stay up to date with product news and community updates."
 msgstr "제품 소식과 커뮤니티 업데이트를 계속 받아보세요."
+
+#. js-lingui-id: cj1/wV
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Step"
+msgstr ""
 
 #. js-lingui-id: lATgy+
 #: src/modules/workflow/workflow-steps/filters/components/WorkflowStepFilterGroupOptionsDropdown.tsx
@@ -30349,6 +31198,7 @@ msgstr ""
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalEmailReview.tsx
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalEmailReview.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionEmailBase.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Subject"
 msgstr "제목"
 
@@ -30372,13 +31222,24 @@ msgstr "주제 공유되지 않음"
 msgid "Subject, body and attachments will be shared with your team."
 msgstr "주제, 본문, 첨부 파일이 팀과 공유됩니다."
 
+#. js-lingui-id: SuJTFv
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Submission failed"
+msgstr ""
+
 #. js-lingui-id: hQRttt
 #: src/modules/ai-chat/tool-calls/components/AiChatFormCardContent.tsx
 #: src/modules/auth/sign-in-up/components/internal/SignInUpTwoFactorAuthenticationVerification.tsx
 #: src/modules/spreadsheet-import/steps/components/ValidationStep/ValidationStep.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/form-action/components/WorkflowFormStepSubmitButton.tsx
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
 msgid "Submit"
 msgstr "제출"
+
+#. js-lingui-id: XAZUbJ
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Submit Record for Approval"
+msgstr ""
 
 #. js-lingui-id: amVqRj
 #: src/modules/settings/privacy/components/SettingsPrivacyCompliance.tsx
@@ -30387,8 +31248,14 @@ msgstr "하위 처리업체"
 
 #. js-lingui-id: EDl9kS
 #: src/modules/information-banner/components/billing/InformationBannerNoBillingSubscription.tsx
+#: src/pages/vigilant/VigilantReportsPage.tsx
 msgid "Subscribe"
 msgstr "구독"
+
+#. js-lingui-id: zRqfV4
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Subscribe email"
+msgstr ""
 
 #. js-lingui-id: ShbDuS
 #: src/modules/ai-chat/usage/components/AiChatWorkspaceCreditsExhaustedBanner.tsx
@@ -30504,6 +31371,11 @@ msgstr "추천"
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationShortLabel.ts
 msgid "Sum"
 msgstr "합계"
+
+#. js-lingui-id: hCREvG
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "SUM"
+msgstr ""
 
 #. js-lingui-id: UjjqZc
 #: src/modules/ai-chat/suggested-prompts/contextual-suggested-prompts.ts
@@ -30903,6 +31775,11 @@ msgstr "저희 팀과 상담해 보세요"
 msgid "Tarball"
 msgstr "타르볼"
 
+#. js-lingui-id: IArASR
+#: src/pages/vigilant/VigilantApprovalsPage.tsx
+msgid "Target object (e.g. quote)"
+msgstr ""
+
 #. js-lingui-id: sceIIK
 #: src/modules/settings/data-model/fields/forms/morph-relation/components/SettingsDataModelFieldRelationJunctionForm.tsx
 msgid "Target relation on Junction Object"
@@ -30928,6 +31805,11 @@ msgstr "작업 제목"
 #: src/modules/activities/notes/components/NoteTile.tsx
 msgid "Task Title"
 msgstr "작업 제목"
+
+#. js-lingui-id: NWF5NR
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Tax %"
+msgstr ""
 
 #. js-lingui-id: KM6m8p
 #: src/modules/settings/members/constants/SettingsMembersPage.ts
@@ -31010,6 +31892,11 @@ msgstr "에이전트 테스트"
 #: src/modules/activities/emails/hooks/useSendMessageCampaignTest.ts
 msgid "Test email sent to {0}"
 msgstr "{0}(으)로 테스트 이메일을 전송했습니다"
+
+#. js-lingui-id: vORABy
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Test Encrypt / Decrypt"
+msgstr ""
 
 #. js-lingui-id: XZcrB5
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/HttpRequestTestVariableInput.tsx
@@ -32378,6 +33265,11 @@ msgstr "시간 형식"
 msgid "Time zone"
 msgstr "시간대"
 
+#. js-lingui-id: jqKlUv
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Time-in-Stage Velocity"
+msgstr ""
+
 #. js-lingui-id: cklVjM
 #: src/modules/object-record/object-options-dropdown/components/ObjectOptionsDropdownCalendarViewContent.tsx
 msgid "Timeline"
@@ -32423,6 +33315,7 @@ msgstr "시간 초과 분(선택 사항)"
 #. js-lingui-id: 8TMaZI
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminQueueJobsTable.tsx
 #: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
 msgid "Timestamp"
 msgstr "타임스탬프"
 
@@ -32451,6 +33344,7 @@ msgstr "제목"
 #: src/modules/activities/calendar/components/CalendarEventComposerFields.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionCreateCalendarEvent.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
+#: src/pages/vigilant/VigilantKnowledgeBasePage.tsx
 msgid "Title"
 msgstr "제목"
 
@@ -32666,6 +33560,11 @@ msgstr "사용자 수 기준 상위 10개 워크스페이스"
 msgid "Top errors and warnings"
 msgstr "주요 오류 및 경고"
 
+#. js-lingui-id: H5qP6l
+#: src/pages/settings/vigilant/SettingsVigilantSecurityShield.tsx
+msgid "Top Level"
+msgstr ""
+
 #. js-lingui-id: A4dnvW
 #: src/modules/settings/admin-panel/constants/SettingsAdminPage.ts
 msgid "Top Workspaces"
@@ -32780,6 +33679,11 @@ msgstr "소유권 이전"
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 msgid "Transferring..."
 msgstr "이전 중..."
+
+#. js-lingui-id: 6OTcf0
+#: src/pages/vigilant/VigilantReportsPage.tsx
+msgid "Transitions"
+msgstr ""
 
 #. js-lingui-id: 0DTqrp
 #: src/modules/settings/data-model/object-details/components/SettingsUpdateDataModelObjectAboutForm.tsx
@@ -33072,36 +33976,15 @@ msgstr "true를 false로, false를 true로 변환합니다."
 msgid "Turquoise"
 msgstr "터콰이즈"
 
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty는 이메일을 주고받거나 만나는 사람을 추가하고, 수동으로 데이터를 입력하지 않아도 최신 상태로 유지합니다."
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "Twenty Cloud"
 
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Twenty 필드"
-
 #. js-lingui-id: pNo8xt
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
 msgid "Twenty fills each level with the best model that meets your requirements"
 msgstr "Twenty는 요구 사항을 충족하는 최적의 모델로 각 수준을 채웁니다"
-
-#. js-lingui-id: WGKXUo
-#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
-msgid "Twenty team"
-msgstr "Twenty 팀"
-
-#. js-lingui-id: qUadjH
-#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-msgid "Twenty works better with your team"
-msgstr "Twenty는 팀과 함께 사용할 때 더 효과적입니다"
 
 #. js-lingui-id: 0F2sI+
 #: src/modules/settings/community/constants/SettingsCommunityPage.ts
@@ -33400,6 +34283,12 @@ msgstr "단위"
 msgid "Unit"
 msgstr "단위"
 
+#. js-lingui-id: phPGy4
+#: src/pages/vigilant/VigilantProductsPage.tsx
+#: src/pages/vigilant/VigilantQuotesPage.tsx
+msgid "Unit price"
+msgstr ""
+
 #. js-lingui-id: Eh7Dql
 #: src/modules/ai/constants/DataResidencyConfig.ts
 msgid "United Kingdom"
@@ -33622,6 +34511,11 @@ msgstr "고정 해제"
 #: src/modules/side-panel/pages/page-layout/utils/getTabSettingsPlacementItems.ts
 msgid "Unpin tab"
 msgstr "탭 고정 해제"
+
+#. js-lingui-id: CvVvPj
+#: src/pages/vigilant/VigilantLeadsPage.tsx
+msgid "Unqualified"
+msgstr ""
 
 #. js-lingui-id: 1rXqkB
 #: src/modules/command-menu-item/engine-command/record/single-record/message-campaign/components/CancelMessageCampaignSingleRecordCommand.tsx
@@ -34929,6 +35823,37 @@ msgstr "뷰어"
 msgid "Views"
 msgstr "보기"
 
+#. js-lingui-id: WARIFI
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Vigilant adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr ""
+
+#. js-lingui-id: exqPpG
+#: src/modules/settings/hooks/useSettingsNavigationItems.tsx
+msgid "Vigilant Enterprise"
+msgstr ""
+
+#. js-lingui-id: saTt60
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Vigilant fields"
+msgstr ""
+
+#. js-lingui-id: AhPIE5
+#: src/modules/vigilant/components/VigilantSidebarSection.tsx
+msgid "Vigilant Suite"
+msgstr ""
+
+#. js-lingui-id: 93i8FV
+#: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
+msgid "Vigilant team"
+msgstr ""
+
+#. js-lingui-id: ooLRc7
+#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
+msgid "Vigilant works better with your team"
+msgstr ""
+
 #. js-lingui-id: eedtPL
 #: src/modules/ui/input/hooks/useColorLabels.ts
 msgid "Violet"
@@ -35024,6 +35949,7 @@ msgstr "첨부 파일 업로드가 완료될 때까지 기다리세요."
 #. js-lingui-id: uUehLT
 #: src/modules/object-core/agents/utils/getCoreAgentRunStatusLabelAndColor.ts
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminQueueJobsTable.tsx
+#: src/pages/vigilant/VigilantCasesPage.tsx
 msgid "Waiting"
 msgstr "대기 중"
 
@@ -35394,10 +36320,10 @@ msgstr "주간 개인 AI 사용 한도에 도달했습니다. 이제 워크스�
 msgid "weeks"
 msgstr ""
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: cs+/ll
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "Twenty에 오신 것을 환영합니다"
+msgid "Welcome to Vigilant"
+msgstr ""
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/ai-chat/workspace-setup/components/WorkspaceSetupChatPreamble.tsx
@@ -35799,6 +36725,11 @@ msgstr "Workflows"
 #: src/modules/settings/applications/constants/ApplicationContentSections.ts
 msgid "Workflows, functions, agents and tools that act for your team."
 msgstr "팀을 위해 작동하는 워크플로, 함수, 에이전트 및 도구."
+
+#. js-lingui-id: b4itZn
+#: src/pages/vigilant/VigilantCasesPage.tsx
+msgid "Working"
+msgstr ""
 
 #. js-lingui-id: OskBrZ
 #: src/modules/ai-chat/tool-calls/components/AiChatSchedulingPreferences.tsx
